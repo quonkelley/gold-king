@@ -10,7 +10,7 @@ Gameplay systems, presentation, level structure, and production direction should
 
 Ideas listed under **Open Questions** are not finalized canon.
 
-**Last Reviewed:** 2026-11-11
+**Last Reviewed:** 2026-11-23
 
 ---
 
@@ -79,6 +79,44 @@ The problem is that he never truly reaches “enough.”
 He understands the financial value of treasure, but he often fails to recognize the greater value of trust, responsibility, loyalty, relationships, and time.
 
 His character arc does not necessarily require him to stop loving gold. Gold is part of his identity and should remain fun. His deeper challenge is learning whether he can control his desire for wealth instead of allowing it to control him.
+
+## The Gold King's Father, Succession, and the Earlier Kingdom
+
+**Established Canon — approved by Quon on 2026-11-22 (broad narrative foundation):**
+
+- The Gold King's father came from humble origins and rose to kingship through an event associated with a prophecy.
+- He helped bring greater unity and prosperity to the realm.
+- The Gold King inherited the throne from his father.
+- The kingdom's civilization, communities, and cultural history existed before the current royal dynasty. The father's reign strengthened and unified an existing society rather than creating its civilization from nothing.
+
+**Scope of this approval:** The father's name, occupation, personality, precise accomplishments, fate, and relationship with his son have not been established. The prophecy's wording, messenger, meaning, and exact events remain open. Neither a specific god nor a supernatural covenant with the royal family has been approved. The kingdom's exact institutions, historical chronology, and specific economic industries remain open.
+
+## The Wanderer Between — Character Foundation
+
+**Established Canon — approved by Quon on 2026-11-22 (broad mythological character foundation):**
+
+- **The Wanderer Between** is the current working title for an ancient, independent supernatural being associated with **thresholds, passage, and transformation**. Its association with transitions describes its interests and mythology; it does not establish unlimited power over change or fate.
+- The Wanderer is curious, perceptive, mischievous, proud, and morally imperfect. It is not an all-knowing guide, automatically benevolent deity, or universal moral judge.
+- It believes meaningful change involves choice, and **prefers revealing possibilities to dictating outcomes**. This is a conviction that may lead to mistakes or inaction, **not** an absolute magical rule.
+- The Wanderer took an interest in the Gold King's father because the father's consequential actions helped people from divided communities cooperate and created opportunities for others. This establishes the Wanderer's **motivation**, not the precise form of their meeting, the prophecy's source, or any literal divine coronation.
+- The Wanderer is interested in the Gold King's ambition and attraction to wealth, but becomes troubled by the consequences of his neglect. It does not condemn gold or ambition in themselves.
+- The Wanderer is a potential critic, rival, reluctant ally, and recurring source of mystery rather than an inherently hostile antagonist or infallible mentor. These possibilities describe its intended **relationship space**, not approved future scenes or a guaranteed reconciliation.
+- The Wanderer exists independently of the dynasty, with stories and interpretations that extend beyond the King's homeland and its royal history.
+
+**Still unresolved:** Its true name, form, origin, place in the wider cosmology, narrative power limits, precise historical involvement in the father's prophetic rise, any binding supernatural agreement with the dynasty, role in the kingdom's crisis, and specific playable appearances. No divine curse or explanation of the rebellion is established by this approval.
+
+## The Royal Confidant and Interim Steward
+
+**Established Canon — approved by Quon on 2026-11-23 (broad character and post-exile governance foundation):**
+
+- During the Gold King's reign, a **trusted Royal Confidant** was both a close personal ally and a capable senior court administrator. They shared a genuine appreciation for ambition, prosperity, craftsmanship, spectacular accomplishments, and aspects of the King's exuberant personality. Their relationship includes a history of successful collaboration, warmth, and friendship; they were not simply a critical adviser.
+- The Confidant helped enable the King's deteriorating leadership by managing, excusing, or delaying confrontation with the consequences of his increasingly misplaced priorities. They are not personally blameless, although the King remains responsible for his own decisions.
+- As the kingdom's suffering made his failures impossible to excuse, the Confidant **supported his removal from power**. They still cared about him and did not seek to seize a hereditary crown.
+- **After the rebellion, the Royal Confidant becomes the kingdom's interim governing Steward.** Their authority rests on recognition and support from **preexisting civic and regional institutions**, not personal usurpation or automatic divine sanction. They are charged with restoring security, stability, services, and public welfare.
+- The Steward's government is a real, functioning alternative to the King's rule and can make meaningful improvements. It must not automatically become corrupt or villainous to justify the King's return. Its authority is not unlimited or immune to challenge; the detailed institutions and checks remain open.
+- The Gold King initially interprets the Confidant's role in his removal as **personal betrayal**. The Confidant's continued personal care does not mean they believe he should be reinstated. Their later relationship and any reconciliation remain unresolved.
+
+**Scope of approval:** This establishes a **single character combining Confidant and interim Steward**, their broad relationship and complicity, and the kingdom's functioning interim leadership. It does **not** establish a name, gender, appearance, age, family origins, exact former office, specific scenes, the Lost Caravan incident, the details of the uprising, the formal constitutional structure, the Steward's long-term fate, or whether the Gold King regains the throne. Their possible overcaution as a flaw during stewardship remains a character-development proposal, not yet canon.
 
 ## The Kingdom’s Rebellion
 
@@ -233,11 +271,17 @@ The following narrative, worldbuilding, and high-level creative questions have n
 - The name of the Gold King
 - The name of the kingdom
 - The final art style and rendering approach
-- Who rules the kingdom after the Gold King is removed
+- How the interim Steward’s authority is formally constituted, checked, renewed, or ended, and who could ultimately govern the kingdom
+- The father's name, occupation, character, fate, and personal relationship with the Gold King
+- The Wanderer’s true name, form, origin, place within wider mythology, specific abilities, and actual encounters
+- The founding prophecy's wording, origin, fulfillment, and competing historical accounts
+- Whether and how the Wanderer was literally present during the father’s prophetic rise, and whether the dynasty has a supernatural agreement, including its source and obligations
+- Whether divine intervention contributed to the kingdom's decline; if so, its specific nature and how the King's responsibility and the people's agency are preserved
+- The kingdom's specific government institutions, industries, customs, and timeline
 - What specific event caused the final uprising
 - Whether the rebellion was spontaneous or organized
 - Whether someone manipulated the people or took advantage of the king’s failures
-- How the Gold King originally became ruler
+- The details and timing of the Gold King inheriting the throne from his father
 - Whether his obsession has a magical origin
 - Whether gold provides supernatural abilities
 - Whether there is a literal Midas-like curse

@@ -2,7 +2,8 @@
 
 **Status:** Active  
 **Version:** 0.1  
-**Created:** November 11, 2026
+**Created:** November 11, 2026  
+**Last Consolidated:** 2026-11-27 (merged the 2026-11-22/23 narrative and early-adventure entries from the dated working copy; no decision status changed)
 
 ## Purpose
 
@@ -357,6 +358,8 @@ Narrows the earlier resource-management concept for the settlement.
 - Treasury mechanics
 - Whether large treasures physically burden the player
 
+---
+
 ## 2026-11-14 — Gold Power With Wealth-Driven External Danger
 
 **Category:** Core Gameplay / Gold Systems / Risk and Reward
@@ -515,6 +518,226 @@ Concludes the incremental prototype sequencing that began with P001 (`GOLDKING_P
 
 ---
 
+## 2026-11-22 — Prophecy-Associated Rise and Succession of the Gold King's Father
+
+**Category:** Narrative / Royal History / Protagonist Backstory
+
+**Decision:**  
+The Gold King's father came from humble origins, rose to kingship through an event associated with a prophecy, helped bring greater unity and prosperity to the realm, and subsequently passed the throne to his son, the Gold King.
+
+**Status:** Established Canon (approved by Quon, 2026-11-22; broad narrative foundation).
+
+**Reasoning:**  
+This preserves a recognizable Midas/Gordias-inspired dynastic inheritance while giving the Gold King an emotionally significant legacy: his father gained a crown through an extraordinary rise and meaningful achievement, while the son inherited authority he later failed to exercise responsibly. The broad account provides a basis for future character and worldbuilding work without predetermining supernatural rules or the details of the rebellion.
+
+**Existing Decisions Affected:**  
+Adds an answer to `GOLDKING_CONTEXT.md`'s previous open question about how the Gold King became ruler. Preserves his established character, greed-driven neglect, justified overthrow, exile, and goal of reclaiming the kingdom. Does **not** approve the earlier brainstormed caravan occupation, detailed prophecy scene, divine patron, covenant, or catastrophe.
+
+**Questions Still Open:**
+
+- Father's name, exact background, personality, fate, and relationship with the Gold King
+- Circumstances and timing of the Gold King's inheritance
+- Prophecy wording, source, fulfillment, and historical variations
+- Whether the father founded the current royal house or took over an existing line, and the specifics of that transition
+- Any relationship between the prophecy and supernatural entities
+
+---
+
+## 2026-11-22 — Kingdom's Civilization Predates the Current Royal Dynasty
+
+**Category:** Narrative / World History / Civilization
+
+**Decision:**  
+The kingdom's civilization and constituent communities existed before the present royal dynasty. The father's reign brought greater unity and prosperity to an existing society; he did not create its entire civilization from nothing.
+
+**Status:** Established Canon (approved by Quon, 2026-11-22; broad narrative foundation).
+
+**Reasoning:**  
+This allows the setting to possess meaningful cultural history, institutions, and traditions independent of the protagonist's family. It makes the father's achievement more believable and preserves the population's autonomy and justified capacity to remove an unsuccessful ruler. It also leaves room for diverse local legends and wider mythological history.
+
+**Existing Decisions Affected:**  
+Expands narrative world history in `GOLDKING_CONTEXT.md`; consistent with the established rebellion and broader folklore/mythology inspiration. Does **not** canonize a crossroads economy, specific trades, a named ancient civilization, the timing of unification, or a particular form of government. No gameplay, world-structure, or settlement scope decisions change.
+
+**Questions Still Open:**
+
+- How the pre-dynastic communities governed themselves and interacted
+- The conflict or circumstances that the father helped resolve
+- How quickly prosperity increased, and what previous achievements enabled it
+- Economic specialties, cultural traditions, festivals, and regional distinctions
+- Which elements of the founding narrative are remembered as history versus legend
+
+---
+
+## 2026-11-22 — Founding Legend Framework and the Wanderer as Leading Mythological Figure
+
+**Category:** Narrative / World History / Original Mythology
+
+**Decision:**  
+Develop the father's prophetic rise through an event involving meaningful action that helped people from divided communities cooperate. Treat the prophecy as becoming associated with his demonstrated character and accomplishments rather than replacing them. Develop a founding commitment between the ruler and the people who recognize him; explore an extraordinary supernatural witness without making the crown a blanket divine entitlement or an automatically enforced magical contract. Pursue **the Wanderer Between**, an ancient figure associated broadly with thresholds and transitions rather than solely with roads or commerce, as the **leading candidate** for that encounter. Preserve different mortal retellings of the legend. The Lady of Windfalls remains a separate speculative character, not a second founding deity.
+
+**Status:** Approved Direction (approved by Quon, 2026-11-22, as a worldbuilding/narrative development approach; NOT finalized canon for a particular god or encounter).
+
+**Later status clarification (2026-11-22):** The Wanderer's broad **character foundation** was subsequently approved as Established Canon (see the separate decision below); the exact encounter, prophecy, divine agreement, and effects on the rebellion remain open.
+
+**Reasoning:**  
+The founder's rise becomes meaningful through both human action and mythological interpretation, while the new royal house inherits social responsibilities rather than unconditional moral legitimacy. A threshold-associated figure can participate in the founding myth yet also support independent folklore, exploration, other cultures, and later story conflicts. This avoids a generic road guardian and leaves room for a supernatural character with independent motivations and flaws.
+
+**Existing Decisions Affected:**  
+Builds on the 2026-11-22 Established Canon of the father's humble, prophecy-associated rise and the civilization predating the dynasty. Does not revise the Gold King's greed-driven neglect, the justified rebellion, or current gameplay decisions. Earlier brainstormed divine punishment, a particular covenant, gates catastrophe, or exact prophecy are **not approved**.
+
+**Questions Still Open:**
+
+- The Wanderer's true nature and place within the wider supernatural world
+- The motives, personality, limitations, and specific role of the figure in the encounter
+- Whether the supernatural event itself, the actual encounter, and an ongoing royal relationship become Established Canon
+- The precise prophecy, participants, site, monument, rituals, and how different accounts evolved
+- Any actions by the Wanderer during the Gold King's decline, and the limits of divine intervention
+- Whether an exact founding scene or divine agreement is ultimately approved
+
+---
+
+## 2026-11-22 — Wanderer Between: Foundational Mythological Character Canon
+
+**Category:** Narrative / Original Mythology / Character
+
+**Decision:**  
+Establish the **Wanderer Between** (working title) as an ancient, independent supernatural being associated with thresholds, passage, and transformation. Its core characterization is curious, perceptive, mischievous, proud, and morally imperfect. It regards meaningful change as involving individual choice and prefers revealing possibilities to dictating outcomes; this is a conviction, **not** an absolute magical law. It became interested in the Gold King's father because his actions helped divided communities cooperate and opened possibilities for others. It is intrigued by the Gold King's ambition but troubled by the harm arising from his neglect, **not opposed to gold itself**. It can occupy the narrative role of critic, rival, reluctant ally, and recurring mystery without a predetermined plot outcome. Its folklore and influence extend beyond the royal dynasty and homeland.
+
+**Status:** Established Canon (approved by Quon on 2026-11-22; broad character foundation, not a finalized plot or supernatural ruleset).
+
+**Reasoning:**  
+Gives GoldKing an original mythological being with independent interests and flaws, consistent with a world where supernatural forces exist beyond the protagonist. The father's meaningful choices remain central to his rise; the son's ambition and responsibility can generate a nuanced relationship with the Wanderer without turning greed into inherent evil. The being's own blind spots allow authentic disagreement rather than one-way moral instruction.
+
+**Existing Decisions Affected:**  
+Refines the **2026-11-22 Founding Legend Framework and Wanderer as Leading Mythological Figure** Approved Direction: the Wanderer is now canon as a **character foundation**, but that earlier decision's specific founding-scene exploration remains open. Builds upon the 2026-11-22 father/dynasty historical canon. Does not establish a covenant, a prophecy source, a magical passage system, a divine curse, a role in the uprising, gameplay powers, or required encounters.
+
+**Questions Still Open:**
+
+- True name, appearance, form, origin, position in the wider mythology, and limits of its supernatural influence
+- Exact founding encounter and whether it directly witnessed the father's public commitment
+- Source, wording, and fulfillment of the prophecy
+- Whether there is an enforceable or symbolic bond between the dynasty and the Wanderer
+- Whether, how, and with what moral consequences the Wanderer contributed to the crisis before the justified rebellion
+- Specific appearances and relationship developments in the playable story; no guaranteed reconciliation or ending
+
+---
+
+## 2026-11-22 — First Crossing / Broken Crossing Narrative Development Direction
+
+**Category:** Narrative / World History / Royal Downfall / Original Mythology
+
+**Decision:**  
+Pursue the *First Crossing* and *Broken Crossing* as **leading parallel story concepts**, not finalized historical events. The father's rise should be connected to a tangible act that helped people from divided communities cooperate, with a prophecy and potential supernatural witness adding mythological significance rather than replacing human achievement. Develop the son's fall as the contrasting consequence of repeated neglect, delayed public protection, and a grave but survivable crisis that makes removal from power justified. **Explore** the Wanderer warning the Gold King without compelling or magically overriding his choices as the leading divine-interaction model. Keep the events thematically resonant without requiring them to occur at the same location.
+
+**Status:** Approved Direction (approved by Quon on 2026-11-22 following the proposed parallel framework). **Not Established Canon** for either detailed incident, any exact divine action, or the rebellion's final trigger.
+
+**Reasoning:**  
+Gives the kingdom's dynastic history and the King's fall connected emotional logic without reducing the father to a divinely installed savior or the Gold King to an evil ruler. Maintains the Wanderer's established conviction about choice and protects the people's agency and the King's responsibility. Leaves the wider mythology and specific story staging open for creative evaluation.
+
+**Existing Decisions Affected:**  
+Advances the 2026-11-22 Established Canon concerning the father's humble, prophecy-associated rise, the preexisting civilization, and the Wanderer's character foundation. Builds on the Approved Direction for the founding legend. Does **not** modify the core premise, the justified overthrow, the approved game-world structure, or the previously open status of divine intervention.
+
+**Questions Still Open:**
+
+- What supernatural sign, if any, was witnessed at the father's rise? Who caused it, if anyone?
+- What exactly did the father publicly promise, and did the dynasty inherit formal obligations?
+- Which tangible, repeatedly warned-about failures did the Gold King make, and what event broke public trust?
+- What was the source of unusual danger; did the Wanderer contribute causally or only warn?
+- How did organized political withdrawal of support lead to the canonically shown angry mob and exile?
+- Exact geography, chronology, festival involvement, named characters, and which events the player ultimately learns or witnesses
+
+---
+
+## 2026-11-22 — Human Perspectives on the Rebellion and Post-Exile Continuity
+
+**Category:** Narrative / Character Development / Political Aftermath
+
+**Decision:** Develop the Gold King's downfall through the distinct perspectives of people who admired him, warned him, and suffered the consequences of his neglect. Continue assessing the *Lost Caravan* as the leading, non-final breaking-point scenario; explore credible political removal and the continued life of the kingdom under alternative leadership after exile. Preserve sympathetic characterization, the people's independent agency, and the possibility that former friends support deposition without hating the King.
+
+**Status:** Approved Direction (Quon, 2026-11-22, approving the recommendations for the next narrative investigation). This approval authorizes creative development **only**; it does **not** establish the proposed incidents, characters, or successor government as canon.
+
+**Reasoning:** Human perspectives make the established justified rebellion emotionally credible, expose the concrete consequences of deferred governance, and create possible recurring relationships as the King rebuilds trust and power through adventure. The living post-exile kingdom ensures reclamation is more than defeating a villain or retrieving a prize.
+
+**Existing Decisions Affected:** Develops the Established Canon of a good-hearted but negligent Gold King, justified public overthrow, and exile; respects the prophecy-associated father/dynasty and Wanderer canon. Continues prior Approved Direction on First Crossing / Broken Crossing parallels and the Wanderer's possible non-coercive warning. Does not change the approved organic, light settlement-growth direction or authorize gameplay features.
+
+**Questions Still Open:** Actual NPC identities and relationships; specific Lost Caravan events and losses; credible warnings and actions taken; military and civic involvement in the removal; motive and structure of the successor government; whether an old confidant, warden, or caravan survivor returns in the playable story; precise divine involvement; what must happen for forgiveness, reconciliation, or a return to the throne. The exact Lost Caravan crisis, any successor, and any founding promise remain non-canon.
+
+---
+
+## 2026-11-23 — Human Rebellion and Living Post-Exile Kingdom (Reaffirmed)
+
+**Category:** Narrative / Characters / Political Aftermath
+
+**Decision:** Continue developing the rebellion through the perspectives of a trusted former supporter, an official who warned the King, and a person directly harmed by his neglect. Explore the kingdom's continuing ability to govern and recover after exile, including a credible caretaker stewardship as the leading alternative to an automatic villainous usurper. Keep former allies' loyalties and reconciliations complicated; the King's eventual return must confront earned trust, not simply inherited claim or superior force.
+
+**Status:** Approved Direction — Quon reaffirmed these narrative-development recommendations on 2026-11-23. This is approval of the approach to investigation, **not Established Canon** for a particular confidant, warden, survivor, steward, political institution, disaster, government, ending, or gameplay feature.
+
+**Reasoning:** Deepens the already-established justified overthrow while allowing the original kingdom to retain agency and history. Enables the Gold King to remain sympathetic and treasure-loving without erasing the real consequences of his reign. A functioning successor government creates meaningful dramatic stakes for his desire to return.
+
+**Existing Decisions Affected:** Reaffirms and builds on the 2026-11-22 Human Perspectives on the Rebellion and Post-Exile Continuity Approved Direction; remains consistent with the existing father, Wanderer and rebellion Established Canon and with the approved light, organic settlement growth. Does not replace any earlier narrative canon or change First Integrated Playable implementation authorization.
+
+**Questions Still Open:** Whether the confidant is the caretaker steward; nature of preexisting regional/civic institutions; the exact removal process; duration and legitimacy of stewardship; degree of access to the old kingdom during exile; whether trust can be regained or the throne reclaimed; specific companions/characters; the Lost Caravan's final status; the Wanderer's involvement; consequences for unreconciled harmed citizens.
+
+**Status Note (2026-11-23):** The question of whether the confidant is the caretaker steward was resolved later the same day by *Royal Confidant Becomes Interim Steward (Canon Approved)* below. The other open questions here remain open.
+
+---
+
+## 2026-11-23 — The Kingdom That Moved On (Narrative Direction Approved)
+
+**Category:** Narrative / Political Aftermath / Character Relationships
+
+**Decision:** Continue exploring a functioning post-exile kingdom with a caretaker stewardship supported by preexisting civic and regional institutions, and a trusted former royal confidant as the leading—but unfinalized—candidate to become steward. The King initially interprets the confidant's role in his removal as betrayal. His reputation may improve through expeditions and deeds, but fame, gold, and inherited authority do not automatically restore political trust. His new settlement grows organically rather than being an intentional effort to found a replacement kingdom.
+
+**Status:** Approved Direction — Quon approved continuing the recommendations on 2026-11-23. This approves the exploration and narrative aims, **not Established Canon** for a specific person, governing structure, scene, outcome, access rule, or restoration of the throne.
+
+**Reasoning:** A living, recovering kingdom and complicated personal loyalties make reclaiming the throne narratively meaningful without inventing an evil usurper. The interplay of the King's old and new communities can communicate responsibility and redemption through action while preserving his love of gold and the indie team's limited scope.
+
+**Existing Decisions Affected:** Builds on established justified overthrow, the father's prophetic rise, the Wanderer's broad character canon, and earlier approved directions on human perspectives of rebellion and organic, light settlement growth. Does not change the approved playable structure or authorize implementation.
+
+**Questions Still Open:** The confidant's identity and flaws; whether they are steward; legal/social authority of post-exile government; the Lost Caravan's actual events; specific involvement in the King's removal; exact possibility and terms of return; reconciliation; the Wanderer's role and any divine consequences.
+
+**Development Note:** See `working/GOLDKING_ROYAL_CONFIDANT_WORKING_v0.1.md` for candidate character exploration. This is not an approval of that specific character proposal.
+
+**Status Note (2026-11-23):** "Whether they are steward" was resolved as Established Canon by *Royal Confidant Becomes Interim Steward (Canon Approved)* below. This entry's other aims and open questions are unchanged.
+
+---
+
+## 2026-11-23 — Royal Confidant Becomes Interim Steward (Canon Approved)
+
+**Category:** Narrative / Major Character / Political Aftermath / Governance
+
+**Decision:** The Gold King had a trusted Royal Confidant who was both a close friend and a capable senior court administrator. They shared the King's appreciation for grand achievements and helped the kingdom prosper, but also increasingly enabled the King's neglect by managing or excusing his failures. When the continued damage to the kingdom became indefensible, the Confidant supported his removal. After his exile, **that same person becomes the kingdom's interim governing Steward**, with authority derived from the recognition and support of existing civic and regional institutions. The stewardship provides functional government, protection, and recovery rather than serving as a villainous usurpation. The King initially experiences the Confidant's actions as a personal betrayal; the Confidant still cares about him but does not believe affection alone warrants restoration.
+
+**Status:** Established Canon — approved by Quon on 2026-11-23 (broad narrative and character foundation).
+
+**Reasoning:** Gives the surviving kingdom a credible leader, connects the rebellion to a deeply personal relationship, avoids inventing an evil successor to justify the protagonist's ambitions, and gives the Confidant their own accountability for having enabled the King's behavior. Combining Confidant and Steward concentrates strong narrative value into a manageable cast for a small team. The King's pursuit of wealth and eventual return gain greater dramatic weight because the kingdom can recover without him.
+
+**Existing Decisions Affected:** Resolves the earlier open choice between a combined Confidant/Steward and separate characters. Advances the 2026-11-23 Approved Direction on a living post-exile kingdom and credible caretaker government from exploratory candidate into broad canon. Preserves established Gold King personality, justified rebellion, angry-mob expulsion, father/dynasty history, and Wanderer foundation. No change to the approved light, organic camp or to implementation authorization. Prior working references that call the Confidant-as-Steward *unapproved* are superseded on this specific point only.
+
+**Questions Still Open:** Name, identity, age, appearance, exact original court title and origins; precise political institutions and appointment/oversight process; who can remove or succeed the Steward; the definitive catastrophe and the Confidant's exact final confrontation with the King; the Steward's possible overcaution and independent goals; later meetings, forgiveness or reconciliation; whether the king reclaims the throne or the stewardship becomes permanent. The Warden and affected Caravan Leader remain experimental roles; the Lost Caravan disaster and any supernatural cause remain unapproved.
+
+**Development Note:** Narrative canon only. This does not create gameplay feature authorization, a reputation system, a political simulation, settlement-management tasks, or a First Integrated Playable requirement. See the Royal Confidant working reference (`working/GOLDKING_ROYAL_CONFIDANT_WORKING_v0.1.md`) for earlier proposals; those not explicitly approved here remain exploratory.
+
+---
+
+## 2026-11-23 — Early Merchant Encounter and Practical Shop Access
+
+**Category:** Narrative / Early Adventure / Expedition-to-Settlement Progression
+
+**Decision:** Pursue an early encounter in which the exiled Gold King meets and helps or rescues an enterprising merchant, establishing a mutually beneficial relationship. The merchant is a leading candidate for an early recurring camp character and a clear narrative introduction to buying weapons and useful items. The King is pursuing wealth and does not deliberately set out to recruit followers or found a new kingdom. Continue exploring a compact series of connected early adventures, characters, and places around the outskirts and the developing camp.
+
+**Status:** Approved Direction — Quon approved the merchant-led early-adventure direction on 2026-11-23; this is **not** Established Canon for a specific character, rescue scene, item roster, pricing, storefront, level sequence, or implemented system.
+
+**Reasoning:** The merchant creates a warm, funny relationship between two people who genuinely appreciate treasure, offers an immediately legible reason to return to camp, and supports tangible equipment progression. It connects the established exile story to the approved expedition–settlement loop while keeping the camp's growth organic. P006 provides directional evidence that a functional merchant and meaningful spending were appreciated in the tested integrated loop, but did not isolate that element or establish production design.
+
+**Existing Decisions Affected:** Builds on the established opening exile, the Gold King's desire for wealth and eventual return, the Confidant/Steward and still-functioning old kingdom, and the approved light settlement and expedition–settlement progression. Does not modify or authorize the First Integrated Playable's content, equipment architecture, combat roster, inventory, full economy, or quest implementation. P006's merchant, 20-gold First Sword, and shop remain prototype assumptions rather than permanent production specifications.
+
+**Questions Still Open:** Merchant's name, identity, motives, commercial competence, previous misfortune, location and circumstances of rescue, how the merchant arrives at camp, whether the first purchase is a weapon or consumable, starter equipment, prices, selling behavior, loot risk and bank timing, connected starting region and expedition order, additional characters, first mythological clue, and what subset belongs in the First Integrated Playable.
+
+**Scope clarification (documentation consolidation, 2026-11-27):** This direction does **not** approve a finalized merchant name or personality, a specific rescue quest, a permanent shop architecture, an equipment rarity system, an expanded inventory system, the proposed opening region, or a fixed sequence of three early adventures. Candidate content for those lives in `working/GOLDKING_EARLY_ADVENTURES_WORKING_v0.1.md` as exploration only.
+
+---
+
 # Deferred Decisions
 
 ## 2026-11-11 — Procedural Generation
@@ -667,6 +890,10 @@ Individual encounters may still use controlled arenas when appropriate.
 ---
 
 # Major Open Questions
+
+- The royal family's exact supernatural relationship and obligations (the Wanderer is **Established Canon as a character**, but no binding covenant or specific founding encounter is approved)
+- Whether a divine conflict contributed to the King's downfall; exact causes and consequences remain unresolved
+- Exact founding prophecy and the Gold King's father's background beyond the approved broad history
 
 - Final combat system
 - Melee vs. ranged balance
