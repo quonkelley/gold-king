@@ -234,9 +234,9 @@ Useful subquestions:
 
 ### Report inputs, individually reviewed before comparison
 
-- `GoldKing_Deep_Research_The_Science_and_art_of_making_great_games_ChatGPT.md`
-- `GoldKing_Deep_Research_Game_Design_Research_Gemini.md`
-- `GoldKing_Deep_Research_What_makes_games_great_Claude.md`
+- `../research/GoldKing_Deep_Research_The_Science_and_art_of_making_great_games_ChatGPT.md`
+- `../research/GoldKing_Deep_Research_Game_Design_Research_Gemini.md`
+- `../research/GoldKing_Deep_Research_What_makes_games_great_Claude.md`
 
 ### Select underlying external sources, not “three votes”
 

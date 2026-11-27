@@ -78,6 +78,8 @@ Implement the approved feature specification rather than expanding the feature f
 ### Working references
 `docs/working/` holds exploratory narrative and research references. They are **not** authoritative: their content is Experimental Idea or Strong Recommendation unless the Decision Log or `GOLDKING_CONTEXT.md` records an approval. Do not implement from them directly.
 
+`docs/research/` holds supporting game-design research reports. Their summaries of project status reflect the date they were written and never override the authoritative documents.
+
 ### Architecture
 If `docs/ARCHITECTURE.md` exists, consult it for established ownership boundaries and system relationships.
 
@@ -428,6 +430,7 @@ GoldKing/
 │   ├── GOLDKING_DECISION_LOG.md
 │   ├── GOLDKING_PROTOTYPE_LOG.md
 │   ├── features/
+│   ├── research/
 │   └── working/
 ├── game/
 ├── assets/
