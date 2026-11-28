@@ -3,7 +3,8 @@
 **Status:** Active  
 **Version:** 0.1  
 **Created:** November 11, 2026  
-**Last Consolidated:** 2026-11-27 (merged the 2026-11-22/23 narrative and early-adventure entries from the dated working copy; no decision status changed)
+**Last Consolidated:** 2026-11-27 (merged the 2026-11-22/23 narrative and early-adventure entries from the dated working copy; no decision status changed)  
+**Last Updated:** 2026-11-27 (added five Approved Direction entries: merchant character, Sunseed, Glimmers/waystation, Adventure 01 blueprint, Expressive Adventure Combat)
 
 ## Purpose
 
@@ -734,7 +735,117 @@ Advances the 2026-11-22 Established Canon concerning the father's humble, prophe
 
 **Questions Still Open:** Merchant's name, identity, motives, commercial competence, previous misfortune, location and circumstances of rescue, how the merchant arrives at camp, whether the first purchase is a weapon or consumable, starter equipment, prices, selling behavior, loot risk and bank timing, connected starting region and expedition order, additional characters, first mythological clue, and what subset belongs in the First Integrated Playable.
 
-**Scope clarification (documentation consolidation, 2026-11-27):** This direction does **not** approve a finalized merchant name or personality, a specific rescue quest, a permanent shop architecture, an equipment rarity system, an expanded inventory system, the proposed opening region, or a fixed sequence of three early adventures. Candidate content for those lives in `working/GOLDKING_EARLY_ADVENTURES_WORKING_v0.1.md` as exploration only.
+**Scope clarification (documentation consolidation, 2026-11-27):** This direction does **not** approve a finalized merchant name or personality, a specific rescue quest, a permanent shop architecture, an equipment rarity system, an expanded inventory system, the proposed opening region, or a fixed sequence of three early adventures. Candidate content for those lives in `working/GOLDKING_EARLY_ADVENTURES_WORKING_v0.2.md` (renamed from v0.1 on 2026-11-27) as exploration only. *Status Note (2026-11-27):* the merchant's broad character and cooperative-recovery introduction were later approved — see *Merchant Character and Cooperative Introduction* below; the other non-approvals here stand.
+
+---
+
+## 2026-11-27 — Merchant Character and Cooperative Introduction
+
+**Category:** Narrative / Supporting Character / Early Adventure
+
+**Decision:** Develop the merchant as a capable, witty, resourceful, independent traveling entrepreneur whose business has suffered a significant setback. The merchant retains strong commercial instincts, confidence, ambition, and an interest in rare and valuable merchandise. The merchant is an ordinary mortal whose trade sometimes brings them into contact with unusual artifacts, folklore, and mythological mysteries. The King and merchant meet through cooperative recovery of endangered or stolen cargo. Both contribute meaningfully to the situation. Their relationship initially develops through mutual benefit and may grow into genuine friendship.
+
+**Status:** Approved Direction — approved by Quon on 2026-11-27. Not Established Canon for a specific character.
+
+**Reasoning:** Creates an entertaining foil to the King, supports equipment progression and organic camp growth, and gives the merchant motivations independent of the protagonist.
+
+**Existing Decisions Affected:** Expands *Early Merchant Encounter and Practical Shop Access* (2026-11-23). That entry's scope clarification still applies except where this entry approves the merchant's broad character and the cooperative-recovery introduction.
+
+**Questions Still Open:** Identity, name, appearance, precise business setback, merchandise, personality details, exact rescue circumstances, and eventual relationship development.
+
+---
+
+## 2026-11-27 — Sunseed Incident Creative Direction
+
+**Category:** Early Adventure / Original Folklore / Treasure Design
+
+**Decision:** Pursue an unusual golden object among the merchant's cargo as the leading explanation for the woodland creatures' interest in the merchandise. The leading experimental concept is the **Sunseed**: an apparently valuable artifact with deeper living or ecological significance. Explore how the King, merchant, and creatures recognize different forms of value in the same object.
+
+**Status:** Approved Direction for creative development — approved by Quon on 2026-11-27. "Sunseed" is a working concept name, not Established Canon.
+
+**Reasoning:** Connects treasure, curiosity, folklore, creature behavior, merchant characterization, and value versus price without undermining the desirability of gold.
+
+**Existing Decisions Affected:** Builds on the approved merchant introduction and cooperative cargo-recovery direction (above).
+
+**Questions Still Open:** Artifact name, appearance, origin, biology, supernatural properties, ecological relationship, ownership, and final resolution.
+
+**Not approved by this entry:** The proposed naturally separating golden casing, the living seed, and a commercial compromise resolution remain **Experimental Ideas**, not canon.
+
+---
+
+## 2026-11-27 — Glimmer Creature and Waystation Encounter Direction
+
+**Category:** Creature Design / Combat / Exploration / World Identity
+
+**Decision:** Develop the **Glimmers** as woodland creatures associated with seed-gathering, scavenging, reflective objects, territorial behavior, and protection. Their behavior should reflect understandable natural motivations rather than existing solely to attack the player. Protective aggression is the leading first-combat behavior, supported by readable warnings and opportunities to evade and retaliate. Scavenging and retreat contribute to their broader identity. Retreat upon defeat is the preferred creative treatment for Glimmers. Develop the merchant encounter around a compact, connected waystation environment containing optional discoveries and cooperative cargo recovery without requiring an escort mission.
+
+**Status:** Approved Direction for creative development — approved by Quon on 2026-11-27. "Glimmer" is a working species name, not final.
+
+**Reasoning:** Allows one creature species to reinforce folklore, exploration, combat, treasure-driven danger, and environmental storytelling.
+
+**Existing Decisions Affected:** Builds on the Sunseed Incident, the merchant introduction, *Continuous, Open-Feeling Zones* (2026-11-11), and *Gold Power With Wealth-Driven External Danger* (2026-11-14).
+
+**Questions Still Open:** Final species name, anatomy, ecology, attack patterns, combat timings, enemy AI, wealth-sensitive behavior, exact encounter design, and production implementation.
+
+**Not approved by this entry:** Wealth-sensitive Glimmer behavior remains an **Experimental Idea** for future testing.
+
+---
+
+## 2026-11-27 — Adventure 01 Working Creative Blueprint
+
+**Category:** Early Adventure / Narrative Experience / Progression
+
+**Decision:** Adopt **A Very Profitable Rescue** as the working creative blueprint for GoldKing's opening adventure. The intended experience includes:
+
+1. The King's exile and initial exploration.
+2. First gold discovery and optional treasure exploration.
+3. Establishment of a makeshift roadside camp.
+4. Acquisition of basic equipment.
+5. Exploration of a woodland trading road.
+6. Encountering the merchant and scattered cargo.
+7. Cooperative cargo recovery at an old waystation.
+8. A Sunseed-related mythological discovery.
+9. Return to camp and establishment of a merchant stall.
+10. A meaningful equipment purchase.
+11. A hook toward a subsequent expedition.
+
+**Status:** Approved Direction — approved by Quon on 2026-11-27.
+
+**Reasoning:** Naturally connects the protagonist's narrative, exploration, combat, treasure, mythology, organic settlement growth, and meaningful equipment progression.
+
+**Existing Decisions Affected:** Develops the approved early merchant direction, the Sunseed and Glimmer investigations, and *Expedition and Settlement Gameplay Loops* (2026-11-11). Does not change *Transition to a First Integrated Playable Experience* (2026-11-17): planning remains authorized; the milestone's scope, specification, and implementation remain unauthorized.
+
+**Questions Still Open:** Exact story staging, dialogue, starting weapon, Sunseed resolution, geographic layout, encounter balancing, prices, equipment effects, failure rules, and subsequent expedition details.
+
+**Scope boundary:** This is approval of a working creative experience, not finalized canon for every scene, a production quest specification, or implementation authorization. Candidate details live in `working/GOLDKING_EARLY_ADVENTURES_WORKING_v0.2.md` as exploration only.
+
+---
+
+## 2026-11-27 — Expressive Adventure Combat Philosophy
+
+**Category:** Gameplay / Combat Identity / Design Philosophy
+
+**Decision:** Pursue **Expressive Adventure Combat** as GoldKing's guiding combat philosophy. The approved principles are:
+
+- Control before complexity.
+- Responsive and dependable movement and defensive fundamentals.
+- Tactical positioning, timing, and readable encounters.
+- Weapons should eventually create substantially different playstyles rather than only numerical upgrades.
+- Creature behaviors should reflect their identities, motivations, and environments.
+- Increasing wealth should contribute to power while potentially attracting external danger.
+- Combat should be enjoyable independently of loot and progression rewards.
+
+**Status:** Approved Direction — approved by Quon on 2026-11-27 (high-level philosophy only).
+
+**Reasoning:** Establishes a consistent combat foundation while allowing equipment, creatures, accumulated wealth, and future discoveries to create varied combat experiences.
+
+**Existing Decisions Affected:** Advances Gameplay Foundation §9 from experimental combat preferences to an approved high-level combat philosophy. Builds on P007's promising opponent-focused combat findings and *Gold Power With Wealth-Driven External Danger* (2026-11-14). The 2026-11-17 entry's list of combat details that remain undecided is unchanged.
+
+**Questions Still Open:** Exact controls, movement-independent aiming, targeting model, aim assistance, target switching, multiple-enemy interaction, dodge behavior, attack commitment, input buffering, weapon roster, relic interactions, gold-power implementation, and combat presentation.
+
+**Not approved by this entry:** P007's target-focus implementation remains experimental evidence, not a validated production mechanic. No targeting algorithm, lock-on system, weapon roster, final input bindings, dodge timings, supernatural gold powers, or relic framework is approved.
+
+**Current investigation (2026-11-27):** The active design investigation is the **Combat Controls & Interaction Model** — independent movement and attack direction; direct directional aiming versus explicit opponent focus; conservative automatic aiming assistance; target acquisition, switching, and release; multi-enemy attack geometry; directional and neutral-input dodge behavior; attack commitment, cancellation, and input buffering; keyboard/mouse and controller parity; sprite facing versus actual attack geometry. Each remains a Strong Recommendation, Experimental Idea, or Open Question as recorded in Gameplay Foundation §9. A parallel investigation covers expressive prototype assets, inexpensive asset sourcing, reusable animation workflows, and minimum evaluable presentation; no asset pack, art tool, animation pipeline, or generative AI workflow is approved.
 
 ---
 
@@ -913,8 +1024,8 @@ Individual encounters may still use controlled arenas when appropriate.
 - Final settlement size
 - Settlement characters, followers, and specialist services (Experimental Ideas; see Gameplay Foundation §6)
 - Whether reputation, influence, or legendary status is communicated mechanically, and how
-- Combat identity: weapons, relic combinations, defensive mechanics (current preferences in Gameplay Foundation §9)
-- Combat targeting and facing: P007 found opponent-focused facing promising (Iterate, 2026-11-17); the production targeting model, multiple-enemy targeting, and directional precision are open
+- Combat identity: weapons, relic combinations, defensive mechanics (high-level Expressive Adventure Combat philosophy approved 2026-11-27; specifics in Gameplay Foundation §9 remain open)
+- Combat targeting and facing: P007 found opponent-focused facing promising (Iterate, 2026-11-17); the production targeting model, multiple-enemy targeting, and directional precision are open; under investigation as the Combat Controls & Interaction Model (2026-11-27)
 - Expedition milestone layers and regional variety (Experimental Ideas; see Gameplay Foundation §10)
 - Whether the settlement becomes a new kingdom
 - Potential old-kingdom vs. new-kingdom narrative choice
