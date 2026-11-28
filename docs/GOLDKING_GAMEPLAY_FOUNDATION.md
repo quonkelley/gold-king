@@ -2,6 +2,7 @@
 
 **Status:** Working design document  
 **Version:** 0.1  
+**Last Updated:** 2026-11-27 (§9 revised to record the approved Expressive Adventure Combat philosophy)  
 **Purpose:** Capture approved gameplay/presentation direction while keeping unresolved systems clearly marked as open.  
 **Note:** These decisions guide prototyping and may still change when playtesting reveals better answers.
 
@@ -216,26 +217,54 @@ Generic material inventories such as large quantities of wood, stone, leather, i
 
 ---
 
-## 9. Combat Identity — Current Design Preferences
-*Status: Experimental Ideas / Quon's current design preferences (2026-11-15). Not Approved Direction for any combat system.*
+## 9. Combat Identity
 
-Current preference:
+### Approved Direction: Expressive Adventure Combat
+*Status: Approved Direction — high-level philosophy only (approved by Quon, 2026-11-27; Decision Log, "Expressive Adventure Combat Philosophy").*
+
+- **Control before complexity.**
+- Responsive and dependable movement and defensive fundamentals.
+- Tactical positioning, timing, and readable encounters.
+- Weapons should eventually create substantially different playstyles rather than only numerical upgrades.
+- Creature behaviors should reflect their identities, motivations, and environments.
+- Increasing wealth should contribute to power while potentially attracting external danger (see §5).
+- Combat should be enjoyable independently of loot and progression rewards.
+
+This philosophy does **not** approve a targeting algorithm, lock-on system, weapon roster, final input bindings, dodge timings, supernatural gold powers, or relic framework. No synergy framework, combat architecture, or implementation sequence is approved.
+
+### Earlier Design Preferences (2026-11-15)
+*Status: Quon's earlier preferences. Their broad intent is now carried by the approved philosophy above; the specific weapon/relic items below remain Experimental Ideas.*
 
 > **Consistent, responsive movement and defensive fundamentals, with offensive combat styles that can change substantially depending on weapons, enemies, and environments.**
 
 - Combat should balance fast, aggressive action with deliberate positioning and timing.
 - Combat rhythm may vary with the equipped weapon and the area or encounter.
 - GoldKing should remain a substantial action game: fighting, survival, dangerous encounters, obstacles, and dungeons.
-- Strong interest in a hybrid of diverse weapons and relic combinations.
+- Strong interest in a hybrid of diverse weapons and relic combinations. *(Experimental Idea)*
 - Weapons may significantly change attack patterns and fighting styles.
-- Relics and special discoveries may modify weapons and produce interesting combinations.
+- Relics and special discoveries may modify weapons and produce interesting combinations. *(Experimental Idea)*
 - The Gold King's personality should stay recognizable across builds; his greed, charisma, pride, and relationship with gold may inspire distinctive gameplay possibilities.
 
-**Open Questions:** combat controls and aiming; dodge/defensive mechanics; weapon types and equipment slots; relic behavior and synergy rules; temporary vs. permanent combat abilities; weapon discovery and unlock rules; combat progression; enemy designs and balancing; supernatural gold powers and Midas-inspired abilities (see §5; not canon).
+### Promising Prototype Evidence (P007)
+**P007 (concluded 2026-11-17, Iterate):** facing derived from the opponent (lightweight target focus) gave Quon much greater perceived control and engagement than facing derived from movement. This is promising evidence that informs the approved philosophy; it is **not** a validated production mechanic. The targeting model, its controls, eight-direction precision, and all P007 timings and values remain Prototype Assumptions. Dodge feel and enemy readability could not be judged apart from placeholder presentation. See `GOLDKING_PROTOTYPE_LOG.md`.
 
-No weapon roster, synergy framework, combat architecture, or implementation sequence is approved.
+### Current Investigation: Combat Controls & Interaction Model (2026-11-27)
+*Status: Active design investigation. Every item is a Strong Recommendation, Experimental Idea, or Open Question — none is approved.*
 
-**Prototype evidence (P007, concluded 2026-11-17, Iterate):** facing derived from the opponent (lightweight target focus) gave Quon much greater perceived control and engagement than facing derived from movement. This is a promising Experimental Idea for "combat controls and aiming", not Approved Direction; the targeting model, its controls, eight-direction precision, and all P007 timings and values remain Prototype Assumptions. Dodge feel and enemy readability could not be judged apart from placeholder presentation.
+- Independent movement and attack direction
+- Direct directional aiming versus explicit opponent focus
+- Conservative automatic aiming assistance
+- Target acquisition, switching, and release
+- Multi-enemy attack geometry
+- Directional and neutral-input dodge behavior
+- Attack commitment, cancellation, and input buffering
+- Keyboard/mouse and controller control parity
+- Sprite facing versus actual attack geometry
+
+A parallel investigation covers expressive prototype assets, inexpensive asset sourcing, reusable animation workflows, and minimum evaluable presentation. No asset pack, art tool, animation pipeline, or generative AI workflow is approved.
+
+### Open Questions
+Exact controls and aiming; movement-independent aiming; targeting model and aim assistance; target switching; multiple-enemy interaction; dodge/defensive mechanics; attack commitment and input buffering; weapon types, roster, and equipment slots; relic behavior and synergy rules; temporary vs. permanent combat abilities; weapon discovery and unlock rules; combat progression; enemy designs and balancing; combat presentation; gold-power implementation, supernatural gold powers, and Midas-inspired abilities (see §5; not canon).
 
 ---
 
