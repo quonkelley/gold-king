@@ -1,9 +1,9 @@
 # GoldKing — The First Adventures | Working Narrative & Experience Reference v0.2
 
-**Date:** 2026-11-27 (v0.1: 2026-11-23)  
+**Date:** 2026-11-27 (v0.1: 2026-11-23); treasure design guidance added 2026-11-29  
 **Status:** Creative exploration, not an approved quest plan, world map, combat roster, production milestone, or Established Canon.  
 **Authority:** `GOLDKING_CONTEXT.md`, `GOLDKING_DECISION_LOG.md`, `GOLDKING_GAMEPLAY_FOUNDATION.md`, `GOLDKING_PROTOTYPE_LOG.md`. If this file disagrees with them, they win. Approved narrative characters include the Gold King, Wanderer Between (broad foundation), and Royal Confidant / interim Steward.  
-**Approved Direction referenced here (Decision Log):** Early Merchant Encounter and Practical Shop Access (2026-11-23); Merchant Character and Cooperative Introduction, Sunseed Incident Creative Direction, Glimmer Creature and Waystation Encounter Direction, Adventure 01 Working Creative Blueprint, and Expressive Adventure Combat Philosophy (all 2026-11-27). Only the wording recorded in those entries is approved; everything else below is exploratory.  
+**Approved Direction referenced here (Decision Log):** Early Merchant Encounter and Practical Shop Access (2026-11-23); Merchant Character and Cooperative Introduction, Sunseed Incident Creative Direction, Glimmer Creature and Waystation Encounter Direction, Adventure 01 Working Creative Blueprint, and Expressive Adventure Combat Philosophy (all 2026-11-27); Layered Gold & Treasure Acquisition, Hidden Treasure & Knowledge-Based Discovery, Contextual Enemy and Natural Wealth, Reward Variety & Heroic Prosperity, Treasure-Driven Expedition Pacing, and Treasure-Hunting Player Fantasy & Expressive Character Direction (all 2026-11-28). Only the wording recorded in those entries is approved; everything else below is exploratory.  
 **Provenance:** Renamed from `GOLDKING_EARLY_ADVENTURES_WORKING_v0.1.md` (repository copy of `GOLDKING_EARLY_ADVENTURES_WORKING_v0.1_2026-11-23.md`). The v0.1 region names, later-adventure candidates, and character candidates are preserved below and remain **exploratory**.
 
 **Reading key:** **[Approved]** = matches an Approved Direction entry in the Decision Log. **[Experimental]** = candidate idea, not approved. **[Open]** = unresolved.
@@ -134,6 +134,26 @@ Do not recruit every contact. The first camp can feel richer with **one** truly 
 **[Approved]** Adventure 01's fights should follow the Expressive Adventure Combat philosophy (Gameplay Foundation §9): control before complexity; readable encounters; creature behavior that reflects identity and motivation; combat enjoyable independently of loot.
 
 **[Open]** Controls, aiming, targeting, dodge behavior, and attack commitment are under the active Combat Controls & Interaction Model investigation. P007's target focus is experimental evidence, not a validated mechanic.
+
+## Treasure design guidance for early adventures
+
+**[Approved]** The 2026-11-28 treasure directions (Gameplay Foundation §11) guide future early-adventure development. Fortune building and treasure hunting are the primary fantasies; adventure and combat are a major supporting fantasy; collecting supports rather than dominates. Early adventures may explore:
+
+- Sparse, intentionally placed loose gold that rewards movement or points toward something larger, rather than coins lining every path.
+- A mix of small and substantial discoveries, with most substantial wealth earned through exploration, combat, observation, or other effort, and some easy rewards kept for immediate satisfaction.
+- Hidden treasure with no gold trail or explicit indicator, rewarding curiosity about overlooked paths and unusual landmarks.
+- Contextual creature-associated wealth that reflects what a creature is and does; not every defeated creature drops gold.
+- Environmental clues that hint at where something valuable may be.
+- Meaningful rewards beyond currency: treasures, equipment, utility items, special items, knowledge, and new opportunities.
+- Treasure placement that shapes pacing, temptation, and the decision of when to head home; bringing wealth home is part of the adventure, though not every return needs to be difficult.
+- Knowledge obtained through characters (the merchant need not be the only source).
+- Heroic accomplishments and mutually beneficial character interactions that contribute to progression and growing recognition, while wealth, heroism, trust, and worthiness to rule stay distinct.
+
+This guidance does **not** change the Adventure 01 sequence above or add mandatory encounters. Adventure 01 is not required to contain mining, a pickaxe, a specific chest, a particular hidden cache, new characters, or any other newly brainstormed mechanic. The Sunseed, Glimmers, merchant, and waystation keep their existing statuses and boundaries.
+
+**[Experimental]** Physical chest rewards that spill out and are collected by proximity (a preferred candidate for investigation); gold attraction toward the King; light mining or a pickaxe; Glimmers guarding gold deposits or caches; specific character knowledge specialties; treasure maps; the King's eye for valuables; context-sensitive King reactions. None is approved for Adventure 01 or any other adventure.
+
+**[Open]** Chest mechanics and contents, reward frequency and values, distribution ratios, clue design, information delivery, item persistence, wealth-driven threat escalation, and extraction/failure rules. *The Anatomy of a Treasure Discovery* creative investigation (Gameplay Foundation §11) will explore treasure encounter archetypes before any treasure-focused prototype is chosen.
 
 ## Equipment/economy guardrails
 
