@@ -2,7 +2,7 @@
 
 **Status:** Working design document  
 **Version:** 0.1  
-**Last Updated:** 2026-11-27 (§9 revised to record the approved Expressive Adventure Combat philosophy)  
+**Last Updated:** 2026-11-29 (added §11 for the 2026-11-28 gold acquisition and treasure design directions; cross-references in §2, §4–§8, §10)  
 **Purpose:** Capture approved gameplay/presentation direction while keeping unresolved systems clearly marked as open.  
 **Note:** These decisions guide prototyping and may still change when playtesting reveals better answers.
 
@@ -40,6 +40,8 @@ Outdoor areas should communicate openness and physical geography. They may inclu
 
 Outdoor exploration should not feel like a sequence of enclosed combat boxes.
 
+Hidden paths, unusual landmarks, and difficult-to-reach locations are also where much of GoldKing's treasure hunting happens. Not every valuable discovery should be signposted (see §11).
+
 ### Interior Spaces
 Interiors may become tighter and more structured when appropriate: temples, caves, castles, ruins, mines, houses, crypts, and other enclosed locations.
 
@@ -74,6 +76,8 @@ An expedition is a journey away from the player's persistent settlement in pursu
 
 The player accumulates unsecured wealth while away from home.
 
+Acquiring wealth and successfully bringing it home are two complementary parts of the expedition experience (Approved Direction, 2026-11-28; see §11). How the return journey is made dangerous, and what happens to unsecured wealth on failure, remain unresolved.
+
 ### Prototype Assumption: Losing Unsecured Gold and Treasure
 *Status: Prototype Assumption (see Decision Log). Not finalized design.*
 
@@ -98,6 +102,8 @@ Gold is intended to be one of the central gameplay systems rather than merely a 
 - Gold is more than simple currency. It is a major source of desire, power, risk, and temptation, and connects to the game's themes of greed and "enough."
 - The player actively seeks and collects large quantities of gold.
 - The King's current amount of carried wealth should be communicated visually through animation, posture, appearance, sound, and/or carried treasure.
+
+How gold is acquired follows the **layered approach** in §11 (Approved Direction, 2026-11-28): gold stays abundant and satisfying, but most substantial wealth comes from discoveries and accomplishments rather than coins scattered along paths. Scattered gold is a supporting method, not the primary source of wealth.
 
 ### Approved Direction: Gold Power With Wealth-Driven External Danger
 *Status: Approved Direction (Decision Log, 2026-11-14), informed by P003.*
@@ -170,6 +176,8 @@ Much of the ordinary growth of the settlement can happen automatically as people
 Follower recruitment rules, NPC jobs, automated production, settlement layouts, building upgrades, and any castle progression sequence are not defined.
 
 ### Open Questions: Reputation, Influence, and Legendary Status
+*Status Note (2026-11-28):* Quests, services, commercial opportunities, helping characters, and heroic accomplishments contributing to progression, and the King's growing opportunity for heroic or legendary recognition supporting the settlement's organic growth, are now Approved Direction (*Reward Variety & Heroic Prosperity*; see §11). The mechanics and communication below remain open.
+
 Whether the King's growing status could be communicated through more followers, increased recognition, new opportunities, visible settlement development, influence or reputation, or heroism, renown, or legendary status.
 
 "Reputation/influence" above names a possible growth driver only. No progression currency, reputation meter, faction system, or status formula is defined or approved.
@@ -189,6 +197,8 @@ GoldKing currently has two complementary gameplay phases.
 `Return → Secure Haul → See What Changed → Interact With Characters → Invest/Unlock → Prepare → Choose Next Destination → Depart`
 
 "Become Stronger and More Exposed to Danger" follows the 2026-11-14 Approved Direction in §5 (it previously read "Become Stronger/Heavier"); its exact mechanics are unresolved. "Return or Fail" depends on the Prototype Assumption in §4 and may change with prototype evidence. The two-phase structure itself is the approved direction.
+
+Where treasure is placed, how hard it is to reach, and how valuable it is should deliberately shape the "Decide Whether to Push Further" and "Return" steps (Approved Direction, 2026-11-28; see §11).
 
 The two phases should feed each other.
 
@@ -214,6 +224,8 @@ Valuable objects that can be brought home, collected, displayed, sold, given awa
 Rare discoveries that matter because of their unique function rather than simply their sale price. They may affect story, mythology, powers, abilities, characters, world access, exploration, or permanent gameplay options.
 
 Generic material inventories such as large quantities of wood, stone, leather, iron, etc. are currently discouraged unless a later mechanic creates a strong specific reason for them.
+
+**Reward variety (Approved Direction, 2026-11-28; see §11):** gold stays central, but discoveries should also include valuable treasures, weapons and equipment, useful exploration or utility items, special items and relics, and knowledge or new opportunities. These examples sit within the categories above and do not add formal inventory categories. A weapon, utility item, or special discovery can be as exciting as a substantial fortune.
 
 ---
 
@@ -282,6 +294,73 @@ Possible reasons to explore:
 - Treasure, relics, unusual weapons, important characters, mythology, and folklore.
 
 No biome list, region names, quest system, environmental mechanics, reward requirements, or milestone formulas are approved. Example region types raised in discussion are not world canon.
+
+*Status Note (2026-11-28):* Hidden and knowledge-based treasure discovery, and treasure placement as an expedition-pacing tool, are now Approved Direction (see §11). The milestone layers and regional-variety ideas above remain Experimental Ideas.
+
+---
+
+## 11. Gold & Treasure Acquisition and Treasure-Hunting Identity
+*Status: Approved Direction — high-level creative direction only (approved 2026-11-28; Decision Log, six entries dated 2026-11-28). Not Established Canon and not implementation authorization. Items marked Experimental, Open, or Deferred below keep those statuses.*
+
+### Player Fantasies
+- **Primary:** the **Fortune Builder** (accumulating wealth, growing powerful, rebuilding prosperity, visibly seeing the results) and the **Treasure Hunter** (discovering valuable objects, hidden locations, forgotten fortunes, and extraordinary secrets through adventure and curiosity). These receive the greatest creative emphasis.
+- **Major supporting:** the **Adventurer** — overcoming enemies, mastering combat, surviving dangerous journeys, performing heroic deeds. Adventure and combat remain substantial parts of GoldKing (see §9).
+- **Supporting pleasure:** the **Collector** — the immediate sensory satisfaction of gathering gold, items, and valuables. It supports the experience rather than dominating it; GoldKing should not become primarily a collectathon or a game about collecting every pickup in an environment.
+
+The Gold King should be an expressive, animated, charismatic protagonist whose reactions add to the enjoyment of discovery and accomplishment. Reactions should be developed incrementally; roughly three to five reactions to common events is a potential starting scope, not an approved roster or requirement.
+
+### Layered Acquisition
+- Gold stays abundant, desirable, and satisfying to acquire, but wealth is **not** uniformly scattered or primarily collected as individual coins along paths.
+- **Scattered gold is a supporting method:** occasional immediate satisfaction, rewarding movement and exploration, guiding players toward locations, landmarks, or larger discoveries, and providing environmental clues.
+- **Substantial wealth** comes from chests, strongboxes, caches, guarded treasures, environmental discoveries, and earned rewards, and should generally require meaningful effort: exploration, combat, observation, environmental challenges, knowledge, preparation, or other accomplishments. Some easily accessible rewards remain for variety and immediate satisfaction.
+- Reward opportunities are plentiful overall but vary considerably in accessibility, difficulty, frequency, and value: **an abundance of potential reward opportunities, not an abundance of effortless gold.**
+- The layered approach has been selected. Future experiments should evaluate and refine it rather than reopen a comparison of scattered-only, concentrated-only, and hybrid distribution without a meaningful reason.
+- P002's floating gold, automatic proximity collection, provisional pouch, and feedback implementation remain Prototype Assumptions (see the Prototype Log).
+
+### Hidden and Knowledge-Based Discovery
+- Treasure can be found through observation, curiosity, hidden or overlooked paths, unusual landmarks, difficult-to-reach locations, information from characters, and rumors, stories, and knowledge of the world.
+- Not every valuable discovery should have obvious guidance. Scattered gold may sometimes lead the way, but investigating places with no gold trail or reward indicator should also pay off.
+- Hidden treasures are relatively uncommon and vary in value. Chests and caches preserve anticipation and uncertainty about their contents; not every discovery needs a major payoff.
+- Knowledgeable characters contribute to treasure hunting, potentially with different areas of expertise. The merchant is not the world's only source of information.
+
+### Natural and Contextual Wealth
+- Natural gold (rivers, caves, exposed deposits, other geographically appropriate places) should generally be **uncommon**. Widespread deposits in ordinary environments should be avoided; the current preference is for only one or two exceptionally gold-rich regions across the game (a preference, not a region count or world-map requirement).
+- Light mining interactions may be explored, but GoldKing should not become a resource-gathering, mining, or refining game.
+- Enemy-associated wealth should reflect a creature's identity, behavior, possessions, and environment. Not every defeated creature drops gold; creatures may carry, discover, steal, collect, abandon, or guard valuables. The approved Glimmer behavioral foundation is unchanged.
+
+### Reward Variety and Heroic Prosperity
+- Rewards include meaningful non-gold discoveries (see §8). Quests, services, commercial opportunities, helping characters, and heroic accomplishments contribute meaningfully to the King's progression, and he should increasingly have opportunities for heroic or legendary recognition that supports the settlement's organic growth (see §6).
+- Wealth, power, influence, legendary accomplishments, trust, and worthiness to rule stay distinct (`GOLDKING_CONTEXT.md`). Becoming heroic or legendary does not mean the King has earned his former kingdom's trust or the throne. His desire to regain his original kingdom remains, and the settlement is not an intentional replacement kingdom.
+
+### Treasure-Driven Expedition Pacing
+- Treasure placement, accessibility, and significance are an **expedition-design tool**, shaping exploration motivation, navigation, curiosity, challenge, accomplishment, temptation to keep exploring, risk-versus-reward choices, and when to return home.
+- Acquisition and successful return are complementary: substantial wealth generally involves meaningful challenge, and bringing it home may involve further danger, survival, navigation, or risk-management decisions. Not every acquisition or return needs to be difficult.
+- Ordinary gold accumulation still does not automatically impair normal traversal (§5).
+
+### Experimental Ideas (not approved)
+Chest contents spilling into the environment for physical collection (physical chest rewards collected through proximity is a preferred candidate for investigation, not an approved mechanic); automatic or limited-radius attraction of released gold toward the King; light mining; pickaxe acquisition and use; specific Glimmer interactions with gold deposits or treasure caches; specific NPC knowledge specialties (for example commerce, treasure hunting, regional geography, natural gold sources, folklore, craftsmanship, local history); treasure-map interactions; unique supernatural sources of gold; legendary hoards; the King's expertise in identifying valuable objects; context-sensitive character reactions; specific treasure encounter archetypes; individual reward-delivery and discovery experiments.
+
+### Open Questions
+Exact chest interaction mechanics; authored versus randomized chest contents; final gold collection and feedback behavior; reward distribution ratios; the gold and treasure economy; exact reward frequency and values; item persistence and inventory behavior; wealth-driven threat escalation; extraction and failure rules; environmental clue design and secret accessibility; information delivery; specific character reactions and presentation; future prototype scope; First Integrated Playable scope.
+
+### Deferred
+Breakable environmental objects as reward sources (pending later testing); dedicated puzzle mechanics; complex mining, refining, and resource-gathering systems; expanded crafting systems; large-scale loot rarity or randomized stat systems unless later justified.
+
+### Not Approved
+Randomized loot tables, gambling mechanics, color-coded rarities, randomized stat rolls, equipment rarity frameworks, additional progression currencies, expanded crafting inventories, reputation meters, a treasure-map framework, a mining system, creature loot tables, automatic danger scaling, enemy-spawning formulas, forced return encounters, loss of all unsecured wealth as a final rule, an animation system or reaction roster, or a production loot architecture.
+
+### Creative References
+Useful ongoing references for treasure and adventure design. They inform discussion only; no reference game's mechanics are requirements for GoldKing.
+- **Tunic** — environmental mysteries, hidden paths, knowledge-based discovery, curiosity, controlled-camera exploration. Of particular interest for future exploration and treasure encounter design.
+- **Sea of Thieves** — treasure hunting, physical wealth, temptation, dangerous journeys, securing fortunes.
+- **Enter the Gungeon** — exciting chest discoveries, meaningful items, combat mastery, gameplay-changing equipment.
+- **Ratchet & Clank** — collection satisfaction, reward feedback, abundance, destruction, weapon variety, spending.
+- **Jak and Daxter** — connected environments, adventure, layered rewards, character personality.
+
+### Prototype Boundaries and Next Creative Investigation
+- The P001–P007 cycle remains concluded; the First Integrated Playable remains in planning. Its implementation, scope, architecture, and asset pipeline are not authorized by these directions. No new prototype identifier, feature specification, or implementation task is created.
+- Future treasure experiments should prioritize the layered approach. There is interest in more experiential prototypes with enough environmental presentation, recognizable treasure assets, animation, sound, and collection feedback to judge treasure discovery fairly. AI-assisted development may reduce implementation effort, but no AI workflow, asset-generation pipeline, asset pack, animation workflow, or expanded production scope is approved. Experiment scope remains subject to separate review and approval.
+- **Upcoming creative investigation: *The Anatomy of a Treasure Discovery*.** Purpose: explore reusable treasure encounter archetypes that support this direction (environmental discovery; hidden and visible opportunities; guarded treasure; knowledge-based hunting; natural and supernatural wealth; anticipation and reward uncertainty; environmental and combat challenges; temptation and acquisition risk; memorable encounters; reward delivery and character expression). It precedes selecting or authorizing any treasure-focused prototype. A future working reference, `working/GOLDKING_TREASURE_DESIGN_WORKING_v0.1.md` (*GoldKing — Treasure Design & Discovery Framework*), has been proposed but will not be created until the investigation produces enough material. This is not a production milestone.
 
 ---
 
