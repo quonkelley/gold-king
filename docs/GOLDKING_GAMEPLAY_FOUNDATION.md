@@ -2,7 +2,7 @@
 
 **Status:** Working design document  
 **Version:** 0.1  
-**Last Updated:** 2026-11-29 (added §11 for the 2026-11-28 gold acquisition and treasure design directions; cross-references in §2, §4–§8, §10)  
+**Last Updated:** 2026-11-29 (added §11 for the 2026-11-28 gold acquisition and treasure design directions; cross-references in §2, §4–§8, §10)\
 **Purpose:** Capture approved gameplay/presentation direction while keeping unresolved systems clearly marked as open.  
 **Note:** These decisions guide prototyping and may still change when playtesting reveals better answers.
 
@@ -314,7 +314,7 @@ The Gold King should be an expressive, animated, charismatic protagonist whose r
 - **Scattered gold is a supporting method:** occasional immediate satisfaction, rewarding movement and exploration, guiding players toward locations, landmarks, or larger discoveries, and providing environmental clues.
 - **Substantial wealth** comes from chests, strongboxes, caches, guarded treasures, environmental discoveries, and earned rewards, and should generally require meaningful effort: exploration, combat, observation, environmental challenges, knowledge, preparation, or other accomplishments. Some easily accessible rewards remain for variety and immediate satisfaction.
 - Reward opportunities are plentiful overall but vary considerably in accessibility, difficulty, frequency, and value: **an abundance of potential reward opportunities, not an abundance of effortless gold.**
-- The layered approach has been selected. Future experiments should evaluate and refine it rather than reopen a comparison of scattered-only, concentrated-only, and hybrid distribution without a meaningful reason.
+- The layered approach has been selected. A scattered-only vs. concentrated-only vs. hybrid comparison was proposed during external design exploration but was never a repository specification or authorized prototype; future experiments should evaluate and refine the layered approach rather than reopen that comparison without a meaningful reason.
 - P002's floating gold, automatic proximity collection, provisional pouch, and feedback implementation remain Prototype Assumptions (see the Prototype Log).
 
 ### Hidden and Knowledge-Based Discovery
