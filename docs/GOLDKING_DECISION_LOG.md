@@ -875,13 +875,13 @@ Reward opportunities should be plentiful overall but vary considerably in access
 
 The intended experience is **an abundance of potential reward opportunities rather than an abundance of effortless gold**.
 
-**Status:** Approved Direction — approved 2026-11-28. Not Established Canon and not implementation authorization.
+**Status:** Approved Direction — approved by Quon on 2026-11-28. Not Established Canon and not implementation authorization.
 
 **Reasoning:** Preserves the satisfying collection interactions explored in P002 while strengthening GoldKing's treasure-hunting, adventure, challenge, and fortune-building identity.
 
 **Existing Decisions Affected:** Builds on gold as a central and desirable gameplay resource (Gameplay Foundation §5), *Focused Expedition Loot Philosophy* (2026-11-11), *Continuous, Open-Feeling Zones* (2026-11-11), and *Gold Power With Wealth-Driven External Danger* (2026-11-14). Informed by the P002 Gold Collection findings (`GOLDKING_PROTOTYPE_LOG.md`), which are unchanged. P002's floating gold, automatic proximity collection, provisional pouch, and exact feedback implementation remain **Prototype Assumptions**.
 
-**Selection note:** A previously proposed comparison between exclusively scattered, concentrated, and hybrid reward distributions is no longer a recommended design-selection experiment; the hybrid/layered approach has been selected as the creative direction. Future experiments should evaluate and refine that approach rather than reopen the three-way comparison without a meaningful reason.
+**Selection note:** A comparison between exclusively scattered, concentrated, and hybrid treasure distribution was proposed as a creative experiment during external (ChatGPT-based) design exploration. It was never an approved repository feature specification, an authorized prototype, or an established gameplay mechanic, so no repository specification is superseded. With the layered/hybrid approach now selected as the Approved Direction, that comparison is no longer a recommended design-selection experiment. Future experiments should evaluate and refine layered treasure distribution rather than reopen the three-way comparison without a meaningful reason.
 
 **Questions Still Open:** Gold distribution ratios, gold values, chest interaction mechanics, authored versus randomized chest contents, final pickup and feedback behavior, reward frequency, economy balancing, and environmental layouts.
 
@@ -911,7 +911,7 @@ Hidden treasures should be relatively uncommon and vary in value. Chests and hid
 
 Knowledgeable characters should contribute to treasure hunting, with different characters potentially possessing different areas of expertise. The merchant should not be the world's only source of information.
 
-**Status:** Approved Direction — approved 2026-11-28. Not Established Canon and not implementation authorization.
+**Status:** Approved Direction — approved by Quon on 2026-11-28. Not Established Canon and not implementation authorization.
 
 **Reasoning:** Supports curiosity, independent exploration, memorable discoveries, meaningful character interactions, and a world that rewards players for understanding it.
 
@@ -935,7 +935,7 @@ Light mining interactions may be explored, but GoldKing should not become a reso
 
 Enemy-associated rewards should reflect the identity, behavior, possessions, and environment of the creature or enemy. Not every defeated creature should automatically provide gold. Creatures may carry, discover, steal, collect, abandon, or guard valuables rather than exclusively generating rewards upon defeat.
 
-**Status:** Approved Direction — approved 2026-11-28. Not Established Canon and not implementation authorization.
+**Status:** Approved Direction — approved by Quon on 2026-11-28. Not Established Canon and not implementation authorization.
 
 **Reasoning:** Gives wealth a more believable relationship with GoldKing's world while connecting exploration, combat, creature identity, and treasure discovery.
 
@@ -968,7 +968,7 @@ These examples reinforce the existing approved loot philosophy rather than creat
 
 Quests, services, commercial opportunities, helping characters, and heroic or extraordinary accomplishments should contribute meaningfully to the King's progression. As his adventures continue, the King should increasingly have opportunities to become recognized for his accomplishments and develop a heroic or legendary reputation. This should support the organic growth of his settlement and following.
 
-**Status:** Approved Direction — approved 2026-11-28. Not Established Canon and not implementation authorization.
+**Status:** Approved Direction — approved by Quon on 2026-11-28. Not Established Canon and not implementation authorization.
 
 **Reasoning:** Connects adventure, wealth, combat, exploration, progression, character relationships, and the King's evolving role in the world. Reinforces the established theme of value versus price (`GOLDKING_CONTEXT.md`) by ensuring that not every meaningful discovery can be reduced to monetary value.
 
@@ -1002,7 +1002,7 @@ Treasure distribution should contribute to:
 
 The acquisition and protection of wealth form two complementary aspects of the adventure. Obtaining substantial wealth should generally involve meaningful challenges. Successfully bringing accumulated wealth home should also contribute to the expedition experience and may involve additional danger, survival, navigation, or risk-management decisions. Preserve variety: not every treasure acquisition or return journey needs to be difficult.
 
-**Status:** Approved Direction — approved 2026-11-28. Not Established Canon and not implementation authorization.
+**Status:** Approved Direction — approved by Quon on 2026-11-28. Not Established Canon and not implementation authorization.
 
 **Reasoning:** Reinforces the approved relationship between wealth, increasing power, external danger, temptation, and satisfying homecoming. Gold and treasure placement should be treated as an important expedition-design tool rather than simply a reward-distribution task.
 
@@ -1037,7 +1037,7 @@ These fantasies should complement one another, with fortune building and treasur
 
 The Gold King should also be an expressive, animated, charismatic protagonist whose reactions contribute to the enjoyment of treasure discovery, accomplishment, and adventure. Character reactions should be developed incrementally rather than requiring an extensive animation system immediately. An initial set of approximately three to five reactions to common gameplay events is a potential starting scope, not an approved animation roster or implementation requirement.
 
-**Status:** Approved Direction — approved 2026-11-28. Not Established Canon and not implementation authorization.
+**Status:** Approved Direction — approved by Quon on 2026-11-28. Not Established Canon and not implementation authorization.
 
 **Reasoning:** Establishes a distinctive creative hierarchy for evaluating future reward systems, exploration mechanics, progression, and presentation. The King's personality should reinforce the player's enjoyment of wealth rather than exist exclusively within dialogue or cinematics.
 
