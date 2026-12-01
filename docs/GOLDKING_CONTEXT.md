@@ -10,7 +10,7 @@ Gameplay systems, presentation, level structure, and production direction should
 
 Ideas listed under **Open Questions** are not finalized canon.
 
-**Last Reviewed:** 2026-11-23
+**Last Reviewed:** 2026-12-01 (Major Inspirations: clarified Midas as the original foundational inspiration; no in-world canon changed)
 
 ---
 
@@ -172,7 +172,9 @@ GoldKing is heavily influenced by:
 
 The game may reinterpret myths and folklore rather than directly retelling them.
 
-King Midas is a major thematic influence, especially the idea that the thing a person desires most can become destructive when pursued without restraint.
+The Greek myth of King Midas is GoldKing's original foundational inspiration. The Gold King's greed, folly and downfall deliberately draw from it, especially the idea that the thing a person desires most can become destructive when pursued without restraint. The golden touch, gold-related powers and the river motif associated with washing away Midas's power are important creative directions for further development; the precise events, abilities and supernatural rules remain unresolved.
+
+*Status (2026-12-01):* This describes creative provenance approved by Quon (Decision Log, "Foundational Midas Influence & Gold Powers"), not a new in-world event. The established account of the King's greed-driven neglect and justified overthrow is unchanged. Whether his obsession has a magical origin, whether gold provides supernatural abilities, and whether there is a literal Midas-like curse remain Open Questions below.
 
 ---
 
