@@ -579,10 +579,13 @@ Folklore and historical leads: Ovid's *Metamorphoses*, Book XI (Midas and Pactol
 
 ### 15.5 Handoff and next steps
 
-1. Review this working reference and accompanying decision drafts.
-2. Integrate the reference and approved principle updates through the established repository review workflow; synchronize Project Sources after merge.
-3. Discuss treasure-focused experiment scope alongside the First Integrated Playable planning and art/combat dependencies. No implementation starts without separate authorization.
-4. Carry Midas-inspired gold powers, the river's narrative significance, boss-associated hoards and storyteller development into their dedicated future investigations.
-5. Reconsider design assumptions when playable evidence contradicts them. Preserve historical findings and update decision status transparently.
+**Completed (2026-12-01):** The initial treasure-design workshop and the review of this working reference are complete. This reference has been integrated into the repository, and the seven consolidated Approved Directions are recorded in the Decision Log (entries dated 2026-12-01).
+
+**Next steps:**
+
+1. Synchronize the updated documents with Project Sources after the documentation branch is successfully merged.
+2. Treasure-focused prototype planning remains a future investigation, to be considered alongside First Integrated Playable planning and art/combat dependencies. It requires separate approval; no implementation starts without separate authorization.
+3. Carry Midas-inspired gold powers, the river's narrative significance, boss-associated hoards, storyteller development and other unresolved concepts into their dedicated future investigations.
+4. Reconsider design assumptions when playable evidence contradicts them. Preserve historical findings and update decision status transparently.
 
 > Chats are the workshop. Project documents are the memory. Playable prototypes are the evidence.
