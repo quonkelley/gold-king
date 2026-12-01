@@ -2,7 +2,7 @@
 
 **Status:** Working design document  
 **Version:** 0.1  
-**Last Updated:** 2026-11-29 (added §11 for the 2026-11-28 gold acquisition and treasure design directions; cross-references in §2, §4–§8, §10)\
+**Last Updated:** 2026-12-01 (documentation-only: added §1 Visual Development Working Reference cross-reference; approved presentation direction unchanged); 2026-11-29 (added §11 for the 2026-11-28 gold acquisition and treasure design directions; cross-references in §2, §4–§8, §10)\
 **Purpose:** Capture approved gameplay/presentation direction while keeping unresolved systems clearly marked as open.  
 **Note:** These decisions guide prototyping and may still change when playtesting reveals better answers.
 
@@ -28,6 +28,10 @@ GoldKing will use a **2.5D top-down presentation built from 3D environments and 
 This format preserves strong combat readability, expressive character art, environmental depth, visible elevation, physical treasure and gold, exploration, secrets, authored visual composition, and a more manageable production scope than full 3D character production.
 
 The goal is not to imitate Enter the Gungeon, The Binding of Isaac, or Cult of the Lamb mechanically. Those games are useful references for camera readability and presentation, but GoldKing should develop its own combat, exploration, world, and progression identity.
+
+### Visual Development Working Reference
+
+**Status: Creative exploration only (2026-12-01).** See `working/GOLDKING_ART_DIRECTION_WORKING_v0.1.md` for the initial artistic preferences, exploratory Gold King character brief, physique and costume investigations, and recommended visual development workflow. This reference builds on the approved 2.5D presentation, Expressive Adventure Combat (§9), and expressive-character direction (§11). It does not approve a final character design, art style, rendering technique, animation roster, asset production pipeline, or First Integrated Playable artwork scope. The approved presentation direction above remains unchanged.
 
 ---
 

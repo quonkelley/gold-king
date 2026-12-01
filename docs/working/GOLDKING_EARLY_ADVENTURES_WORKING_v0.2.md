@@ -1,6 +1,6 @@
 # GoldKing — The First Adventures | Working Narrative & Experience Reference v0.2
 
-**Date:** 2026-11-27 (v0.1: 2026-11-23); treasure design guidance added 2026-11-29\
+**Date:** 2026-11-27 (v0.1: 2026-11-23); treasure design guidance added 2026-11-29; opening character-acting visual development note added 2026-12-01\
 **Status:** Creative exploration, not an approved quest plan, world map, combat roster, production milestone, or Established Canon.  
 **Authority:** `GOLDKING_CONTEXT.md`, `GOLDKING_DECISION_LOG.md`, `GOLDKING_GAMEPLAY_FOUNDATION.md`, `GOLDKING_PROTOTYPE_LOG.md`. If this file disagrees with them, they win. Approved narrative characters include the Gold King, Wanderer Between (broad foundation), and Royal Confidant / interim Steward.  
 **Approved Direction referenced here (Decision Log):** Early Merchant Encounter and Practical Shop Access (2026-11-23); Merchant Character and Cooperative Introduction, Sunseed Incident Creative Direction, Glimmer Creature and Waystation Encounter Direction, Adventure 01 Working Creative Blueprint, and Expressive Adventure Combat Philosophy (all 2026-11-27); Layered Gold & Treasure Acquisition, Hidden Treasure & Knowledge-Based Discovery, Contextual Enemy and Natural Wealth, Reward Variety & Heroic Prosperity, Treasure-Driven Expedition Pacing, and Treasure-Hunting Player Fantasy & Expressive Character Direction (all 2026-11-28). Only the wording recorded in those entries is approved; everything else below is exploratory.\
@@ -48,6 +48,8 @@ The first adventures should make the player enjoy being a charismatic, humbled b
 - **King's intent:** recover a single coin, find somewhere to sleep, indignantly insist his exile will be temporary.
 - **Experience:** brief authored expulsion, playable overlook/camp discovery, first low-stakes gold detour, discover a worn starting weapon or improvised tool. The King has lost his resources and authority, not his basic competence or personality.
 - **Narrative hook:** a trail of disturbed freight points to recent trouble farther down the road. Avoid prolonged expositional dialogue.
+
+**[Experimental] Opening character acting — visual development note (2026-12-01):** Quon's original opening-scene preference is for the King to be cast out onto his backside, skid across the ground, get up and rub his backside, and experience a brief moment of defeat. His pride and dignity should remain apparent despite the physical comedy. An exploratory continuation has him regain composure and renew his determination. Explore how posture, gesture and remaining clothing communicate former royalty without relying on a crown; exact costume, props, staging, dialogue, timing and transition to player control remain unresolved. Preserve the established angry-mob expulsion and its serious consequences alongside the humor. See `working/GOLDKING_ART_DIRECTION_WORKING_v0.1.md` for the exploratory character brief and acting studies. This note does not change the approved Adventure 01 sequence or establish a finalized cinematic or new gameplay/animation requirements.
 
 ### The merchant relationship
 
