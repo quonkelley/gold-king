@@ -1,6 +1,6 @@
 # GoldKing — The First Adventures | Working Narrative & Experience Reference v0.2
 
-**Date:** 2026-11-27 (v0.1: 2026-11-23); treasure design guidance added 2026-11-29; opening character-acting visual development note added 2026-12-01\
+**Date:** 2026-11-27 (v0.1: 2026-11-23); treasure design guidance added 2026-11-29; opening character-acting visual development note and treasure framework cross-reference added 2026-12-01\
 **Status:** Creative exploration, not an approved quest plan, world map, combat roster, production milestone, or Established Canon.  
 **Authority:** `GOLDKING_CONTEXT.md`, `GOLDKING_DECISION_LOG.md`, `GOLDKING_GAMEPLAY_FOUNDATION.md`, `GOLDKING_PROTOTYPE_LOG.md`. If this file disagrees with them, they win. Approved narrative characters include the Gold King, Wanderer Between (broad foundation), and Royal Confidant / interim Steward.  
 **Approved Direction referenced here (Decision Log):** Early Merchant Encounter and Practical Shop Access (2026-11-23); Merchant Character and Cooperative Introduction, Sunseed Incident Creative Direction, Glimmer Creature and Waystation Encounter Direction, Adventure 01 Working Creative Blueprint, and Expressive Adventure Combat Philosophy (all 2026-11-27); Layered Gold & Treasure Acquisition, Hidden Treasure & Knowledge-Based Discovery, Contextual Enemy and Natural Wealth, Reward Variety & Heroic Prosperity, Treasure-Driven Expedition Pacing, and Treasure-Hunting Player Fantasy & Expressive Character Direction (all 2026-11-28). Only the wording recorded in those entries is approved; everything else below is exploratory.\
@@ -156,6 +156,8 @@ This guidance does **not** change the Adventure 01 sequence above or add mandato
 **[Experimental]** Physical chest rewards that spill out and are collected by proximity (a preferred candidate for investigation); gold attraction toward the King; light mining or a pickaxe; Glimmers guarding gold deposits or caches; specific character knowledge specialties; treasure maps; the King's eye for valuables; context-sensitive King reactions. None is approved for Adventure 01 or any other adventure.
 
 **[Open]** Chest mechanics and contents, reward frequency and values, distribution ratios, clue design, information delivery, item persistence, wealth-driven threat escalation, and extraction/failure rules. *The Anatomy of a Treasure Discovery* creative investigation (Gameplay Foundation §11) will explore treasure encounter archetypes before any treasure-focused prototype is chosen.
+
+**Cross-reference (2026-12-01):** That investigation is now consolidated in `working/GOLDKING_TREASURE_DESIGN_WORKING_v0.1.md`. The principles Quon approved on 2026-12-01 (layered/regional mystery, discovery iceberg and diverse treasure challenges, folklore-inspired identity, mixed persistence, ordinary/extraordinary wealth, local supernatural consistency, and the foundational Midas influence) can guide future early-adventure development. They add no content to Adventure 01: no new treasure type, mining, Golden Egg, storyteller, boss hoard, region, or location is required, and the Sunseed, Glimmer, merchant, and waystation statuses above are unchanged.
 
 ## Equipment/economy guardrails
 

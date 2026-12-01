@@ -2,7 +2,7 @@
 
 **Status:** Working design document  
 **Version:** 0.1  
-**Last Updated:** 2026-12-01 (documentation-only: added §1 Visual Development Working Reference cross-reference; approved presentation direction unchanged); 2026-11-29 (added §11 for the 2026-11-28 gold acquisition and treasure design directions; cross-references in §2, §4–§8, §10)\
+**Last Updated:** 2026-12-01 (added §11 subsections for the 2026-12-01 treasure-discovery and mythology directions, replaced the completed *Anatomy of a Treasure Discovery* note, updated the §5 gold-powers status, and added cross-references in §2, §4, §8–§10); 2026-12-01 (documentation-only: added §1 Visual Development Working Reference cross-reference; approved presentation direction unchanged); 2026-11-29 (added §11 for the 2026-11-28 gold acquisition and treasure design directions; cross-references in §2, §4–§8, §10)\
 **Purpose:** Capture approved gameplay/presentation direction while keeping unresolved systems clearly marked as open.  
 **Note:** These decisions guide prototyping and may still change when playtesting reveals better answers.
 
@@ -44,7 +44,7 @@ Outdoor areas should communicate openness and physical geography. They may inclu
 
 Outdoor exploration should not feel like a sequence of enclosed combat boxes.
 
-Hidden paths, unusual landmarks, and difficult-to-reach locations are also where much of GoldKing's treasure hunting happens. Not every valuable discovery should be signposted (see §11).
+Hidden paths, unusual landmarks, and difficult-to-reach locations are also where much of GoldKing's treasure hunting happens. Not every valuable discovery should be signposted (see §11). Mystery is layered throughout the world, with intensity varying by region and contrasting pockets within a region (Approved Direction, 2026-12-01; see §11); no specific region, biome, or location is approved.
 
 ### Interior Spaces
 Interiors may become tighter and more structured when appropriate: temples, caves, castles, ruins, mines, houses, crypts, and other enclosed locations.
@@ -81,6 +81,8 @@ An expedition is a journey away from the player's persistent settlement in pursu
 The player accumulates unsecured wealth while away from home.
 
 Acquiring wealth and successfully bringing it home are two complementary parts of the expedition experience (Approved Direction, 2026-11-28; see §11). How the return journey is made dangerous, and what happens to unsecured wealth on failure, remain unresolved.
+
+Revisiting places should draw on a conceptual mix of permanent, renewable, and emergent discoveries rather than one universal reset rule (Approved Direction, 2026-12-01; see §11). A permanent discovery is not automatically a secured reward; the failure rule below is unchanged.
 
 ### Prototype Assumption: Losing Unsecured Gold and Treasure
 *Status: Prototype Assumption (see Decision Log). Not finalized design.*
@@ -131,10 +133,12 @@ How external danger works is unresolved: which enemies or entities respond to we
 - Separate encumbrance from large treasures or equipment.
 - Wealth states as playstyles (for example a tank-like heavy style and a faster high-damage light style).
 
-### Open Question: Supernatural Gold Powers / Midas-Inspired Gilding
-*Status: Open Question / Future Prototype (see Decision Log).*
+### Supernatural Gold Powers / Midas-Inspired Gilding
+*Status: Approved Direction for creative development at a high level only (approved by Quon, 2026-12-01; Decision Log, "Foundational Midas Influence & Gold Powers"). Specific powers and mechanics remain an Open Question / Future Prototype (Decision Log, "Midas-Inspired Gilding").*
 
-Midas-inspired powers, such as gilding enemies, objects, or parts of the environment, are under consideration and may be prototyped later. Whether gold provides supernatural abilities at all is an open narrative question in `GOLDKING_CONTEXT.md`. Supernatural gold mechanics are unresolved and should not be treated as canon or approved design.
+The Greek myth of King Midas is GoldKing's original foundational inspiration. The golden touch and gold-related powers should receive meaningful creative development, along with recognizable mythological elements such as the river associated with washing away Midas's power. An active, player-wielded power, potentially a combat ability, is Quon's preferred avenue for future investigation.
+
+Still open: who possesses the powers; their source, acquisition, and timing; what they do; duration and limits; whether carried wealth fuels them; combat and exploration interactions; economic effects; curse implications; and the river's identity and narrative role. Gilding, golden stasis, empowerment, shatter, and environmental transformation remain Experimental Ideas. Whether gold provides supernatural abilities, and whether a literal Midas-like curse exists, remain open narrative questions in `GOLDKING_CONTEXT.md`; no supernatural event, gift, curse, or power is canon. Supernatural powers and the approved ordinary-gold power / external-danger direction above are related investigations, not automatically the same mechanic. Detailed candidates are in `working/GOLDKING_TREASURE_DESIGN_WORKING_v0.1.md` §10.
 
 The exact combat formulas, gold power scaling, threat mechanics, powers, and balancing are not finalized.
 
@@ -231,6 +235,8 @@ Generic material inventories such as large quantities of wood, stone, leather, i
 
 **Reward variety (Approved Direction, 2026-11-28; see §11):** gold stays central, but discoveries should also include valuable treasures, weapons and equipment, useful exploration or utility items, special items and relics, and knowledge or new opportunities. These examples sit within the categories above and do not add formal inventory categories. A weapon, utility item, or special discovery can be as exciting as a substantial fortune.
 
+**Forms of value (Approved Direction, 2026-12-01; see §11):** a reward may matter for monetary, functional, informational, historical, personal, or mythological reasons. Ordinary gold, extraordinary gold, and mythological treasures can coexist conceptually. These are overlapping creative dimensions within the three categories above, not new inventory categories, currencies, or item fields.
+
 ---
 
 ## 9. Combat Identity
@@ -280,7 +286,7 @@ This philosophy does **not** approve a targeting algorithm, lock-on system, weap
 A parallel investigation covers expressive prototype assets, inexpensive asset sourcing, reusable animation workflows, and minimum evaluable presentation. No asset pack, art tool, animation pipeline, or generative AI workflow is approved.
 
 ### Open Questions
-Exact controls and aiming; movement-independent aiming; targeting model and aim assistance; target switching; multiple-enemy interaction; dodge/defensive mechanics; attack commitment and input buffering; weapon types, roster, and equipment slots; relic behavior and synergy rules; temporary vs. permanent combat abilities; weapon discovery and unlock rules; combat progression; enemy designs and balancing; combat presentation; gold-power implementation, supernatural gold powers, and Midas-inspired abilities (see §5; not canon).
+Exact controls and aiming; movement-independent aiming; targeting model and aim assistance; target switching; multiple-enemy interaction; dodge/defensive mechanics; attack commitment and input buffering; weapon types, roster, and equipment slots; relic behavior and synergy rules; temporary vs. permanent combat abilities; weapon discovery and unlock rules; combat progression; enemy designs and balancing; combat presentation; gold-power implementation, supernatural gold powers, and Midas-inspired abilities (see §5; not canon). An active, potentially combat, gold power is a preferred avenue for future investigation (2026-12-01), not an approved ability or combat mechanic.
 
 ---
 
@@ -301,10 +307,12 @@ No biome list, region names, quest system, environmental mechanics, reward requi
 
 *Status Note (2026-11-28):* Hidden and knowledge-based treasure discovery, and treasure placement as an expedition-pacing tool, are now Approved Direction (see §11). The milestone layers and regional-variety ideas above remain Experimental Ideas.
 
+*Status Note (2026-12-01):* Layered and regional mystery, the discovery iceberg, and the related creative principles are now Approved Direction (see §11). They do not approve the milestone layers, a region roster, or regional content above.
+
 ---
 
 ## 11. Gold & Treasure Acquisition and Treasure-Hunting Identity
-*Status: Approved Direction — high-level creative direction only (approved 2026-11-28; Decision Log, six entries dated 2026-11-28). Not Established Canon and not implementation authorization. Items marked Experimental, Open, or Deferred below keep those statuses.*
+*Status: Approved Direction — high-level creative direction only (approved 2026-11-28; Decision Log, six entries dated 2026-11-28; extended by the treasure-discovery and mythology entries dated 2026-12-01). Not Established Canon and not implementation authorization. Items marked Experimental, Open, or Deferred below keep those statuses.*
 
 ### Player Fantasies
 - **Primary:** the **Fortune Builder** (accumulating wealth, growing powerful, rebuilding prosperity, visibly seeing the results) and the **Treasure Hunter** (discovering valuable objects, hidden locations, forgotten fortunes, and extraordinary secrets through adventure and curiosity). These receive the greatest creative emphasis.
@@ -341,17 +349,51 @@ The Gold King should be an expressive, animated, charismatic protagonist whose r
 - Acquisition and successful return are complementary: substantial wealth generally involves meaningful challenge, and bringing it home may involve further danger, survival, navigation, or risk-management decisions. Not every acquisition or return needs to be difficult.
 - Ordinary gold accumulation still does not automatically impair normal traversal (§5).
 
+### Layered and Regional Mystery
+*Approved Direction (Quon; Decision Log, 2026-12-01).*
+- **Layered Mystery** is the foundation, **Regional Mystery** supplies variety, and occasional **Deep Mystery** adds significant hidden depth. Mystery intensity and complexity vary with each region's identity, and regions can contain contrasting pockets of mystery.
+- The main adventure stays an accessible, exciting treasure-hunting action-adventure; players need not solve every mystery to enjoy it.
+- Welcoming countryside and forbidden/haunted woodland moods are illustrative inspirations only. Treating mystery and danger as independent axes is a working lens, not a difficulty model.
+
+### Discovery Iceberg and Diverse Treasure Challenges
+*Approved Direction (Quon; Decision Log, 2026-12-01).*
+- Pair accessible surface adventure with deeper optional discoveries, overlooked routes, knowledge connections, and occasional extraordinary revelations. Not every secret is marked or expected to be found.
+- Hidden content is not automatically a poor investment because few players find it; judge each secret on its creative value, cost, reuse, and evidence. Do not build a second complete game beneath the visible one merely for depth.
+- Vary forms and degrees of effort so different player strengths can succeed: combat, observation, navigation, knowledge, preparation, environmental challenges, strategic choices, and survival. Combat is substantial but not the only route to wealth.
+- Rewards can carry monetary, functional, informational, historical, personal, and mythological value (see §8). Substantial rewards generally deserve meaningful effort; small pleasures, rare windfalls, and occasional less rewarding surprises preserve variety.
+- **Creative development priority** (not a feature sequence): Overlooked Cache / Visible Promise, Rumored Treasure, Guarded Fortune / Living Treasure Trail, Impossible Hoard, and Mythological Windfall. Other archetypes remain valid candidates.
+- The discovery lifecycle, mystery types, clue spectrum, modular encounter composition, and effort/reward heuristic in the working reference are Strong Recommendations, not binding requirements.
+
+### Mixed Treasure Persistence
+*Approved Direction — conceptual level (Quon; Decision Log, 2026-12-01).*
+- Favor a mix of **permanent discoveries**, **renewable opportunities**, and **emergent discoveries** over one universal reset rule. Unique discoveries can stay meaningful across visits; appropriate ordinary wealth may replenish; new knowledge, circumstances, equipment, or overlooked routes can make revisits interesting.
+- A permanent discovery does not mean its reward is secured or immune to loss. *Losing Unsecured Gold and Treasure* remains a Prototype Assumption (§4).
+
+### Ordinary and Extraordinary Wealth
+*Approved Direction — conceptual worldbuilding model (Quon; Decision Log, 2026-12-01). Not finalized supernatural canon.*
+- **Ordinary gold** (natural and conventional wealth), **extraordinary gold** (produced, transformed, or influenced by unusual phenomena), and **mythological treasures** (significance beyond material or price; need not contain gold) can coexist and overlap. Not all gold needs a supernatural explanation.
+- No new currency, inventory category, item metadata, or gold-type economy; the §8 loot categories are unchanged.
+
+### Folklore Inspiration and Local Supernatural Consistency
+*Approved Direction (Quon; Decision Log, 2026-12-01).*
+- Deliberately draw on folklore, mythology, fables, and fantasy for creatures, treasures, characters, locations, and extraordinary wealth. Allusion, reinterpretation, and structural inspiration can coexist if they fit GoldKing's coherent world; treat culturally distinct traditions with care. Midas is foundational (see §5).
+- Prefer understandable **local** supernatural rules over a universal magic system. Gameplay-critical behavior should be legible even when its origin stays mysterious.
+- Creative principles: ground wonder in the world; favor local consistency; preserve wonder; make mythology playable; give wealth multiple meanings; keep gold desirable; protect the King's agency.
+- The Sunseed and Glimmer directions keep their existing status boundaries.
+
+Design patterns, the twelve-archetype library, mythological concepts, and legendary encounter exercises are in `working/GOLDKING_TREASURE_DESIGN_WORKING_v0.1.md` (*GoldKing — Treasure Design & Discovery Framework*). Its archetypes, examples, and encounters are Experimental Ideas.
+
 ### Experimental Ideas (not approved)
-Chest contents spilling into the environment for physical collection (physical chest rewards collected through proximity is a preferred candidate for investigation, not an approved mechanic); automatic or limited-radius attraction of released gold toward the King; light mining; pickaxe acquisition and use; specific Glimmer interactions with gold deposits or treasure caches; specific NPC knowledge specialties (for example commerce, treasure hunting, regional geography, natural gold sources, folklore, craftsmanship, local history); treasure-map interactions; unique supernatural sources of gold; legendary hoards; the King's expertise in identifying valuable objects; context-sensitive character reactions; specific treasure encounter archetypes; individual reward-delivery and discovery experiments.
+Chest contents spilling into the environment for physical collection (physical chest rewards collected through proximity is a preferred candidate for investigation, not an approved mechanic); automatic or limited-radius attraction of released gold toward the King; light mining; pickaxe acquisition and use; specific Glimmer interactions with gold deposits or treasure caches; specific NPC knowledge specialties (for example commerce, treasure hunting, regional geography, natural gold sources, folklore, craftsmanship, local history); treasure-map interactions; unique supernatural sources of gold; legendary hoards; the King's expertise in identifying valuable objects; context-sensitive character reactions; specific treasure encounter archetypes; individual reward-delivery and discovery experiments; named mythological concepts, artifacts, and legendary encounters (for example the Golden Egg, Gilded Orchard, River of Fortune, Keeper's Hoard, and an Aesop-inspired storyteller); boss-associated hoards (a favored candidate for future boss-design investigation); Impossible Hoard time, threat, and journey pressure; specific gold-power expressions.
 
 ### Open Questions
-Exact chest interaction mechanics; authored versus randomized chest contents; final gold collection and feedback behavior; reward distribution ratios; the gold and treasure economy; exact reward frequency and values; item persistence and inventory behavior; wealth-driven threat escalation; extraction and failure rules; environmental clue design and secret accessibility; information delivery; specific character reactions and presentation; future prototype scope; First Integrated Playable scope.
+Exact chest interaction mechanics; authored versus randomized chest contents; final gold collection and feedback behavior; reward distribution ratios; the gold and treasure economy; exact reward frequency and values; item persistence and inventory behavior; which treasures are permanent, renewable, or emergent, and respawn/replenishment rules; region roster and mystery density; individual supernatural rules and origins; wealth-driven threat escalation; extraction and failure rules; environmental clue design and secret accessibility; information delivery; specific character reactions and presentation; future prototype scope; First Integrated Playable scope.
 
 ### Deferred
 Breakable environmental objects as reward sources (pending later testing); dedicated puzzle mechanics; complex mining, refining, and resource-gathering systems; expanded crafting systems; large-scale loot rarity or randomized stat systems unless later justified.
 
 ### Not Approved
-Randomized loot tables, gambling mechanics, color-coded rarities, randomized stat rolls, equipment rarity frameworks, additional progression currencies, expanded crafting inventories, reputation meters, a treasure-map framework, a mining system, creature loot tables, automatic danger scaling, enemy-spawning formulas, forced return encounters, loss of all unsecured wealth as a final rule, an animation system or reaction roster, or a production loot architecture.
+A universal magic system or pantheon, a universal reset or respawn algorithm, a mystery meter, an encounter framework, a supernatural economy or ecology simulation, randomized loot tables, gambling mechanics, color-coded rarities, randomized stat rolls, equipment rarity frameworks, additional progression currencies, expanded crafting inventories, reputation meters, a treasure-map framework, a mining system, creature loot tables, automatic danger scaling, enemy-spawning formulas, forced return encounters, loss of all unsecured wealth as a final rule, an animation system or reaction roster, or a production loot architecture.
 
 ### Creative References
 Useful ongoing references for treasure and adventure design. They inform discussion only; no reference game's mechanics are requirements for GoldKing.
@@ -361,10 +403,10 @@ Useful ongoing references for treasure and adventure design. They inform discuss
 - **Ratchet & Clank** — collection satisfaction, reward feedback, abundance, destruction, weapon variety, spending.
 - **Jak and Daxter** — connected environments, adventure, layered rewards, character personality.
 
-### Prototype Boundaries and Next Creative Investigation
+### Prototype Boundaries and Creative Investigation
 - The P001–P007 cycle remains concluded; the First Integrated Playable remains in planning. Its implementation, scope, architecture, and asset pipeline are not authorized by these directions. No new prototype identifier, feature specification, or implementation task is created.
 - Future treasure experiments should prioritize the layered approach. There is interest in more experiential prototypes with enough environmental presentation, recognizable treasure assets, animation, sound, and collection feedback to judge treasure discovery fairly. AI-assisted development may reduce implementation effort, but no AI workflow, asset-generation pipeline, asset pack, animation workflow, or expanded production scope is approved. Experiment scope remains subject to separate review and approval.
-- **Upcoming creative investigation: *The Anatomy of a Treasure Discovery*.** Purpose: explore reusable treasure encounter archetypes that support this direction (environmental discovery; hidden and visible opportunities; guarded treasure; knowledge-based hunting; natural and supernatural wealth; anticipation and reward uncertainty; environmental and combat challenges; temptation and acquisition risk; memorable encounters; reward delivery and character expression). It precedes selecting or authorizing any treasure-focused prototype. A future working reference, `working/GOLDKING_TREASURE_DESIGN_WORKING_v0.1.md` (*GoldKing — Treasure Design & Discovery Framework*), has been proposed but will not be created until the investigation produces enough material. This is not a production milestone.
+- **Completed creative investigation: *The Anatomy of a Treasure Discovery* (consolidated 2026-12-01).** Previously listed here as an upcoming investigation (2026-11-29 update) to explore reusable treasure encounter archetypes before selecting or authorizing any treasure-focused prototype. Its results are consolidated in `working/GOLDKING_TREASURE_DESIGN_WORKING_v0.1.md` (*GoldKing — Treasure Design & Discovery Framework*), and the principles Quon approved are recorded in the Decision Log (2026-12-01) and summarized above. Its candidate experiments are not authorized: future treasure prototype planning, and its relationship to the First Integrated Playable, remain separate and unapproved. Gold-power details, the river's narrative role, boss-associated hoards, and storyteller development are reserved for dedicated future discussions. This is not a production milestone.
 
 ---
 
