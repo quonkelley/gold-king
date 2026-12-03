@@ -30,7 +30,7 @@ Do not silently invent missing requirements.
 **Current priority:** Planning the First Integrated Playable Experience. The P001–P007 foundational prototype cycle concluded on 2026-11-17 (see `docs/GOLDKING_PROTOTYPE_LOG.md` and `docs/GOLDKING_DECISION_LOG.md`).
 
 - No First Integrated Playable specification or implementation is authorized yet.
-- Current design investigation (2026-11-27): the Combat Controls & Interaction Model and minimum evaluable presentation (Gameplay Foundation §9; `docs/working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md`). Five high-level combat directions were approved on 2026-12-02 (Decision Log); its mechanics, values, and controls remain unapproved. Do not implement combat changes from it.
+- Current design investigation (2026-11-27): the Combat Controls & Interaction Model and minimum evaluable presentation (Gameplay Foundation §9; `docs/working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md`). Twelve high-level combat directions are recorded in the Decision Log (five dated 2026-12-02, seven dated 2026-12-03); its mechanics, values, controls, and evaluation checkpoints remain unapproved. Do not implement combat changes from it.
 - Adventure 01 (*A Very Profitable Rescue*) is an approved working creative blueprint, not an implementation authorization (Decision Log, 2026-11-27; candidate details in `docs/working/GOLDKING_EARLY_ADVENTURES_WORKING_v0.2.md`).
 - Focused prototypes remain available for significant unresolved questions.
 - Approved gameplay directions and Established Canon remain authoritative.

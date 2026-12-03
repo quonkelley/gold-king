@@ -4,7 +4,7 @@
 **Version:** 0.1  
 **Created:** November 11, 2026  
 **Last Consolidated:** 2026-11-27 (merged the 2026-11-22/23 narrative and early-adventure entries from the dated working copy; no decision status changed)  
-**Last Updated:** 2026-12-02 (added five consolidated high-level combat Approved Direction entries from the Combat Controls & Interaction Model investigation: responsive attack startup and directional commitment, fluid movement and weighted strikes, skill-based depth, balanced offense/defense, responsive tactical evasion; dated status clarifications on the 2026-11-15, 2026-11-17, and 2026-11-27 entries; Major Open Questions combat lines updated); 2026-12-01 (added seven consolidated Approved Direction entries from the *Anatomy of a Treasure Discovery* workshop: layered/regional mystery, discovery iceberg and diverse treasure challenges, folklore-inspired identity, mixed treasure persistence, foundational Midas influence and gold powers, ordinary/extraordinary wealth, local supernatural consistency; status note on *Midas-Inspired Gilding*); 2026-11-29 (added six 2026-11-28 Approved Direction entries on gold acquisition and treasure design: layered acquisition, hidden/knowledge-based discovery, contextual and natural wealth, reward variety and heroic prosperity, treasure-driven pacing, treasure-hunting player fantasy)
+**Last Updated:** 2026-12-03 (added seven consolidated high-level combat Approved Direction entries from the Combat Controls & Interaction Model investigation: balanced hybrid tactical evasion, seamless free combat and optional opponent focus, player intention and spatially honest attacks, readable multi-enemy combat pressure, intuitive combat with optional precision, input-method parity and ergonomics, predictable action priority; dated status clarifications on the 2026-11-15, 2026-11-17, 2026-11-27, and 2026-12-02 *Responsive Tactical Evasion* entries; Major Open Questions combat lines updated); 2026-12-02 (added five consolidated high-level combat Approved Direction entries from the Combat Controls & Interaction Model investigation: responsive attack startup and directional commitment, fluid movement and weighted strikes, skill-based depth, balanced offense/defense, responsive tactical evasion; dated status clarifications on the 2026-11-15, 2026-11-17, and 2026-11-27 entries; Major Open Questions combat lines updated); 2026-12-01 (added seven consolidated Approved Direction entries from the *Anatomy of a Treasure Discovery* workshop: layered/regional mystery, discovery iceberg and diverse treasure challenges, folklore-inspired identity, mixed treasure persistence, foundational Midas influence and gold powers, ordinary/extraordinary wealth, local supernatural consistency; status note on *Midas-Inspired Gilding*); 2026-11-29 (added six 2026-11-28 Approved Direction entries on gold acquisition and treasure design: layered acquisition, hidden/knowledge-based discovery, contextual and natural wealth, reward variety and heroic prosperity, treasure-driven pacing, treasure-hunting player fantasy)
 
 ## Purpose
 
@@ -472,6 +472,8 @@ Acts on the P005 Strong Recommendation (`GOLDKING_PROTOTYPE_LOG.md`, P005 §19).
 
 **Update 2026-11-16 (Iteration 1):** After P007 Human Playtest 1, Quon approved **P007 Iteration 1 — Lightweight Target Focus** as a controlled experiment (spec §10). It narrows the spec's target-lock / aim-assist exclusion for that experiment only. Target focus remains an Experimental Idea; no targeting or combat direction is approved by this.
 
+**Status clarification (2026-12-03):** Seven further high-level combat directions were recorded on 2026-12-03, including *Seamless Free Combat & Optional Opponent Focus*, which approves deliberate optional opponent focus at the level of design intent. P007 Iteration 1's focus implementation, controls, and ranges remain experimental evidence, not a validated mechanic.
+
 **Questions Still Open:**
 
 - The exact reward or benefit
@@ -517,6 +519,8 @@ Concludes the incremental prototype sequencing that began with P001 (`GOLDKING_P
 - Eight-direction facing as the final combat model; the target-focus controls and acquisition/release ranges; sword timing, arc, reach, and damage; dodge timing and invulnerability; the Training Enemy's behavior and balance; current combat indicators and placeholder visuals; the current prototype scene and script architecture.
 
 **Status clarification (2026-12-02):** The items above remain undecided. High-level directions for attack commitment, movement during attacks, and evasion were approved later (2026-12-02 entries) without approving any of these specific values, controls, or implementations.
+
+**Status clarification (2026-12-03):** Seven further high-level directions were recorded on 2026-12-03 (hybrid evasion, free combat with optional opponent focus, player intention and spatially honest attacks, readable multi-enemy pressure, optional precision, input-method parity, and predictable action priority). Optional opponent focus is now an Approved Direction at the level of design intent, and the multiple-enemy targeting question above is narrowed accordingly. The specific values, controls, ranges, targeting model, and implementations listed above remain undecided.
 
 **Questions Still Open:**
 
@@ -856,6 +860,8 @@ Advances the 2026-11-22 Established Canon concerning the father's humble, prophe
 **Current investigation (2026-11-27):** The active design investigation is the **Combat Controls & Interaction Model** — independent movement and attack direction; direct directional aiming versus explicit opponent focus; conservative automatic aiming assistance; target acquisition, switching, and release; multi-enemy attack geometry; directional and neutral-input dodge behavior; attack commitment, cancellation, and input buffering; keyboard/mouse and controller parity; sprite facing versus actual attack geometry. Each remains a Strong Recommendation, Experimental Idea, or Open Question as recorded in Gameplay Foundation §9. A parallel investigation covers expressive prototype assets, inexpensive asset sourcing, reusable animation workflows, and minimum evaluable presentation; no asset pack, art tool, animation pipeline, or generative AI workflow is approved.
 
 **Status clarification (2026-12-02):** Following this investigation, five high-level directions were approved: *Responsive Attack Startup & Directional Commitment*, *Fluid Movement & Weighted Strikes*, *Skill-Based Combat Depth*, *Balanced Offensive & Defensive Combat*, and *Responsive Tactical Evasion* (2026-12-02 entries). They narrow the "attack commitment" and "dodge behavior" questions above to their mechanical details; they do not approve any targeting, aiming, dodge, cancellation, buffering, or input rule. The remaining investigation items keep their statuses. Investigation reference: `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md`.
+
+**Status clarification (2026-12-03):** Seven further high-level directions were recorded on 2026-12-03: *Balanced Hybrid Tactical Evasion*, *Seamless Free Combat & Optional Opponent Focus*, *Player Intention & Spatially Honest Attacks*, *Readable Multi-Enemy Combat Pressure*, *Intuitive Combat with Optional Precision*, *Input Method Parity & Ergonomics*, and *Predictable Action Priority*. At the level of design intent they settle hybrid versus physical evasion, free-directional combat with optional focus, explicit-intent priority over automatic targeting, multiple-target hits where geometry permits, readable group pressure, optional precision, device parity, and intention-led action priority. Targeting and aim-assistance algorithms, acquisition/switching/release, hit processing, dodge rules and values, enemy coordination, input bindings, and cancellation/buffering/arbitration rules remain Strong Recommendations, Experimental Ideas, or Open Questions.
 
 ---
 
@@ -1297,6 +1303,136 @@ Approved creative principles:
 
 **Not approved by this entry:** Hybrid evasion with a brief protection window (leading experimental candidate) and the directional/neutral dodge rules remain Experimental. See `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md` §9.
 
+**Status clarification (2026-12-03):** The high-level physical-versus-hybrid choice is now settled by *Balanced Hybrid Tactical Evasion* (2026-12-03 entry). Protection timing, directional and neutral-input dodge rules, distance, collision, recovery, cancellation, buffering, and repeated-evasion balance remain open, and P007's dodge values remain Prototype Assumptions.
+
+---
+
+## 2026-12-03 — Balanced Hybrid Tactical Evasion
+
+**Category:** Combat / Defensive Mechanics & Interaction Model
+
+**Decision:** Pursue meaningful physical displacement with a brief damage-protection interval. Both leaving a threat's hit area and correctly timed protection during overlap are legitimate defensive strategies. Successful evasion should support tactical repositioning and offensive follow-up. Begin mechanical exploration with a simple dodge-centered foundation rather than requiring additional defensive resources.
+
+**Status:** Approved Direction — high-level only. Approved by Quon in the Creative Director / First Integrated Playable conversation; the hybrid evasion discussion took place on 2026-12-02 and is recorded in this consolidated entry on 2026-12-03. Individual approval timestamps are not independently established, and no separate approval by Jason is inferred. Not implementation authorization.
+
+**Reasoning:** Supports fluid, aggressive adventure combat while preserving timing, spacing, and player agency.
+
+**Existing Decisions Affected:** Builds on *Responsive Tactical Evasion*, *Balanced Offensive & Defensive Combat*, and *Fluid Movement & Weighted Strikes* (all 2026-12-02), which are unchanged. Settles the high-level physical-versus-hybrid evasion choice that those entries and Gameplay Foundation §9 left open. Does not validate P007's dodge implementation; P007's dodge values remain Prototype Assumptions.
+
+**Questions Still Open:** Protection timing, movement, collision, neutral-input fallback, recovery, repeated evasion, special threat exceptions, cancellation, and buffering.
+
+**Not approved by this entry:** Any dodge distance, protection window, steering, cooldown, animation, or directional/neutral dodge rule. Starting without stamina, blocking, or parrying is a recommended initial scope, not a permanent rejection or formal Deferred decision.
+
+**Development Note:** The seven entries dated 2026-12-03 are an editorial grouping of high-level approvals from the Combat Controls & Interaction Model investigation, consolidated after the 2026-12-02 entries. They extend, and do not replace, *Expressive Adventure Combat Philosophy* (2026-11-27) and the five 2026-12-02 entries. They do not approve any targeting or aim-assistance algorithm, hit-processing rule, dodge rule, timing or tuning value, enemy coordination, input binding, action-priority rule, prototype identifier, or First Integrated Playable scope. Leading candidate mechanics and the recommended evaluation approach are in `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md` (§9 for this entry; §13 for the decision register and remaining status boundaries).
+
+---
+
+## 2026-12-03 — Seamless Free Combat & Optional Opponent Focus
+
+**Category:** Combat / Target Interaction
+
+**Decision:** Free-directional combat is the foundation. Deliberate optional opponent focus supports committed confrontations without restricting movement freedom, directional evasion, or responses to other threats.
+
+**Status:** Approved Direction — high-level only. Approved by Quon in the Creative Director / First Integrated Playable conversation; recorded in this consolidated entry on 2026-12-03. Not implementation authorization.
+
+**Reasoning:** Allows natural transitions between exploration, duels, and group encounters.
+
+**Existing Decisions Affected:** Builds on *Expressive Adventure Combat Philosophy* (2026-11-27) and *Responsive Tactical Evasion* (2026-12-02). Advances the previously preferred free-directional/optional-focus direction (Combat Interaction working reference §5) to a high-level Approved Direction. P007's opponent-focus result remains promising single-developer evidence; its focus implementation, controls, and acquisition/release ranges are not validated and remain Prototype Assumptions.
+
+**Questions Still Open:** Acquisition, switching, release, input gestures, manual override, facing transitions, occlusion, and UI.
+
+**Not approved by this entry:** Any targeting implementation, lock-on model, selection algorithm, or targeting UI. See `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md` §5.
+
+---
+
+## 2026-12-03 — Player Intention & Spatially Honest Attacks
+
+**Category:** Combat / Aiming & Hit Geometry
+
+**Decision:** Deliberate player intention takes precedence over automatic targeting. Assistance should improve control rather than override intent. Attacks can affect multiple opponents when actual attack geometry permits, independently of opponent focus.
+
+**Status:** Approved Direction — high-level only. Approved by Quon in the Creative Director / First Integrated Playable conversation; recorded in this consolidated entry on 2026-12-03. Not implementation authorization.
+
+**Reasoning:** Prevents surprising redirection and supports meaningful weapon reach, coverage, and tactical differentiation.
+
+**Existing Decisions Affected:** Builds on *Responsive Attack Startup & Directional Commitment* (2026-12-02), *Seamless Free Combat & Optional Opponent Focus* (2026-12-03), and *Expressive Adventure Combat Philosophy* (2026-11-27). Advances the aiming and attack-geometry principles in the Combat Interaction working reference §§6–7; does not approve specific hit processing.
+
+**Questions Still Open:** Aim activation, candidate scoring, correction limits, direction fallback, attack geometry, target eligibility, per-swing hit counts, and obstruction.
+
+**Not approved by this entry:** Any aim-assistance algorithm, aim precedence rule, hit-processing method, or damage rule. See `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md` §§6–7.
+
+---
+
+## 2026-12-03 — Readable Multi-Enemy Combat Pressure
+
+**Category:** Combat / Encounter Design
+
+**Decision:** Group encounters reward awareness, positioning, timing, intelligent offense, and defense. Preserve active, believable enemy behavior while avoiding excessive or unreadable simultaneous pressure.
+
+**Status:** Approved Direction — high-level only. Approved by Quon in the Creative Director / First Integrated Playable conversation; recorded in this consolidated entry on 2026-12-03. Not implementation authorization.
+
+**Reasoning:** Supports fair tactical group combat rather than unavoidable attacks or artificial strict turns.
+
+**Existing Decisions Affected:** Builds on *Skill-Based Combat Depth* and *Balanced Offensive & Defensive Combat* (both 2026-12-02) and *Glimmer Creature and Waystation Encounter Direction* (2026-11-27), which is unchanged.
+
+**Questions Still Open:** Spacing, timing, coordination, threat overlap, disengagement, offscreen warnings, and difficulty.
+
+**Not approved by this entry:** A group coordinator, attack-token framework, or exact creature behavior. Glimmer behaviors discussed as illustrations remain Experimental. See `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md` §10.2.
+
+---
+
+## 2026-12-03 — Intuitive Combat with Optional Precision
+
+**Category:** Combat / Input Interaction
+
+**Decision:** Ordinary combat remains approachable without continuous manual aiming. Deliberate directional aiming provides immediate additional control when desired.
+
+**Status:** Approved Direction — high-level only. Approved by Quon in the Creative Director / First Integrated Playable conversation; recorded in this consolidated entry on 2026-12-03. Not implementation authorization.
+
+**Reasoning:** Combines low input burden with intentional mastery.
+
+**Existing Decisions Affected:** Builds on *Seamless Free Combat & Optional Opponent Focus* and *Player Intention & Spatially Honest Attacks* (both 2026-12-03) and *Expressive Adventure Combat Philosophy* (2026-11-27).
+
+**Questions Still Open:** Contextual assistance algorithm, mouse aim semantics, stick deadzones, explicit aim activation, and fallback.
+
+**Not approved by this entry:** Any aim-assistance algorithm or input binding. See `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md` §6.
+
+---
+
+## 2026-12-03 — Input Method Parity & Ergonomics
+
+**Category:** Combat / Accessibility & Controls
+
+**Decision:** Keyboard/mouse and controller support equivalent gameplay capabilities through appropriate, comfortable inputs. Simultaneous movement, aiming, attacking, and evasion inform control design.
+
+**Status:** Approved Direction — high-level only. Approved by Quon in the Creative Director / First Integrated Playable conversation; recorded in this consolidated entry on 2026-12-03. Not implementation authorization.
+
+**Reasoning:** Avoids device-dependent tactical restrictions and unnecessary physical input burden.
+
+**Existing Decisions Affected:** Builds on the "control before complexity" principle of *Expressive Adventure Combat Philosophy* (2026-11-27) and *Intuitive Combat with Optional Precision* (2026-12-03).
+
+**Questions Still Open:** Bindings, remapping, focus gestures, physical-device testing, input comfort, and held inputs.
+
+**Not approved by this entry:** Any keyboard/mouse or controller mapping. Candidate mappings are provisional. See `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md` §6.2.
+
+---
+
+## 2026-12-03 — Predictable Action Priority
+
+**Category:** Combat / Input Arbitration & Commitment
+
+**Decision:** Resolve overlapping inputs according to player intention, defensive responsiveness, and meaningful action commitment. Cancellation and buffering should support deliberate actions without unwanted queued sequences.
+
+**Status:** Approved Direction — high-level only. Approved by Quon in the Creative Director / First Integrated Playable conversation; recorded in this consolidated entry on 2026-12-03. Not implementation authorization.
+
+**Reasoning:** Preserves dependable controls without eliminating the consequences of attack timing.
+
+**Existing Decisions Affected:** Builds on *Responsive Attack Startup & Directional Commitment* and *Responsive Tactical Evasion* (both 2026-12-02) and *Balanced Hybrid Tactical Evasion* (2026-12-03).
+
+**Questions Still Open:** Exact priorities, phase boundaries, buffer length and expiry, held inputs, cancellation, attack follow-up, and interaction conflicts.
+
+**Not approved by this entry:** Any priority rule, cancellation window, or buffer value. See `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md` §7.2.
+
 ---
 
 # Deferred Decisions
@@ -1476,8 +1612,8 @@ Individual encounters may still use controlled arenas when appropriate.
 - Final settlement size
 - Settlement characters, followers, and specialist services (Experimental Ideas; see Gameplay Foundation §6)
 - Whether reputation, influence, or legendary status is communicated mechanically, and how (the opportunity for growing heroic or legendary recognition is approved direction as of 2026-11-28; its mechanics and communication remain open)
-- Combat identity: weapons, relic combinations, defensive mechanics (high-level Expressive Adventure Combat philosophy approved 2026-11-27; high-level attack commitment, weighted-strike movement, skill, offense/defense balance, and evasion directions approved 2026-12-02; specifics in Gameplay Foundation §9 remain open)
-- Combat targeting and facing: P007 found opponent-focused facing promising (Iterate, 2026-11-17); the production targeting model, multiple-enemy targeting, and directional precision are open; under investigation as the Combat Controls & Interaction Model (2026-11-27; free-directional combat with optional opponent focus is a preferred direction, not an approved targeting model — see `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md`)
+- Combat identity: weapons, relic combinations, defensive mechanics (high-level Expressive Adventure Combat philosophy approved 2026-11-27; high-level attack commitment, weighted-strike movement, skill, offense/defense balance, and evasion directions approved 2026-12-02; high-level hybrid evasion, readable multi-enemy pressure, optional precision, input-method parity, and predictable action priority directions recorded 2026-12-03; specifics in Gameplay Foundation §9 remain open)
+- Combat targeting and facing: P007 found opponent-focused facing promising (Iterate, 2026-11-17); under investigation as the Combat Controls & Interaction Model (2026-11-27). *Status clarification (2026-12-03):* free-directional combat with optional opponent focus, and player intention over automatic targeting with spatially honest multiple-target attacks, are now high-level Approved Directions (2026-12-03 entries). The production targeting model, acquisition/switching/release, aim assistance, hit processing, and directional precision remain open — see `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md`
 - Expedition milestone layers and regional variety (Experimental Ideas; see Gameplay Foundation §10)
 - Whether the settlement becomes a new kingdom
 - Potential old-kingdom vs. new-kingdom narrative choice

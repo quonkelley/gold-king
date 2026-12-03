@@ -1,10 +1,10 @@
 # GoldKing — Combat Controls & Interaction Model
 
-**Version:** 0.1  
-**Date:** 2026-12-02  
-**Status:** Working design reference — mixed Approved Direction, preferred candidates, Strong Recommendations, Experimental Ideas, Prototype Assumptions and Open Questions. Five high-level combat directions approved by Quon are recorded in `GOLDKING_DECISION_LOG.md` (2026-12-02) and Gameplay Foundation §9 (§13). No new Established Canon, finalized combat implementation, feature specification, prototype ID or First Integrated Playable (FIP) scope is established here.  
+**Version:** 0.1 (revised 2026-12-03)  
+**Date:** 2026-12-02; revised 2026-12-03  
+**Status:** Working design reference — mixed Approved Direction, leading candidates, Strong Recommendations, Experimental Ideas, Prototype Assumptions and Open Questions. Twelve high-level combat directions approved by Quon are recorded in `GOLDKING_DECISION_LOG.md` (five dated 2026-12-02, seven dated 2026-12-03) and Gameplay Foundation §9 (§13). No new Established Canon, finalized combat implementation, feature specification, prototype ID or First Integrated Playable (FIP) scope is established here.  
 **Repository location:** `docs/working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md`  
-**Provenance:** GoldKing — First Integrated Playable / Creative Director conversation, including the Combat Controls & Interaction Model investigation and December 2 creative-direction consolidation, following the November 27 Expressive Adventure Combat approval. Dates below distinguish the consolidation date from historical source dates; individual conversational approval timestamps are not independently established.
+**Provenance:** GoldKing — First Integrated Playable / Creative Director conversation, including the Combat Controls & Interaction Model investigation and the December 2 and December 3 creative-direction consolidations, following the November 27 Expressive Adventure Combat approval. The December 3 revision integrates the approved temporary brief `GOLDKING_COMBAT_INTERACTION_CONSOLIDATION_2026-12-03.md`, which is not retained as a separate project document. Dates below distinguish consolidation dates from historical source dates; individual conversational approval timestamps are not independently established and no separate approval by Jason is inferred.
 
 ## 1. Authority, purpose and boundaries
 
@@ -24,7 +24,8 @@ Additional references: `GOLDKING_EARLY_ADVENTURES_WORKING_v0.2.md` (Adventure 01
 
 - **[Approved — recorded]**: already documented Approved Direction.
 - **[Approved — recorded 2026-12-02]**: high-level direction approved in the Creative Director conversation and recorded in the Decision Log and Gameplay Foundation §9 on 2026-12-02. These approvals do not validate mechanics.
-- **[Preferred]**: stated design preference or leading candidate, not a formal approval status.
+- **[Approved — recorded 2026-12-03]**: high-level direction approved in the Creative Director conversation and recorded in the Decision Log and Gameplay Foundation §9 on 2026-12-03 (the hybrid evasion discussion took place 2026-12-02). These approvals do not validate mechanics.
+- **[Preferred]** / **[Leading candidate]**: stated design preference or leading candidate mechanic, not a formal approval status.
 - **[Recommendation]**: Strong Recommendation, not yet approved.
 - **[Experimental]**: candidate implementation or design example; not authorized to build.
 - **[Prototype]**: existing tested or explicitly provisional implementation, with its evidence limitations.
@@ -33,6 +34,8 @@ Additional references: `GOLDKING_EARLY_ADVENTURES_WORKING_v0.2.md` (Adventure 01
 **Source synchronization note (2026-12-02):** The supplied Decision Log and Gameplay Foundation were last updated December 1 and still classify the November 27 Combat Controls & Interaction Model investigation as unapproved. Five later high-level conversational approvals need consolidation (§13). This is a status synchronization gap, not a rejection of earlier documentation or a reason to rewrite P007. The handoff reports repository main commit `877edfb`; the live repository has not been independently checked.
 
 **Consolidation update (2026-12-02):** The five directions in §13.1 are now recorded in `GOLDKING_DECISION_LOG.md` (five entries dated 2026-12-02, with dated status clarifications on the 2026-11-15, 2026-11-17 and 2026-11-27 entries) and summarized in Gameplay Foundation §9. The synchronization gap described above is closed; the note is retained as history. No other status in this reference changed.
+
+**Consolidation update (2026-12-03):** Seven further high-level directions (§13.1) are recorded in `GOLDKING_DECISION_LOG.md` (seven entries dated 2026-12-03, with dated status clarifications on the 2026-11-15, 2026-11-17, 2026-11-27 and 2026-12-02 *Responsive Tactical Evasion* entries) and summarized in Gameplay Foundation §9. Sections 5–10 and 12–13 were updated: where an earlier label below said **[Preferred]** or **[Leading candidate]** for a principle now approved, a dated status note follows it and the original wording is retained. Leading candidate mechanics, controls and evaluation checkpoints added on this date remain unapproved.
 
 **Production boundary:** P001–P007 concluded on November 17. Planning a First Integrated Playable is approved; its scope, specification, architecture, art requirements and implementation are not. This reference does not authorize implementation, purchases, asset installation, a permanent animation pipeline, a new prototype or a change to narrative canon.
 
@@ -121,6 +124,8 @@ The preceding combat workshop drew on design-practice articles concerning spacin
 
 **[Preferred]** Fluid, free-directional combat is the foundation, with deliberate optional opponent focus when the player wants a more committed confrontation. Neither the precise targeting implementation nor a mandatory lock-on model is approved.
 
+**[Approved — recorded 2026-12-03]** *Seamless Free Combat & Optional Opponent Focus:* free-directional combat is the foundation; deliberate optional opponent focus supports committed confrontations without restricting movement freedom, directional evasion or responses to other threats. *Status note (2026-12-03):* this advances the preferred direction above to a high-level Approved Direction. No targeting implementation, lock-on model, selection algorithm or targeting UI is approved; acquisition, switching, release, input gestures, manual override, facing transitions, occlusion and UI remain open.
+
 ### 5.1 Candidate interaction model
 
 | Behavior | Purpose | Status |
@@ -130,6 +135,8 @@ The preceding combat workshop drew on design-practice articles concerning spacin
 | Subtle aim assistance | Correct small alignment errors when consistent with intent | Experimental |
 | Context-sensitive basic melee orientation | Reduce manual aiming burden when intention is reasonably clear | Leading candidate |
 | Optional opponent focus | Support deliberate confrontation and default orientation toward a chosen opponent | Preferred; implementation open |
+
+*Status note (2026-12-03):* the table's statuses are retained as written on 2026-12-02. Free-directional movement and attacks, and optional opponent focus, are now approved at the high level (*Seamless Free Combat & Optional Opponent Focus*); explicit deliberate aim taking precedence and assistance that does not override intent are approved at the high level (*Player Intention & Spatially Honest Attacks*; *Intuitive Combat with Optional Precision*). Specific assistance and orientation behaviors remain Experimental / leading candidates.
 
 **[Recommendation]** These should be complementary behaviors within one interaction model, not three mandatory modes. Focus should not become necessary to make ordinary combat work. It should preserve movement freedom and should not secretly provide damage or reach bonuses that make free combat inferior.
 
@@ -141,9 +148,23 @@ Separate movement direction, intended attack direction, optional target focus an
 
 **[Open]** Toggle versus hold, focused manual override behavior, whether override temporarily changes facing or changes the focused opponent, switching inputs, facing smoothing/hysteresis, line of sight, target marker visibility and collision/occlusion interactions. No final selection algorithm or targeting UI is chosen.
 
+### 5.3 Leading focus candidates (2026-12-03)
+
+**[Leading candidate — not approved]** Behaviors to evaluate, refining §5.2:
+
+- **Stable retention:** keep a valid focus when another enemy approaches; do not switch automatically to a nearer threat.
+- **Deliberate switching:** the player changes the focused opponent only through an explicit switch input.
+- **Temporary manual override:** explicit aim can direct an attack elsewhere without changing the selected opponent.
+- **Release on invalidation:** when the focused opponent becomes invalid (e.g., defeated or removed), release focus rather than automatically acquiring another. Exact invalidation conditions, including how a retreating creature is treated, remain open.
+- **No hidden advantages:** focus grants no reach or damage bonus and does not force movement toward the opponent.
+
+These refine the open questions above; they do not settle toggle/hold, gestures, ranges, line of sight or UI. P007's 7 m acquire / 9 m release ranges remain historical Prototype Assumptions.
+
 ## 6. Context-sensitive melee aiming and manual overrides
 
 Quon preferred a combination of manual directional aiming with subtle assistance (B) and context-sensitive basic melee aiming (C), then favored natural melee orientation toward a plausible nearby enemy when no manual aim is supplied (A in the follow-up question). These were preferences/candidates, not approval of a specific targeting algorithm.
+
+**[Approved — recorded 2026-12-03]** *Player Intention & Spatially Honest Attacks:* deliberate player intention takes precedence over automatic targeting, and assistance should improve control rather than override intent. *Intuitive Combat with Optional Precision:* ordinary combat remains approachable without continuous manual aiming, while deliberate directional aiming provides immediate additional control when desired. *Status note (2026-12-03):* these settle the principles behind the precedence below; the precedence order itself, candidate scoring, correction limits, aim activation, mouse aim semantics, stick deadzones and fallback remain unapproved.
 
 **[Recommendation]** Proposed precedence for basic melee:
 
@@ -156,7 +177,17 @@ Quon preferred a combination of manual directional aiming with subtle assistance
 
 **[Open]** Cone/range limits, candidate scoring, fallback (movement, last deliberate aim or facing), mouse intent when cursor is stationary versus active right-stick intent, handling of a focused target when manually aiming elsewhere, targets behind obstacles, and interactions with retreating creatures or non-hostile actors. Aiming and dodging must be checked independently.
 
-### Input ergonomics — candidate mapping only
+### 6.1 Leading aim candidates (2026-12-03)
+
+**[Leading candidate — not approved]** The precedence above remains the leading candidate, refined as: explicit directional aim, then a valid selected focus when explicit aim is not overriding it, then conservative contextual orientation toward a plausible nearby threat, then a predictable fallback. Deliberate empty-space swings must remain possible. A temporary explicit-aim override does not change the selected opponent (§5.3).
+
+**[Leading candidate — not approved]** Treat travel direction, aim direction, opponent focus and visible sprite facing as separate concepts. Continuous ground-plane attack geometry is the leading candidate, distinct from the number of discrete sprite facings used for presentation. This is design guidance, not an approved component architecture.
+
+### 6.2 Keyboard/mouse and controller ergonomics
+
+**[Approved — recorded 2026-12-03]** *Input Method Parity & Ergonomics:* keyboard/mouse and controller support equivalent gameplay capabilities through appropriate, comfortable inputs; simultaneous movement, aiming, attacking and evasion inform control design. Bindings, remapping, focus gestures, held inputs, physical-device testing and comfort remain open.
+
+**Earlier illustrative mapping (2026-12-02) — candidate only, retained as history**
 
 | Action | Keyboard/mouse candidate | Controller candidate |
 |---|---|---|
@@ -167,6 +198,20 @@ Quon preferred a combination of manual directional aiming with subtle assistance
 | Focus / release / switch | Dedicated key or directional input | Dedicated button or deliberate stick action |
 
 These are illustrative interaction assignments, not final bindings. Ensure simultaneous movement, attack and dodge are comfortable, especially when manually aiming with a stick. Do not require constant twin-stick aiming for ordinary melee if natural orientation can provide dependable control. Test both devices; avoid assuming controller parity from keyboard results.
+
+**Leading candidate mapping (2026-12-03) — provisional, not approved**
+
+| Action | Keyboard/mouse candidate | Controller candidate |
+|---|---|---|
+| Move | WASD | Left stick |
+| Optional explicit aim | Hold RMB to aim (compare with ordinary cursor-directed aim) | Right stick |
+| Attack | LMB | RB |
+| Evade | Space | LB |
+| Focus / release | Q | LT |
+| Switch focus | Mouse wheel while focused | Hold LT + deliberate right-stick flick |
+| Interact (chest, NPC) | E | A |
+
+**[Experimental]** Compare an RMB-hold explicit-aim modifier with ordinary cursor-directed aiming; avoid hidden idle-timer transitions between aim modes. Test tap/hold conflicts (e.g., LT focus versus LT-held switching) and actual gamepad ergonomics on physical devices. Keep spare inputs for later, justified abilities. All bindings, remapping and held-input behavior remain open.
 
 ## 7. Attack lifecycle and directional commitment
 
@@ -181,6 +226,36 @@ These are illustrative interaction assignments, not final bindings. Ensure simul
 **[Experimental]** Compare P007's start-of-attack direction snapshot with limited early correction before the active strike. Preserve other attack parameters when practical. An initial small input buffer (previously discussed around 0.08–0.12 s) may help intentional near-boundary commands; it must not become a long queued attack chain. No buffer duration, held-attack behavior, cancellation window, hit-stop duration or combo structure is approved.
 
 **[Recommendation]** A weapon's actual ground-plane geometry and the presentation of its swing should agree. Evaluate the enemy's meaningful hittable footprint rather than relying on sprite overlap or an arbitrary center point alone. A broad melee arc may hit more than one target if the geometry genuinely reaches them; focus does not automatically restrict a sweeping attack to one opponent. Exact hit policy, target counts and damage processing remain open.
+
+### 7.1 Spatially honest attack geometry
+
+**[Approved — recorded 2026-12-03]** *Player Intention & Spatially Honest Attacks:* attacks can affect multiple opponents when the actual attack geometry permits, independently of opponent focus. *Status note (2026-12-03):* this settles the high-level multiple-target principle recommended above; it does not approve a hit-processing method. Attack geometry, target eligibility, per-swing hit counts, obstruction and damage processing remain open.
+
+**[Recommendation]** Consider explicit test cases with known expected results: aligned opponents that the swing should genuinely reach, near-miss geometry that should whiff, and the visible cue agreeing with both.
+
+### 7.2 Commitment candidates and action priority
+
+**[Approved — recorded 2026-12-03]** *Predictable Action Priority:* resolve overlapping inputs according to player intention, defensive responsiveness and meaningful action commitment. Cancellation and buffering should support deliberate actions without unwanted queued sequences. Exact priorities, phase boundaries, buffer length and expiry, held inputs, cancellation, attack follow-up and interaction conflicts remain open.
+
+**[Leading candidate — not approved]** Attack commitment:
+
+- Limited early aim correction during startup, then a weighted, committed active strike (consistent with the 2026-12-02 directions).
+- Dodge cancellation available during startup, before commitment; the active strike is committed; an early-recovery restriction only if needed; recovery cancellation later in recovery.
+- A short, expiring input buffer; no long action queue. The earlier illustrative 0.08–0.12 s buffer range (§7) and 60–80% active-strike movement range (§8) remain uncalibrated.
+- One attack per press initially. Hold-to-repeat is a comfort/accessibility candidate and must not provide a tactical advantage.
+
+**[Leading candidate — not approved]** Action-conflict resolution:
+
+| Situation | Candidate resolution |
+|---|---|
+| Attack and evade requested together while idle | Favor the deliberate evade |
+| Evade during attack startup | Cancel into evade when the startup cancel is available |
+| Evade during the active strike | The committed strike completes its window |
+| Defensive request just before availability | Short near-boundary defensive buffer, if evidence shows it is needed |
+| Attack after a dodge | Attack follow-up once dodge recovery allows it |
+| Attack versus deliberate interaction (chest, NPC) | Keep attack and interaction distinct inputs and outcomes |
+
+None of these exact priority rules is approved. Specify known inputs and expected results for phase boundaries, simultaneous requests and focus invalidation before any approved test.
 
 ## 8. Movement during attacks
 
@@ -198,6 +273,8 @@ Compared alternatives: mostly uninterrupted movement; mobile startup with a brie
 
 **[Approved — recorded 2026-12-02]** Responsive Tactical Evasion: evasion should be dependable, player-directed and skillful, supporting both positioning and timing rather than serving as an unlimited universal escape. Player-directed evasion takes priority over attack orientation as a high-level goal. The latest conversational agreement is interpreted narrowly as approval of this philosophy; no particular dodge rule is approved.
 
+**[Approved — recorded 2026-12-03]** *Balanced Hybrid Tactical Evasion* (discussed 2026-12-02): pursue meaningful physical displacement with a brief damage-protection interval. Both leaving a threat's hit area and correctly timed protection during overlap are legitimate defensive strategies. Successful evasion should support tactical repositioning and offensive follow-up. Begin mechanical exploration with a simple dodge-centered foundation rather than requiring additional defensive resources. This does not validate P007's dodge implementation or approve any timing, distance, collision, steering, cooldown or animation.
+
 ### 9.1 Leading models
 
 | Model | Tactical emphasis | Status |
@@ -205,6 +282,8 @@ Compared alternatives: mostly uninterrupted movement; mobile startup with a brie
 | Physical evasion | Move beyond the actual hit area | Experimental alternative |
 | Timing-based invulnerability | Overlap the strike with a protected interval | Experimental alternative |
 | Hybrid evasion | Reposition and use a brief protection interval | Leading candidate; window not approved |
+
+*Status note (2026-12-03):* the table records the 2026-12-02 comparison. Hybrid evasion is now the approved high-level model (*Balanced Hybrid Tactical Evasion*); its protection window and movement remain unapproved. The physical-only comparison below remains a useful diagnostic if protection obscures positioning, not a competing direction.
 
 **[Recommendation]** Compare the hybrid with physical evasion if the protection window obscures positioning or makes dodge-spamming optimal. P007's dodge remains a useful starting reference, not the final design. The protection, movement and recovery intervals should communicate actual gameplay; do not assume the entire visible animation is invulnerable.
 
@@ -222,6 +301,25 @@ Compared alternatives: mostly uninterrupted movement; mobile startup with a brie
 
 **Next discussion:** Finish defining candidate dodge direction, protection and recovery behavior before evaluating stagger and enemy reactions. Design the smallest experiment only when its question and scope are ready for approval.
 
+*Status note (2026-12-03):* that discussion has taken place; its leading candidates are in §9.4. The smallest experiment has not been designed or approved.
+
+### 9.4 Leading evasion candidates (2026-12-03)
+
+**[Leading candidate — not approved]** Refines §§9.2–9.3:
+
+- Movement input determines dodge direction, independently of attack facing or focus.
+- Neutral input with an opponent focused: backstep away from that opponent.
+- Neutral input without focus: compare the last meaningful movement direction with a backstep; avoid hidden target or escape selection.
+- Brief displacement and protection, quick restoration of mobility, predictable availability.
+- Protection does not imply passing through enemy or scenery collision.
+- Retain P007 dodge values for controlled comparisons where compatible.
+
+No final dodge distance, protection window, steering, cooldown or animation is chosen. Special threat exceptions (attacks that protection should not cover) remain open.
+
+### 9.5 Recommended initial exclusions
+
+**[Recommendation — scope only]** Begin without stamina, blocking, parrying, perfect-dodge rewards, combo trees, defensive relics, supernatural combat powers or an expanded weapon roster. These are initial scope recommendations, not formal Deferred or Rejected decisions; reconsider any of them when play reveals an important missing tactical layer.
+
 ## 10. Stagger, interruption and enemy reactions
 
 **[Approved — recorded 2026-12-02]** Skillful offensive pressure and appropriate interruption opportunities belong in the combat philosophy. This is not approval of a stagger mechanic, poise meter, universal interruption rule or specific enemy AI.
@@ -230,13 +328,23 @@ Compared alternatives: mostly uninterrupted movement; mobile startup with a brie
 
 **[Experimental]** Potential candidate tests: ordinary hit response; interruptible threat preparation; committed enemy attack that resists an ordinary strike; exposed recovery following a missed attack. These are separate questions and can be represented by a few simple behavior variations, not a generalized poise/status framework. King hurt reactions and interruption/cancellation of his own actions also need investigation. Exact thresholds, reaction lengths, immunity and knockback rules remain open.
 
-### GoldKing-specific creature interaction
+**[Leading candidate — not approved] (2026-12-03)** Distinguish feedback-only, physical recoil and interruption responses. Enemy threat preparation may be interruptible early; a committed enemy attack resists ordinary interruption; a missed or completed attack leaves a recovery opening. Avoid stun-lock and arbitrary uncommunicated immunity. No poise system, universal stagger rule or automatic currency drop is implied. King hurt reactions remain open.
+
+### 10.1 GoldKing-specific creature interaction
 
 **[Approved — recorded]** Glimmers (working name) are woodland creatures associated with gathering seeds, scavenging, reflective objects, territory and protection. Protective aggression with readable warnings is the leading first-combat treatment; retreat on defeat is preferred. Their anatomy, detailed ecology, attacks, AI and wealth-sensitive behavior remain unresolved (Decision Log, November 27; Early Adventures v0.2).
 
 **[Experimental illustration]** A Glimmer guards cargo, signals discomfort with the King's approach, lunges, and briefly recovers. The King might reposition, dodge and punish, apply correctly timed pressure, or disengage. A second creature might create a different positioning question. Exact lunge, recoil and retreat behaviors are not approved. A defeated creature need not drop currency; treasure may be what it guards or where it leads the player.
 
 **[Recommendation]** Establish readability of threat, direction, timing and recovery before expanding enemy variety. In multi-opponent tests, manage simultaneous attack pressure and screen visibility without making every fight an identical queue of turns. Enemy group coordination, spacing, attack scheduling and target-switching details remain open. The final creature roster and bosses are separate investigations.
+
+### 10.2 Multiple-enemy combat pressure
+
+**[Approved — recorded 2026-12-03]** *Readable Multi-Enemy Combat Pressure:* group encounters reward awareness, positioning, timing and intelligent offense and defense. Preserve active, believable enemy behavior while avoiding excessive or unreadable simultaneous pressure. *Status note (2026-12-03):* this settles the high-level aim of the recommendation above; spacing, timing, coordination, threat overlap, disengagement, offscreen warnings and difficulty remain open.
+
+**[Leading candidate — not approved]** Begin with simple local enemy behavior, spacing and attack timings. Introduce a group coordinator only if evidence shows local behavior cannot keep pressure readable. No coordinator, attack-token framework or exact creature behavior is approved. Glimmer guarding, approaching, scavenging and retreat are illustrative variations of the existing approved creature direction (§10.1), not an encounter specification.
+
+Group-pressure interactions with the King's controls depend on §5.3 (focus retention and switching), §6.1 (aim precedence), §7.1 (multiple-target geometry) and §9.4 (evasion direction).
 
 ## 11. Minimum Evaluable Presentation (MEP)
 
@@ -269,6 +377,8 @@ The King is canonically good-hearted, charismatic, flawed, proud and genuinely g
 ## 12. Candidate experiments and First Integrated Playable evaluation
 
 All proposed tests below are **Recommendations / Experimental Ideas, not authorized prototypes, specifications or milestones**. Use one reusable scene where practical; isolate a question only when changing several variables would obscure the answer. No new prototype number is assigned.
+
+*Status note (2026-12-03):* §§12.1–12.3 are retained as the 2026-12-02 learning menu. The current recommended combat-first sequence and the decision checkpoint are in §§12.4–12.5.
 
 ### 12.1 Bounded combat investigation
 
@@ -311,9 +421,46 @@ Evaluate the three pleasures separately: **Playing** (control, action, explorati
 
 **[Recommendation to keep outside initial FIP candidate]** Supernatural Midas-inspired powers, boss hoards, full exile cinematic, many weapons, complex relic synergies, stamina/parry/combos without a demonstrated need, production economy, mining, deep legendary mysteries, universal persistence and finalized asset pipeline. These are scope recommendations, not permanent exclusions from GoldKing. Do not conflate supernatural gold powers with approved ordinary wealth-driven power/external danger.
 
+### 12.4 Recommended combat-first evaluation checkpoints (2026-12-03)
+
+**[Strong Recommendation — not approved phases]** **Primary question:** Can the player intentionally move, attack, evade and respond to multiple threats in enjoyable, readable combat that rewards timing and positioning? Assess control accuracy, readability, intrinsic enjoyment and learned mastery separately. P007 remains **Iterate**; its single-developer preference for opponent focus is promising, not evidence of group combat, final balance or device parity.
+
+| Candidate checkpoint | Learning question | Scope boundary |
+|---|---|---|
+| A — Minimum Evaluable Presentation / E1 | Do clearer cues reduce P007's ambiguity? | Compare clearer presentation against the existing P007 placeholders while holding mechanics, geometry, timings, opponent and camera constant where practical. Any new gameplay belongs to B or C. |
+| B — Single-opponent combat interaction | Can players deliberately move, aim, retreat-attack, focus, dodge and follow up? | One basic weapon, one readable opponent, the same arena. Compare individual uncertain rules only where needed. |
+| C — Multiple-enemy combat | Can players react to another threat, switch focus, use spatially honest sweeps and escape pressure? | Reuse the opponent and environment; start with two opponents. Add a third only when two cannot answer a meaningful unresolved question. |
+| D — Integrated adventure experience | Do combat, exploration, treasure, temptation and homecoming form an enjoyable GoldKing experience? | Candidate compact road/camp/merchant slice; requires separate FIP scope approval. No mandatory full Adventure 01 and no new systems. |
+
+This sequence is a Strong Recommendation for planning, not an approved production milestone or a new prototype sequence. **No prototype identifier (including P008) is assigned.** Prefer one reusable test scene with controlled checkpoints rather than four separately numbered prototypes. Preserve the baseline build and regression coverage. Compare both input devices; use developer tests plus a few fresh testers when feasible, and counterbalance meaningful comparisons. Before authorizing any test, specify initial tuning, acceptance criteria, a timebox and stop conditions.
+
+**Candidate evidence:** intended versus actual attack direction; unintended focus changes; neutral and directional evade errors; hit/whiff comprehension; readable warning, contact and recovery; avoidable damage taken; repeated-attack/dodge performance compared with informed play at fixed gear; input comfort; voluntary replay or optional engagement. Record behavior and ratings separately. Consider explicit test cases for aligned multi-hit and near-miss geometry (§7.1), and known inputs with expected results for phase boundaries, simultaneous requests and focus invalidation (§7.2). Do not count rapid repeated input as mastery, and do not assume all fight avoidance is bad. Passing technical checks is necessary but is not evidence of fun. **No new measurements have been made.**
+
+### 12.5 Decision checkpoint after MEP findings
+
+The MEP / E1 investigation was handed off to the parallel Asset Development & Art Pipeline conversation (§13.3). Its findings have **not yet** been brought back into the Creative Director conversation or this reference.
+
+**[Strong Recommendation]** When they return, review the asset findings and this combat design together before approving any playable development scope. Assess temporary asset coverage, licensing/provenance and collaborator access, integration effort and limitations. If presentation and control uncertainty would still prevent fair integration, recommend a bounded combat-first evaluation; if they are already manageable, incorporate checkpoints A–C into a separately approved FIP milestone. E1 remains proposed: no acquisition or installation is approved. E2 (original-character animation comparison) is separate and not a prerequisite.
+
 ## 13. Decision register, open questions and handoff
 
-### 13.1 Five Approved Directions (recorded 2026-12-02)
+### 13.1 Approved Directions (recorded 2026-12-02 and 2026-12-03)
+
+**Seven Approved Directions (recorded 2026-12-03)**
+
+Recorded in `GOLDKING_DECISION_LOG.md` as seven entries dated 2026-12-03, consolidated from Quon's agreements in the Creative Director conversation (the hybrid evasion discussion took place 2026-12-02). The Decision Log holds the full records and wins if wording differs. High-level design intentions only; no separate approval by Jason is inferred and no mechanic, value or evidence status is created.
+
+| Direction | Summary | Detail here |
+|---|---|---|
+| Balanced Hybrid Tactical Evasion | Physical displacement plus a brief protection interval; leaving the hit area and timed protection are both legitimate; supports repositioning and follow-up; simple dodge-centered start | §9 |
+| Seamless Free Combat & Optional Opponent Focus | Free-directional foundation; optional focus without restricting movement, evasion or response to other threats | §5 |
+| Player Intention & Spatially Honest Attacks | Deliberate intent over automatic targeting; assistance never overrides intent; multiple hits when geometry permits, independently of focus | §§6–7.1 |
+| Readable Multi-Enemy Combat Pressure | Group encounters reward awareness, positioning, timing, offense and defense; active enemies without unreadable simultaneous pressure | §10.2 |
+| Intuitive Combat with Optional Precision | Approachable without continuous manual aim; deliberate aim gives immediate extra control | §6 |
+| Input Method Parity & Ergonomics | Equivalent capabilities on keyboard/mouse and controller through comfortable inputs | §6.2 |
+| Predictable Action Priority | Overlapping inputs resolved by intention, defensive responsiveness and commitment; no unwanted queued sequences | §7.2 |
+
+**Five Approved Directions (recorded 2026-12-02)**
 
 The following records are compact Decision Log wording, consolidated December 2 from the user's agreements in the Creative Director conversation. They capture high-level design intentions only. They are recorded in `GOLDKING_DECISION_LOG.md` as five entries dated 2026-12-02; if wording differs, the Decision Log wins. Individual approvals are not backdated and no separate approval by Jason is inferred. No new mechanic or evidence status is created.
 
@@ -360,23 +507,31 @@ The following records are compact Decision Log wording, consolidated December 2 
 **Status:** Approved Direction — high-level; recorded in the Decision Log (2026-12-02). The user's agreement with the December 2 recommendations is interpreted narrowly as approval of the defensive philosophy, not of any specific candidate rule.  
 **Reasoning:** Complements weighted strikes and skillful offense while preserving trustworthy movement/defense and meaningful tactical decisions.  
 **Existing Decisions Affected:** Extends Expressive Adventure Combat and Balanced Offensive & Defensive Combat; informed by P007 without promoting its dodge implementation.  
-**Questions Still Open:** Exact directional and neutral-input behavior, physical vs hybrid evasion, invulnerability, cooldown/recovery, distance, collision, steering, cancellation, buffering and repeated-dodge balance.
+**Questions Still Open:** Exact directional and neutral-input behavior, physical vs hybrid evasion, invulnerability, cooldown/recovery, distance, collision, steering, cancellation, buffering and repeated-dodge balance.  
+*Status note (2026-12-03):* physical vs hybrid evasion is settled at the high level by *Balanced Hybrid Tactical Evasion*; the other questions remain open.
 
 ### 13.2 Remaining status boundaries
 
+*Updated 2026-12-03.* Where a status changed, the 2026-12-02 status is kept in parentheses.
+
 | Subject | Status |
 |---|---|
-| Free-directional combat with optional opponent focus | Preferred direction; not formal targeting approval |
+| Free-directional combat with optional opponent focus | Approved high-level direction, 2026-12-03 (was: preferred direction). Targeting implementation, acquisition/switching/release and UI open |
+| Focus retention, deliberate switching, temporary override, release on invalidation (§5.3) | Leading candidates; not approved |
 | Natural context-sensitive basic melee orientation | Leading candidate |
-| Explicit aim priority and conservative assist | Strong Recommendations; algorithm open |
-| Continuous attack geometry / multiple-target arc | Recommended investigation; implementation open |
-| Hybrid evasion and brief protection window | Leading experimental candidate |
-| Directional and neutral focused/unfocused dodge rules | Experimental |
-| Stagger, hit reactions, interruption and enemy attack coordination | Open / Experimental |
-| Attack buffer, cancel windows, exact mobility and attack timing | Open / Experimental; P007 values remain Prototype Assumptions |
-| Stamina, blocking, parrying, complex combos | Recommended deferral, not formal Deferred/Rejected |
+| Explicit aim priority and conservative assist | Principle approved at high level, 2026-12-03 (was: Strong Recommendations); precedence order and algorithm remain leading candidates / open |
+| Continuous attack geometry / multiple-target arc | Multiple-target capability where geometry permits approved at high level, 2026-12-03 (was: recommended investigation); hit processing and continuous-geometry implementation open |
+| Hybrid evasion and brief protection window | Hybrid model approved at high level, 2026-12-03 (was: leading experimental candidate); protection window, distance and collision open |
+| Directional and neutral focused/unfocused dodge rules (§9.4) | Experimental / leading candidates |
+| Stagger, hit reactions, interruption (§10) | Open / leading candidates |
+| Enemy group behavior and coordination (§10.2) | Readable group pressure approved at high level, 2026-12-03; simple local behavior first is a leading candidate; coordination open |
+| Attack buffer, cancel windows, exact mobility and attack timing (§7.2) | Predictable action priority approved at high level, 2026-12-03; commitment, buffer and arbitration rules are leading candidates; values Open / Experimental; P007 values remain Prototype Assumptions |
+| Optional precision and input-method parity (§6) | Approved at high level, 2026-12-03 |
+| Keyboard/mouse and controller bindings (§6.2) | Provisional candidates; not approved |
+| Stamina, blocking, parrying, perfect-dodge rewards, combo trees, defensive relics, supernatural combat powers, expanded weapon roster | Recommended initial exclusions (§9.5), not formal Deferred/Rejected |
 | Weapon roster, relic interactions, gold-power mechanics, bosses | Open; future dedicated work |
-| Minimum Evaluable Presentation, stock pack shortlist, E1/E2 | Recommendations / candidate experiments |
+| Minimum Evaluable Presentation, stock pack shortlist, E1/E2 | Recommendations / candidate experiments; MEP/E1 handed off, findings pending (§12.5) |
+| Combat-first evaluation checkpoints A–D (§12.4) | Strong Recommendation for planning; not approved phases; no prototype ID |
 | Condensed Adventure 01 FIP | Candidate, no scope or implementation approval |
 
 ### 13.3 Consolidation and next steps
@@ -389,10 +544,13 @@ The following records are compact Decision Log wording, consolidated December 2 
 
 **Creative Director next investigation:** Continue dodge mechanics, then stagger/interruption and enemy reactions/openings. Resolve cancellation/buffering and multi-enemy controls only to the level required for a bounded playable experiment. Continue FIP planning in parallel. Bring asset findings and interaction proposals together at a scope approval checkpoint; decide whether a focused test is needed or can be part of integrated development. Do not assign a new standalone prototype simply to answer every uncertainty.
 
+**Status (2026-12-03):** The Creative Director investigation of the Combat Controls & Interaction Model is complete for its current stage. Dodge, stagger/interruption, multi-enemy and action-priority discussions produced the seven directions recorded on 2026-12-03 (§13.1) and the leading candidates in §§5.3, 6.1–6.2, 7.1–7.2, 9.4–9.5 and 10–10.2. The MEP / E1 handoff above was posted to the parallel Asset Development & Art Pipeline conversation; its findings are not yet available here. **Next:** bring the asset findings and this combat design together at the decision checkpoint in §12.5 before approving any playable development scope. FIP planning remains approved; its implementation remains unauthorized.
+
 ### 13.4 Revision history and limitations
 
 - **v0.1 — 2026-12-02:** Consolidates current conversational combat approvals and preferences, P007 evidence, unresolved interaction candidates, asset/presentation requirements and recommended evaluation approach. No new gameplay results, repository edits, asset verification, canon or implementation approval. The five approvals are not yet recorded in the supplied authoritative Sources. Numerical candidate values are illustrative and no independent combat research or live asset/license check was performed for this consolidation.
 - **v0.1 synchronization — 2026-12-02:** Repository integration. Recorded the five approvals in the Decision Log and Gameplay Foundation §9; replaced "pending consolidation" labels with "recorded 2026-12-02"; added consolidation status notes (§1, §13.1, §13.3). The asset research report was subsequently added at `docs/research/GoldKing_Efficient_Game_Asset_Production_and_Animation_Pipeline_Research_v1.0.md` and cross-referenced in §1 and §13.3. No substantive content, candidate, evidence or status change; version retained.
+- **v0.1 revision — 2026-12-03:** Integrated the approved temporary consolidation brief `GOLDKING_COMBAT_INTERACTION_CONSOLIDATION_2026-12-03.md` (not retained in the repository). Recorded seven high-level directions in the Decision Log and Gameplay Foundation §9; added the [Approved — recorded 2026-12-03] key and dated status notes in §§1, 5–7, 9–10, 12–13 without removing earlier wording; added §§5.3, 6.1, 6.2 (renamed from the unnumbered *Input ergonomics* subsection, with the 2026-12-02 mapping retained), 7.1, 7.2, 9.4, 9.5, 10.1 (numbered the existing creature-interaction subsection), 10.2, 12.4 and 12.5; updated §13.1–13.3. All new mechanics, bindings, arbitration rules and evaluation checkpoints are unapproved candidates or Strong Recommendations. Filename and major version retained so existing cross-references stay valid. No gameplay tests, new measurements, asset verification, canon or implementation approval.
 - Update on meaningful design approvals, playtest evidence, or a scoped asset/FIP decision. Do not record every brainstorm or replace historical assumptions without an explicit status note.
 
 ---
