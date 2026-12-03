@@ -2,7 +2,7 @@
 
 **Status:** Working design document  
 **Version:** 0.1  
-**Last Updated:** 2026-12-01 (added §11 subsections for the 2026-12-01 treasure-discovery and mythology directions, replaced the completed *Anatomy of a Treasure Discovery* note, updated the §5 gold-powers status, and added cross-references in §2, §4, §8–§10); 2026-12-01 (documentation-only: added §1 Visual Development Working Reference cross-reference; approved presentation direction unchanged); 2026-11-29 (added §11 for the 2026-11-28 gold acquisition and treasure design directions; cross-references in §2, §4–§8, §10)\
+**Last Updated:** 2026-12-02 (§9: added the five high-level combat interaction directions approved 2026-12-02, the Combat Interaction Working Reference cross-reference, and qualified the Current Investigation and Open Questions status); 2026-12-01 (added §11 subsections for the 2026-12-01 treasure-discovery and mythology directions, replaced the completed *Anatomy of a Treasure Discovery* note, updated the §5 gold-powers status, and added cross-references in §2, §4, §8–§10); 2026-12-01 (documentation-only: added §1 Visual Development Working Reference cross-reference; approved presentation direction unchanged); 2026-11-29 (added §11 for the 2026-11-28 gold acquisition and treasure design directions; cross-references in §2, §4–§8, §10)\
 **Purpose:** Capture approved gameplay/presentation direction while keeping unresolved systems clearly marked as open.  
 **Note:** These decisions guide prototyping and may still change when playtesting reveals better answers.
 
@@ -254,6 +254,20 @@ Generic material inventories such as large quantities of wood, stone, leather, i
 
 This philosophy does **not** approve a targeting algorithm, lock-on system, weapon roster, final input bindings, dodge timings, supernatural gold powers, or relic framework. No synergy framework, combat architecture, or implementation sequence is approved.
 
+### Approved Direction: High-Level Combat Interaction Directions (2026-12-02)
+*Status: Approved Direction — high-level only (approved by Quon; Decision Log, five entries dated 2026-12-02). These extend the philosophy above; they do not approve mechanics, values, or implementation.*
+
+- **Responsive Attack Startup & Directional Commitment:** responsive startup with limited directional correction, brief directional commitment during the active strike, and meaningful recovery.
+- **Fluid Movement & Weighted Strikes:** ordinary melee attacks preserve substantial player-driven movement, with limited movement commitment during the active strike and smooth restoration in recovery.
+- **Skill-Based Combat Depth:** reward spacing, timing, positioning, enemy knowledge, and tactical decisions; approachable, without making indiscriminate repeated attacks consistently optimal.
+- **Balanced Offensive & Defensive Combat:** both readable defense followed by punish opportunities and skillful offensive pressure, including appropriate interruption opportunities. Dodge-and-punish is the preferred starting interaction to investigate, not the only rhythm.
+- **Responsive Tactical Evasion:** dependable, player-directed evasion that rewards positioning and timing, prioritizes evasion intent over attack orientation, and is not an unlimited universal escape.
+
+Correction and commitment windows, cancellation, buffering, movement scaling, hit geometry, dodge rules and values, stagger/interruption rules, and weapon-specific behavior remain open.
+
+### Combat Interaction Working Reference
+See `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md` for the reasoning behind these directions, P007 evidence and limitations, preferred candidates, experimental interactions, minimum evaluable presentation needs, and candidate evaluations. It is a working reference: its preferred candidates, Strong Recommendations, and Experimental Ideas are not approved.
+
 ### Earlier Design Preferences (2026-11-15)
 *Status: Quon's earlier preferences. Their broad intent is now carried by the approved philosophy above; the specific weapon/relic items below remain Experimental Ideas.*
 
@@ -271,22 +285,25 @@ This philosophy does **not** approve a targeting algorithm, lock-on system, weap
 **P007 (concluded 2026-11-17, Iterate):** facing derived from the opponent (lightweight target focus) gave Quon much greater perceived control and engagement than facing derived from movement. This is promising evidence that informs the approved philosophy; it is **not** a validated production mechanic. The targeting model, its controls, eight-direction precision, and all P007 timings and values remain Prototype Assumptions. Dodge feel and enemy readability could not be judged apart from placeholder presentation. See `GOLDKING_PROTOTYPE_LOG.md`.
 
 ### Current Investigation: Combat Controls & Interaction Model (2026-11-27)
-*Status: Active design investigation. Every item is a Strong Recommendation, Experimental Idea, or Open Question — none is approved.*
+*Status: Active design investigation. The high-level directions above (2026-12-02) are approved; every mechanical detail below remains a preferred candidate, Strong Recommendation, Experimental Idea, or Open Question — none is approved.*
 
+- Free-directional combat with optional opponent focus *(preferred direction; not an approved targeting model)*
 - Independent movement and attack direction
-- Direct directional aiming versus explicit opponent focus
-- Conservative automatic aiming assistance
+- Explicit aim priority, conservative aiming assistance, and context-sensitive basic melee orientation *(Strong Recommendation / leading candidate; algorithm open)*
 - Target acquisition, switching, and release
-- Multi-enemy attack geometry
-- Directional and neutral-input dodge behavior
-- Attack commitment, cancellation, and input buffering
-- Keyboard/mouse and controller control parity
+- Multi-enemy attack geometry and multiple-target hits
+- Directional and neutral-input dodge behavior; hybrid evasion with a brief protection window *(leading experimental candidate)*; distances, cooldowns, recovery, and protection windows
+- Attack movement amounts, phase timings, cancellation, and input buffering
+- Stagger, recoil, interruption, and enemy vulnerability
+- Keyboard/mouse and controller control parity; input bindings
 - Sprite facing versus actual attack geometry
 
-A parallel investigation covers expressive prototype assets, inexpensive asset sourcing, reusable animation workflows, and minimum evaluable presentation. No asset pack, art tool, animation pipeline, or generative AI workflow is approved.
+Recommendations to defer stamina, blocking, parrying, and complex combo systems are not formal Deferred or Rejected decisions. P007 values remain Prototype Assumptions.
+
+A parallel investigation covers expressive prototype assets, inexpensive asset sourcing, reusable animation workflows, and minimum evaluable presentation (a Strong Recommendation; see the working reference §11). Temporary asset shortlists are candidates and the proposed asset experiments are unapproved. No asset pack, art tool, animation pipeline, animation architecture, or generative AI / commercial AI-art workflow is approved.
 
 ### Open Questions
-Exact controls and aiming; movement-independent aiming; targeting model and aim assistance; target switching; multiple-enemy interaction; dodge/defensive mechanics; attack commitment and input buffering; weapon types, roster, and equipment slots; relic behavior and synergy rules; temporary vs. permanent combat abilities; weapon discovery and unlock rules; combat progression; enemy designs and balancing; combat presentation; gold-power implementation, supernatural gold powers, and Midas-inspired abilities (see §5; not canon). An active, potentially combat, gold power is a preferred avenue for future investigation (2026-12-01), not an approved ability or combat mechanic.
+Exact controls and aiming; movement-independent aiming; targeting model and aim assistance; target switching; multiple-enemy interaction; dodge/defensive mechanics (high-level evasion philosophy approved 2026-12-02); attack commitment windows, cancellation, and input buffering (high-level commitment direction approved 2026-12-02); stagger and interruption rules; weapon types, roster, and equipment slots; relic behavior and synergy rules; temporary vs. permanent combat abilities; weapon discovery and unlock rules; combat progression; enemy designs and balancing; combat presentation; gold-power implementation, supernatural gold powers, and Midas-inspired abilities (see §5; not canon). An active, potentially combat, gold power is a preferred avenue for future investigation (2026-12-01), not an approved ability or combat mechanic.
 
 ---
 

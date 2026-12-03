@@ -4,7 +4,7 @@
 **Version:** 0.1  
 **Created:** November 11, 2026  
 **Last Consolidated:** 2026-11-27 (merged the 2026-11-22/23 narrative and early-adventure entries from the dated working copy; no decision status changed)  
-**Last Updated:** 2026-12-01 (added seven consolidated Approved Direction entries from the *Anatomy of a Treasure Discovery* workshop: layered/regional mystery, discovery iceberg and diverse treasure challenges, folklore-inspired identity, mixed treasure persistence, foundational Midas influence and gold powers, ordinary/extraordinary wealth, local supernatural consistency; status note on *Midas-Inspired Gilding*); 2026-11-29 (added six 2026-11-28 Approved Direction entries on gold acquisition and treasure design: layered acquisition, hidden/knowledge-based discovery, contextual and natural wealth, reward variety and heroic prosperity, treasure-driven pacing, treasure-hunting player fantasy)
+**Last Updated:** 2026-12-02 (added five consolidated high-level combat Approved Direction entries from the Combat Controls & Interaction Model investigation: responsive attack startup and directional commitment, fluid movement and weighted strikes, skill-based depth, balanced offense/defense, responsive tactical evasion; dated status clarifications on the 2026-11-15, 2026-11-17, and 2026-11-27 entries; Major Open Questions combat lines updated); 2026-12-01 (added seven consolidated Approved Direction entries from the *Anatomy of a Treasure Discovery* workshop: layered/regional mystery, discovery iceberg and diverse treasure challenges, folklore-inspired identity, mixed treasure persistence, foundational Midas influence and gold powers, ordinary/extraordinary wealth, local supernatural consistency; status note on *Midas-Inspired Gilding*); 2026-11-29 (added six 2026-11-28 Approved Direction entries on gold acquisition and treasure design: layered acquisition, hidden/knowledge-based discovery, contextual and natural wealth, reward variety and heroic prosperity, treasure-driven pacing, treasure-hunting player fantasy)
 
 ## Purpose
 
@@ -468,6 +468,8 @@ Acts on the P005 Strong Recommendation (`GOLDKING_PROTOTYPE_LOG.md`, P005 §19).
 
 **Status clarification (2026-11-27):** The high-level combat philosophy has since been approved as Expressive Adventure Combat (see the 2026-11-27 entry below). Specific combat mechanics, targeting models, weapon implementations, and relic interactions remain experimental or unresolved.
 
+**Status clarification (2026-12-02):** Five high-level combat directions covering attack startup/commitment, movement during attacks, skill, offense/defense balance, and evasion were approved later (see the 2026-12-02 entries). Specific mechanics remain unresolved.
+
 **Update 2026-11-16 (Iteration 1):** After P007 Human Playtest 1, Quon approved **P007 Iteration 1 — Lightweight Target Focus** as a controlled experiment (spec §10). It narrows the spec's target-lock / aim-assist exclusion for that experiment only. Target focus remains an Experimental Idea; no targeting or combat direction is approved by this.
 
 **Questions Still Open:**
@@ -513,6 +515,8 @@ Concludes the incremental prototype sequencing that began with P001 (`GOLDKING_P
 
 - Opponent-focused combat is a promising experimental result from P007, not an Approved Direction.
 - Eight-direction facing as the final combat model; the target-focus controls and acquisition/release ranges; sword timing, arc, reach, and damage; dodge timing and invulnerability; the Training Enemy's behavior and balance; current combat indicators and placeholder visuals; the current prototype scene and script architecture.
+
+**Status clarification (2026-12-02):** The items above remain undecided. High-level directions for attack commitment, movement during attacks, and evasion were approved later (2026-12-02 entries) without approving any of these specific values, controls, or implementations.
 
 **Questions Still Open:**
 
@@ -850,6 +854,8 @@ Advances the 2026-11-22 Established Canon concerning the father's humble, prophe
 **Not approved by this entry:** P007's target-focus implementation remains experimental evidence, not a validated production mechanic. No targeting algorithm, lock-on system, weapon roster, final input bindings, dodge timings, supernatural gold powers, or relic framework is approved.
 
 **Current investigation (2026-11-27):** The active design investigation is the **Combat Controls & Interaction Model** — independent movement and attack direction; direct directional aiming versus explicit opponent focus; conservative automatic aiming assistance; target acquisition, switching, and release; multi-enemy attack geometry; directional and neutral-input dodge behavior; attack commitment, cancellation, and input buffering; keyboard/mouse and controller parity; sprite facing versus actual attack geometry. Each remains a Strong Recommendation, Experimental Idea, or Open Question as recorded in Gameplay Foundation §9. A parallel investigation covers expressive prototype assets, inexpensive asset sourcing, reusable animation workflows, and minimum evaluable presentation; no asset pack, art tool, animation pipeline, or generative AI workflow is approved.
+
+**Status clarification (2026-12-02):** Following this investigation, five high-level directions were approved: *Responsive Attack Startup & Directional Commitment*, *Fluid Movement & Weighted Strikes*, *Skill-Based Combat Depth*, *Balanced Offensive & Defensive Combat*, and *Responsive Tactical Evasion* (2026-12-02 entries). They narrow the "attack commitment" and "dodge behavior" questions above to their mechanical details; they do not approve any targeting, aiming, dodge, cancellation, buffering, or input rule. The remaining investigation items keep their statuses. Investigation reference: `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md`.
 
 ---
 
@@ -1203,6 +1209,96 @@ Approved creative principles:
 
 ---
 
+## 2026-12-02 — Responsive Attack Startup & Directional Commitment
+
+**Category:** Combat / Controls & Interaction Model
+
+**Decision:** Pursue responsive attack startup with limited directional correction, followed by brief directional commitment during the active strike. Preserve meaningful recovery without committing to specific cancellation or buffering rules.
+
+**Status:** Approved Direction — high-level only. Approved by Quon during the Combat Controls & Interaction Model investigation; recorded in this consolidated entry on 2026-12-02. Individual approval dates are not independently established. Not implementation authorization.
+
+**Reasoning:** Supports fluid directional combat, tactical timing, and truthful attacks without continuously chasing a moving target.
+
+**Existing Decisions Affected:** Extends *Expressive Adventure Combat Philosophy* (2026-11-27; Gameplay Foundation §9), which is unchanged. Preserves P007 evidence; P007's attack timings and start-of-attack direction snapshot remain Prototype Assumptions.
+
+**Questions Still Open:** Correction and commitment windows, recovery, hit geometry, buffering, cancellation, and weapon differences.
+
+**Development Note:** The five entries dated 2026-12-02 are an editorial grouping of high-level approvals from the Combat Controls & Interaction Model investigation. They extend, and do not replace, the 2026-11-27 philosophy. They do not approve any targeting model, aiming algorithm, dodge rule, timing, movement value, stagger/interruption rule, weapon mechanic, input binding, or First Integrated Playable scope. Preferred candidates, Strong Recommendations, and Experimental Ideas are in `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md` (§7 for this entry; §13.2 for remaining status boundaries).
+
+---
+
+## 2026-12-02 — Fluid Movement & Weighted Strikes
+
+**Category:** Combat / Movement & Attack Commitment
+
+**Decision:** Preserve substantial player-driven movement during ordinary melee attacks, with responsive startup, limited movement commitment during the active strike, and smooth restoration of mobility in recovery.
+
+**Status:** Approved Direction — high-level only. Approved by Quon during the Combat Controls & Interaction Model investigation; recorded in this consolidated entry on 2026-12-02. Not implementation authorization.
+
+**Reasoning:** Balances mobility, physical impact, and tactical positioning without making ordinary attacks feel rooted or unresponsive.
+
+**Existing Decisions Affected:** Builds on *Expressive Adventure Combat Philosophy* (2026-11-27) and *Responsive Attack Startup & Directional Commitment* (2026-12-02). Does not reintroduce automatic ordinary-gold movement penalties.
+
+**Questions Still Open:** Movement scaling, phase durations, acceleration, authored momentum, cancellation, and weapon-specific behavior.
+
+**Not approved by this entry:** Speed multipliers (the 60–80% active-strike range in the working reference is illustrative only), movement code, root motion, or attack propulsion. See `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md` §8.
+
+---
+
+## 2026-12-02 — Skill-Based Combat Depth
+
+**Category:** Combat / Skill & Mastery
+
+**Decision:** Reward spacing, timing, positioning, enemy knowledge, and tactical decision-making. Keep combat approachable without making indiscriminate repeated attacks consistently optimal; players should improve through mastery rather than rely only on equipment strength.
+
+**Status:** Approved Direction — high-level only. Approved by Quon during the Combat Controls & Interaction Model investigation; recorded in this consolidated entry on 2026-12-02. Not implementation authorization.
+
+**Reasoning:** Supports sustained engagement and meaningful player learning without fighting-game complexity or constant high difficulty.
+
+**Existing Decisions Affected:** Extends *Expressive Adventure Combat Philosophy* (2026-11-27). Preserves weapon diversity, wealth-driven power (*Gold Power With Wealth-Driven External Danger*, 2026-11-14), and intrinsic combat enjoyment.
+
+**Questions Still Open:** Exact mechanical expressions, difficulty progression, balance, enemy variety, and evaluation thresholds.
+
+**Not approved by this entry:** Recommendations to defer stamina, blocking, parrying, perfect-dodge rewards, and complex combo systems are Strong Recommendations, not formal Deferred or Rejected decisions. See `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md` §4.
+
+---
+
+## 2026-12-02 — Balanced Offensive & Defensive Combat
+
+**Category:** Combat / Offensive & Defensive Interaction
+
+**Decision:** Pursue both readable defensive reactions followed by opportunities to punish and skillful offensive pressure, including appropriate interruption opportunities. Use dodge-and-punish as the preferred starting interaction for investigation, not the only intended combat rhythm.
+
+**Status:** Approved Direction — high-level only. Approved by Quon during the Combat Controls & Interaction Model investigation; recorded in this consolidated entry on 2026-12-02. Not implementation authorization.
+
+**Reasoning:** Makes aggression and defensive timing meaningful while avoiding shallow attack spam and exclusively passive wait-and-counter combat.
+
+**Existing Decisions Affected:** Builds on *Expressive Adventure Combat Philosophy* (2026-11-27), *Skill-Based Combat Depth* (2026-12-02), and *Fluid Movement & Weighted Strikes* (2026-12-02).
+
+**Questions Still Open:** Stagger and interruption rules, vulnerabilities, enemy responses, defensive windows, aggression balance, and multi-enemy behavior.
+
+**Not approved by this entry:** A stagger mechanic, poise meter, universal interruption rule, or specific enemy AI. See `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md` §§4 and 10.
+
+---
+
+## 2026-12-02 — Responsive Tactical Evasion
+
+**Category:** Combat / Defensive Philosophy
+
+**Decision:** Pursue responsive, dependable, player-directed evasion that rewards positioning and timing, prioritizes evasion intent over attack orientation, and does not become an unlimited universal escape.
+
+**Status:** Approved Direction — high-level only. Approved by Quon during the Combat Controls & Interaction Model investigation; recorded in this consolidated entry on 2026-12-02. Quon's agreement with the 2026-12-02 recommendations is interpreted narrowly as approval of the defensive philosophy, not of any specific candidate rule. Not implementation authorization.
+
+**Reasoning:** Complements weighted strikes and skillful offense while preserving trustworthy movement/defense and meaningful tactical decisions.
+
+**Existing Decisions Affected:** Extends *Expressive Adventure Combat Philosophy* (2026-11-27) and *Balanced Offensive & Defensive Combat* (2026-12-02). Informed by P007 without promoting its dodge implementation; P007's dodge values remain Prototype Assumptions.
+
+**Questions Still Open:** Exact directional and neutral-input behavior, physical vs. hybrid evasion, invulnerability, cooldown/recovery, distance, collision, steering, cancellation, buffering, and repeated-dodge balance.
+
+**Not approved by this entry:** Hybrid evasion with a brief protection window (leading experimental candidate) and the directional/neutral dodge rules remain Experimental. See `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md` §9.
+
+---
+
 # Deferred Decisions
 
 ## 2026-11-11 — Procedural Generation
@@ -1380,8 +1476,8 @@ Individual encounters may still use controlled arenas when appropriate.
 - Final settlement size
 - Settlement characters, followers, and specialist services (Experimental Ideas; see Gameplay Foundation §6)
 - Whether reputation, influence, or legendary status is communicated mechanically, and how (the opportunity for growing heroic or legendary recognition is approved direction as of 2026-11-28; its mechanics and communication remain open)
-- Combat identity: weapons, relic combinations, defensive mechanics (high-level Expressive Adventure Combat philosophy approved 2026-11-27; specifics in Gameplay Foundation §9 remain open)
-- Combat targeting and facing: P007 found opponent-focused facing promising (Iterate, 2026-11-17); the production targeting model, multiple-enemy targeting, and directional precision are open; under investigation as the Combat Controls & Interaction Model (2026-11-27)
+- Combat identity: weapons, relic combinations, defensive mechanics (high-level Expressive Adventure Combat philosophy approved 2026-11-27; high-level attack commitment, weighted-strike movement, skill, offense/defense balance, and evasion directions approved 2026-12-02; specifics in Gameplay Foundation §9 remain open)
+- Combat targeting and facing: P007 found opponent-focused facing promising (Iterate, 2026-11-17); the production targeting model, multiple-enemy targeting, and directional precision are open; under investigation as the Combat Controls & Interaction Model (2026-11-27; free-directional combat with optional opponent focus is a preferred direction, not an approved targeting model — see `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md`)
 - Expedition milestone layers and regional variety (Experimental Ideas; see Gameplay Foundation §10)
 - Whether the settlement becomes a new kingdom
 - Potential old-kingdom vs. new-kingdom narrative choice

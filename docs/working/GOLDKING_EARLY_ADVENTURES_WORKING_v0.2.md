@@ -1,9 +1,9 @@
 # GoldKing — The First Adventures | Working Narrative & Experience Reference v0.2
 
-**Date:** 2026-11-27 (v0.1: 2026-11-23); treasure design guidance added 2026-11-29; opening character-acting visual development note and treasure framework cross-reference added 2026-12-01\
+**Date:** 2026-11-27 (v0.1: 2026-11-23); treasure design guidance added 2026-11-29; opening character-acting visual development note and treasure framework cross-reference added 2026-12-01; Combat Context updated for the 2026-12-02 combat directions\
 **Status:** Creative exploration, not an approved quest plan, world map, combat roster, production milestone, or Established Canon.  
 **Authority:** `GOLDKING_CONTEXT.md`, `GOLDKING_DECISION_LOG.md`, `GOLDKING_GAMEPLAY_FOUNDATION.md`, `GOLDKING_PROTOTYPE_LOG.md`. If this file disagrees with them, they win. Approved narrative characters include the Gold King, Wanderer Between (broad foundation), and Royal Confidant / interim Steward.  
-**Approved Direction referenced here (Decision Log):** Early Merchant Encounter and Practical Shop Access (2026-11-23); Merchant Character and Cooperative Introduction, Sunseed Incident Creative Direction, Glimmer Creature and Waystation Encounter Direction, Adventure 01 Working Creative Blueprint, and Expressive Adventure Combat Philosophy (all 2026-11-27); Layered Gold & Treasure Acquisition, Hidden Treasure & Knowledge-Based Discovery, Contextual Enemy and Natural Wealth, Reward Variety & Heroic Prosperity, Treasure-Driven Expedition Pacing, and Treasure-Hunting Player Fantasy & Expressive Character Direction (all 2026-11-28). Only the wording recorded in those entries is approved; everything else below is exploratory.\
+**Approved Direction referenced here (Decision Log):** Early Merchant Encounter and Practical Shop Access (2026-11-23); Merchant Character and Cooperative Introduction, Sunseed Incident Creative Direction, Glimmer Creature and Waystation Encounter Direction, Adventure 01 Working Creative Blueprint, and Expressive Adventure Combat Philosophy (all 2026-11-27); Layered Gold & Treasure Acquisition, Hidden Treasure & Knowledge-Based Discovery, Contextual Enemy and Natural Wealth, Reward Variety & Heroic Prosperity, Treasure-Driven Expedition Pacing, and Treasure-Hunting Player Fantasy & Expressive Character Direction (all 2026-11-28); Responsive Attack Startup & Directional Commitment, Fluid Movement & Weighted Strikes, Skill-Based Combat Depth, Balanced Offensive & Defensive Combat, and Responsive Tactical Evasion (all 2026-12-02). Only the wording recorded in those entries is approved; everything else below is exploratory.\
 **Provenance:** Renamed from `GOLDKING_EARLY_ADVENTURES_WORKING_v0.1.md` (repository copy of `GOLDKING_EARLY_ADVENTURES_WORKING_v0.1_2026-11-23.md`). The v0.1 region names, later-adventure candidates, and character candidates are preserved below and remain **exploratory**.
 
 **Reading key:** **[Approved]** = matches an Approved Direction entry in the Decision Log. **[Experimental]** = candidate idea, not approved. **[Open]** = unresolved.
@@ -135,7 +135,9 @@ Do not recruit every contact. The first camp can feel richer with **one** truly 
 
 **[Approved]** Adventure 01's fights should follow the Expressive Adventure Combat philosophy (Gameplay Foundation §9): control before complexity; readable encounters; creature behavior that reflects identity and motivation; combat enjoyable independently of loot.
 
-**[Open]** Controls, aiming, targeting, dodge behavior, and attack commitment are under the active Combat Controls & Interaction Model investigation. P007's target focus is experimental evidence, not a validated mechanic.
+**[Approved]** The five high-level combat directions approved 2026-12-02 (Gameplay Foundation §9; Decision Log) also apply: responsive attack startup with brief directional commitment; fluid movement with weighted strikes; skill-based depth; balanced offensive and defensive play (dodge-and-punish as the preferred starting interaction, not the only rhythm); and responsive, player-directed tactical evasion. See `GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md` for reasoning and candidates.
+
+**[Open]** Exact controls, aiming, targeting, dodge mechanics, attack timing and cancellation, interruption rules, and other implementation details remain under the Combat Controls & Interaction Model investigation. P007's target focus is experimental evidence, not a validated mechanic.
 
 ## Treasure design guidance for early adventures
 
