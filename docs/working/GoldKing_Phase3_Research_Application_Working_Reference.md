@@ -230,6 +230,7 @@ Useful subquestions:
 - `GOLDKING_CONTEXT.md` — Established Canon and themes.
 - `GOLDKING_DECISION_LOG.md` — Approved/Deferred/Rejected status, particularly 2026-11-14 wealth-driven external danger and 2026-11-17 planning transition.
 - `GOLDKING_GAMEPLAY_FOUNDATION.md` — Approved 2.5D, world, settlement, loot and expedition directions; combat remains exploratory.
+  - **Status clarification (2026-12-02):** Since this reference was originally prepared, Expressive Adventure Combat was approved on November 27, followed by five additional high-level combat directions consolidated on December 2. See Gameplay Foundation §9, the corresponding Decision Log entries, and the Combat Controls & Interaction Model working reference (`GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md`). Specific combat mechanics, experimental configurations, implementation and First Integrated Playable scope remain unresolved or unapproved.
 - `GOLDKING_PROTOTYPE_LOG.md` — P001–P007 actual setups, tester reports, qualifications, and conclusions.
 
 ### Report inputs, individually reviewed before comparison
