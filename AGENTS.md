@@ -31,6 +31,12 @@ Do not silently invent missing requirements.
 
 - No First Integrated Playable specification or implementation is authorized yet.
 - Current design investigation (2026-11-27): the Combat Controls & Interaction Model and minimum evaluable presentation (Gameplay Foundation §9; `docs/working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md`). Twelve high-level combat directions are recorded in the Decision Log (five dated 2026-12-02, seven dated 2026-12-03); its mechanics, values, controls, and evaluation checkpoints remain unapproved. Do not implement combat changes from it.
+- *Minimum Evaluable Presentation Acceptance & Working Baseline* (Approved Direction, 2026-12-04; refines *Presentation-First Combat Evaluation*, 2026-12-03): E1 is closed (E1-A1 and E1-A2 accepted; E1-A3 omitted).
+  - **Working baseline for combat work:** `game/prototypes/e1/e1_presentation.tscn`, the unchanged P007 gameplay with read-only stock-art adapters. F7 switches to the original placeholders.
+  - **Keep untouched:** the P007 scene and its history.
+  - **Next planning priority:** Checkpoint B — Core Combat Refinement. Its scope and implementation are **not approved**, and neither are checkpoints C–D, P008, multiple enemies, or gameplay changes.
+  - **Restricted art:** the RGS_Dev King art is local-only (`assets_local/README.md`). Never commit it or anything derived from it, and never distribute builds containing it.
+  - **New third-party assets:** add them to the repository only after confirming their license permits collaborator distribution.
 - Adventure 01 (*A Very Profitable Rescue*) is an approved working creative blueprint, not an implementation authorization (Decision Log, 2026-11-27; candidate details in `docs/working/GOLDKING_EARLY_ADVENTURES_WORKING_v0.2.md`).
 - Focused prototypes remain available for significant unresolved questions.
 - Approved gameplay directions and Established Canon remain authoritative.
@@ -279,6 +285,12 @@ P007 also has a **report-only diagnostic** (not a regression suite; it prints sc
 
 ```bash
 <godot> --headless --path . --script res://tests/p007_combat_diagnostic.gd
+```
+
+The E1 presentation scene has a separate check, kept in `tests/e1/` because P007's guard scans top-level `tests/` for historical scripts. It verifies that the adapters leave gameplay unchanged tick-for-tick, that frames follow the real phases, and the toggle and fallback behavior. King-art checks are skipped when `assets_local/rgs_dev` is absent.
+
+```bash
+<godot> --headless --path . --script res://tests/e1/e1_presentation_check.gd
 ```
 
 The default main scene (F5) is P006. To play an earlier prototype, open its scene in `game/prototypes/` and use Run Current Scene (F6).

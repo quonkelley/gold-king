@@ -36,3 +36,8 @@ desktop.ini
 .env
 .env.*
 !.env.example
+# E1 local-only third-party art: the license forbids redistribution, so each developer
+# downloads their own copy (see assets_local/README.md). Godot skips the folder (.gdignore).
+/assets_local/*
+!/assets_local/.gdignore
+!/assets_local/README.md
