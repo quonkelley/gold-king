@@ -356,7 +356,7 @@ Do not:
 
 - force-push
 - rewrite history
-- delete branches/tags
+- delete branches or tags (except merged branches and milestone tags, per `AGENTS.md` Git and Change Safety)
 - run destructive reset/clean operations
 - push directly to `main`
 - publish builds

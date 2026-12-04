@@ -395,7 +395,14 @@ For experimental tooling:
 - Do not push directly to `main`.
 - Do not rewrite Git history.
 - Do not force-push.
-- Do not delete branches or tags without explicit instruction.
+- **Branch cleanup after merge (approved by Quon, 2026-12-04):**
+  - Once a branch is merged into `main` and `main` is pushed, delete it locally with `git branch -d`, and on GitHub if it was pushed (`git push origin --delete <branch>`).
+  - Never force-delete (`-D`) a branch that is not merged. The `--no-ff` merge commit keeps the branch name in history.
+  - Delete any other branch only on explicit instruction.
+- **Milestone tags (approved by Quon, 2026-12-04):**
+  - When a prototype concludes or an investigation is accepted on `main`, add an annotated tag `<id>-concluded` or `<id>-accepted` (e.g. `p007-concluded`, `e1-accepted`) on that `main` commit, and push it.
+  - Use tags to locate a baseline, e.g. `git diff p007-concluded..main -- game/prototypes/p007`.
+  - Never move or delete a tag without explicit instruction.
 - Do not commit secrets, API keys, credentials, or local-machine paths.
 - Do not modify unrelated files.
 - Keep commits focused when asked to commit.
