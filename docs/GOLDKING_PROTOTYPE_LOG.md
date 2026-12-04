@@ -2411,6 +2411,13 @@ Future prototypes may be introduced whenever significant new mechanics, technica
 
 The next development stage is **planning** a First Integrated Playable Experience (Decision Log, 2026-11-17). It has no prototype identifier and no approved scope or specification yet.
 
+### Cross-reference (2026-12-04): E1 presentation investigation (not a numbered prototype)
+
+- **What it was:** E1 was a bounded Minimum Evaluable Presentation investigation: temporary stock art drawn over the unchanged P007 gameplay. It has **no prototype identifier and is not P008**.
+- **Outcome:** accepted as the working presentation baseline (Decision Log, 2026-12-04, *Minimum Evaluable Presentation Acceptance & Working Baseline*). The E1-A3 controlled comparison was omitted.
+- **Evidence:** qualitative visual inspection only. It does not change any P001–P007 finding or outcome, and does not validate P007's combat mechanics.
+- **Record:** `docs/working/GOLDKING_E1_A1_ASSET_SUITABILITY_WORKING_v0.1.md` §§28–31.
+
 The sequences and planning notes above are kept as history.
 
 This sequence is not permanent.

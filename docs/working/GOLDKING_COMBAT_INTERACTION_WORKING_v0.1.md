@@ -442,6 +442,15 @@ The MEP / E1 investigation was handed off to the parallel Asset Development & Ar
 
 **[Strong Recommendation]** When they return, review the asset findings and this combat design together before approving any playable development scope. Assess temporary asset coverage, licensing/provenance and collaborator access, integration effort and limitations. If presentation and control uncertainty would still prevent fair integration, recommend a bounded combat-first evaluation; if they are already manageable, incorporate checkpoints A–C into a separately approved FIP milestone. E1 remains proposed: no acquisition or installation is approved. E2 (original-character animation comparison) is separate and not a prerequisite.
 
+*Status update (2026-12-03):* The parallel investigation's results were reviewed and Quon approved **Presentation-First Combat Evaluation** (Decision Log, 2026-12-03). This supersedes the "no acquisition" line above only for **E1-A1**: asset suitability, permitted free ($0) asset acquisition, inspection, and bounded technical compatibility testing against the unchanged P007 baseline. Full E1 integration, checkpoints B–D, candidate mechanics, and FIP scope still require separate approval. No prototype identifier is assigned.
+
+*Status update (2026-12-04):* Checkpoint A (§12.4) is complete, without the controlled comparison originally envisaged:
+- E1-A2 (a separate scene with read-only stock-art adapters over unchanged P007 gameplay) was implemented and accepted as the Minimum Evaluable Presentation and working baseline. The placeholders are retained as fallback and reference.
+- The E1-A3 controlled comparison was omitted (Decision Log, 2026-12-04, *Minimum Evaluable Presentation Acceptance & Working Baseline*).
+- **Evidence:** qualitative only: Quon's visual inspection, five Good and four Acceptable (record: `GOLDKING_E1_A1_ASSET_SUITABILITY_WORKING_v0.1.md` §§30–31). Presentation benefits are not quantitatively validated, and P007's mechanics are not validated by E1.
+- **Inspection-raised candidates** for checkpoint B planning, none approved: a backstep in place of rolling, relaxed exploration locomotion, clearer attack preparation, movement responsiveness.
+- **Next planning priority:** **Checkpoint B — Core Combat Refinement**. Its scope is not approved.
+
 ## 13. Decision register, open questions and handoff
 
 ### 13.1 Approved Directions (recorded 2026-12-02 and 2026-12-03)
@@ -530,8 +539,8 @@ The following records are compact Decision Log wording, consolidated December 2 
 | Keyboard/mouse and controller bindings (§6.2) | Provisional candidates; not approved |
 | Stamina, blocking, parrying, perfect-dodge rewards, combo trees, defensive relics, supernatural combat powers, expanded weapon roster | Recommended initial exclusions (§9.5), not formal Deferred/Rejected |
 | Weapon roster, relic interactions, gold-power mechanics, bosses | Open; future dedicated work |
-| Minimum Evaluable Presentation, stock pack shortlist, E1/E2 | Recommendations / candidate experiments; MEP/E1 handed off, findings pending (§12.5) |
-| Combat-first evaluation checkpoints A–D (§12.4) | Strong Recommendation for planning; not approved phases; no prototype ID |
+| Minimum Evaluable Presentation, stock pack shortlist, E1/E2 | E1 accepted 2026-12-04 as MEP and working baseline (temporary assets; E1-A3 omitted; §12.5). Final pack selection, animation pipeline and E2 remain unapproved (was: E1-A1 authorized 2026-12-03; earlier: candidate experiments) |
+| Combat-first evaluation checkpoints A–D (§12.4) | A complete via E1 (2026-12-04); B (Core Combat Refinement) is the next planning priority, scope unapproved; C–D not approved; no prototype ID |
 | Condensed Adventure 01 FIP | Candidate, no scope or implementation approval |
 
 ### 13.3 Consolidation and next steps
@@ -545,12 +554,15 @@ The following records are compact Decision Log wording, consolidated December 2 
 **Creative Director next investigation:** Continue dodge mechanics, then stagger/interruption and enemy reactions/openings. Resolve cancellation/buffering and multi-enemy controls only to the level required for a bounded playable experiment. Continue FIP planning in parallel. Bring asset findings and interaction proposals together at a scope approval checkpoint; decide whether a focused test is needed or can be part of integrated development. Do not assign a new standalone prototype simply to answer every uncertainty.
 
 **Status (2026-12-03):** The Creative Director investigation of the Combat Controls & Interaction Model is complete for its current stage. Dodge, stagger/interruption, multi-enemy and action-priority discussions produced the seven directions recorded on 2026-12-03 (§13.1) and the leading candidates in §§5.3, 6.1–6.2, 7.1–7.2, 9.4–9.5 and 10–10.2. The MEP / E1 handoff above was posted to the parallel Asset Development & Art Pipeline conversation; its findings are not yet available here. **Next:** bring the asset findings and this combat design together at the decision checkpoint in §12.5 before approving any playable development scope. FIP planning remains approved; its implementation remains unauthorized.
+**Status (2026-12-04):** The §12.5 decision checkpoint has been passed. The asset findings returned, E1 was accepted as the working presentation baseline, and E1-A3 was omitted (§12.5 status update). **Next:** plan Checkpoint B — Core Combat Refinement in the Creative Director conversation. Its scope, and any implementation, require separate approval. FIP implementation remains unauthorized.
 
 ### 13.4 Revision history and limitations
 
 - **v0.1 — 2026-12-02:** Consolidates current conversational combat approvals and preferences, P007 evidence, unresolved interaction candidates, asset/presentation requirements and recommended evaluation approach. No new gameplay results, repository edits, asset verification, canon or implementation approval. The five approvals are not yet recorded in the supplied authoritative Sources. Numerical candidate values are illustrative and no independent combat research or live asset/license check was performed for this consolidation.
 - **v0.1 synchronization — 2026-12-02:** Repository integration. Recorded the five approvals in the Decision Log and Gameplay Foundation §9; replaced "pending consolidation" labels with "recorded 2026-12-02"; added consolidation status notes (§1, §13.1, §13.3). The asset research report was subsequently added at `docs/research/GoldKing_Efficient_Game_Asset_Production_and_Animation_Pipeline_Research_v1.0.md` and cross-referenced in §1 and §13.3. No substantive content, candidate, evidence or status change; version retained.
 - **v0.1 revision — 2026-12-03:** Integrated the approved temporary consolidation brief `GOLDKING_COMBAT_INTERACTION_CONSOLIDATION_2026-12-03.md` (not retained in the repository). Recorded seven high-level directions in the Decision Log and Gameplay Foundation §9; added the [Approved — recorded 2026-12-03] key and dated status notes in §§1, 5–7, 9–10, 12–13 without removing earlier wording; added §§5.3, 6.1, 6.2 (renamed from the unnumbered *Input ergonomics* subsection, with the 2026-12-02 mapping retained), 7.1, 7.2, 9.4, 9.5, 10.1 (numbered the existing creature-interaction subsection), 10.2, 12.4 and 12.5; updated §13.1–13.3. All new mechanics, bindings, arbitration rules and evaluation checkpoints are unapproved candidates or Strong Recommendations. Filename and major version retained so existing cross-references stay valid. No gameplay tests, new measurements, asset verification, canon or implementation approval.
+- **v0.1 status update — 2026-12-03:** Recorded the *Presentation-First Combat Evaluation* approval and E1-A1 authorization boundary in §12.5 and §13.2. No candidate, evidence or other status change.
+- **v0.1 status update — 2026-12-04:** Recorded E1 acceptance, the E1-A3 omission and Checkpoint B as the next planning priority in §12.5 and §13.2, with a status note in §13.3. No candidate mechanic approved; no new combat measurements.
 - Update on meaningful design approvals, playtest evidence, or a scoped asset/FIP decision. Do not record every brainstorm or replace historical assumptions without an explicit status note.
 
 ---

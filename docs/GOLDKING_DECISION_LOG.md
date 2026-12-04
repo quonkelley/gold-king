@@ -4,7 +4,7 @@
 **Version:** 0.1  
 **Created:** November 11, 2026  
 **Last Consolidated:** 2026-11-27 (merged the 2026-11-22/23 narrative and early-adventure entries from the dated working copy; no decision status changed)  
-**Last Updated:** 2026-12-03 (added seven consolidated high-level combat Approved Direction entries from the Combat Controls & Interaction Model investigation: balanced hybrid tactical evasion, seamless free combat and optional opponent focus, player intention and spatially honest attacks, readable multi-enemy combat pressure, intuitive combat with optional precision, input-method parity and ergonomics, predictable action priority; dated status clarifications on the 2026-11-15, 2026-11-17, 2026-11-27, and 2026-12-02 *Responsive Tactical Evasion* entries; Major Open Questions combat lines updated); 2026-12-02 (added five consolidated high-level combat Approved Direction entries from the Combat Controls & Interaction Model investigation: responsive attack startup and directional commitment, fluid movement and weighted strikes, skill-based depth, balanced offense/defense, responsive tactical evasion; dated status clarifications on the 2026-11-15, 2026-11-17, and 2026-11-27 entries; Major Open Questions combat lines updated); 2026-12-01 (added seven consolidated Approved Direction entries from the *Anatomy of a Treasure Discovery* workshop: layered/regional mystery, discovery iceberg and diverse treasure challenges, folklore-inspired identity, mixed treasure persistence, foundational Midas influence and gold powers, ordinary/extraordinary wealth, local supernatural consistency; status note on *Midas-Inspired Gilding*); 2026-11-29 (added six 2026-11-28 Approved Direction entries on gold acquisition and treasure design: layered acquisition, hidden/knowledge-based discovery, contextual and natural wealth, reward variety and heroic prosperity, treasure-driven pacing, treasure-hunting player fantasy)
+**Last Updated:** 2026-12-04 (added *Minimum Evaluable Presentation Acceptance & Working Baseline* Approved Direction: E1-A2 accepted, E1-A3 omitted; status update on *Presentation-First Combat Evaluation*; Major Open Questions combat-presentation line updated); 2026-12-03 (added *Presentation-First Combat Evaluation* Approved Direction authorizing the bounded E1-A1 asset suitability investigation; Major Open Questions combat-presentation line added); 2026-12-03 (added seven consolidated high-level combat Approved Direction entries from the Combat Controls & Interaction Model investigation: balanced hybrid tactical evasion, seamless free combat and optional opponent focus, player intention and spatially honest attacks, readable multi-enemy combat pressure, intuitive combat with optional precision, input-method parity and ergonomics, predictable action priority; dated status clarifications on the 2026-11-15, 2026-11-17, 2026-11-27, and 2026-12-02 *Responsive Tactical Evasion* entries; Major Open Questions combat lines updated); 2026-12-02 (added five consolidated high-level combat Approved Direction entries from the Combat Controls & Interaction Model investigation: responsive attack startup and directional commitment, fluid movement and weighted strikes, skill-based depth, balanced offense/defense, responsive tactical evasion; dated status clarifications on the 2026-11-15, 2026-11-17, and 2026-11-27 entries; Major Open Questions combat lines updated); 2026-12-01 (added seven consolidated Approved Direction entries from the *Anatomy of a Treasure Discovery* workshop: layered/regional mystery, discovery iceberg and diverse treasure challenges, folklore-inspired identity, mixed treasure persistence, foundational Midas influence and gold powers, ordinary/extraordinary wealth, local supernatural consistency; status note on *Midas-Inspired Gilding*); 2026-11-29 (added six 2026-11-28 Approved Direction entries on gold acquisition and treasure design: layered acquisition, hidden/knowledge-based discovery, contextual and natural wealth, reward variety and heroic prosperity, treasure-driven pacing, treasure-hunting player fantasy)
 
 ## Purpose
 
@@ -1435,6 +1435,67 @@ Approved creative principles:
 
 ---
 
+## 2026-12-03 — Presentation-First Combat Evaluation
+
+**Category:** Production Priority / Combat Evaluation / Temporary Assets
+
+**Decision:** Pursue a bounded Minimum Evaluable Presentation investigation using the existing P007 gameplay baseline before introducing substantial new combat mechanics. Prioritize free temporary character assets, truthful animation and combat feedback, and controlled human evaluation.
+
+**Status:** Approved Direction — approved by Quon on 2026-12-03.
+
+**Reasoning:** P007's presentation limitations reduced confidence in its combat findings. A controlled presentation comparison can help distinguish presentation problems from mechanical and control problems without requiring final artwork or a permanent pipeline.
+
+**Existing Decisions Affected:** Extends *Transition to a First Integrated Playable Experience* (2026-11-17) toward First Integrated Playable planning and supports *Expressive Adventure Combat Philosophy* (2026-11-27) and its twelve supporting combat directions (2026-12-02 and 2026-12-03). Historical prototype findings remain unchanged.
+
+**Questions Still Open:** Actual asset suitability, collaborator licensing, integration effort, presentation effectiveness, and subsequent playable development scope.
+
+**Authorization boundary:** E1-A1 asset suitability, permitted free asset acquisition, inspection, and bounded technical compatibility testing are authorized (approved asset expenditure: $0). Full E1 integration requires subsequent approval.
+
+*Status update (2026-12-03):* E1-A1 closed; findings in `working/GOLDKING_E1_A1_ASSET_SUITABILITY_WORKING_v0.1.md`. Quon approved **E1-A2 presentation integration** (2026-12-03) with the recommended temporary kit: RGS_Dev Animated 2D Top Down Character (player; local-only, not committed) and Cole Foster stag beetle (enemy; CC0). Scope is that report's §23: a separate test scene with read-only visual adapters over the unchanged P007 gameplay, a placeholder/stock toggle, local-asset fallback, and an adapter-isolation check. No gameplay, timing, geometry, collision, camera or tuning change; no permanent animation pipeline; no prototype identifier.
+
+**Not approved by this entry:** Combat-first checkpoints B–D, any candidate combat mechanic, complete E1 integration, selection of any asset pack, an animation architecture or permanent pipeline, a prototype identifier (including P008), or First Integrated Playable implementation.
+
+*Status update (2026-12-04):* E1-A2 was implemented and accepted, and the separately proposed E1-A3 controlled comparison was omitted. See *Minimum Evaluable Presentation Acceptance & Working Baseline* (2026-12-04).
+
+---
+
+## 2026-12-04 — Minimum Evaluable Presentation Acceptance & Working Baseline
+
+**Category:** Production Priority / Prototype Evaluation
+
+**Decision:** Accept E1-A2 as a sufficient Minimum Evaluable Presentation for subsequent combat development. Adopt the improved temporary presentation as the primary working baseline, and retain the original placeholder presentation as a fallback and diagnostic reference. Omit the separately proposed E1-A3 controlled presentation comparison.
+
+**Status:** Approved Direction — approved by Quon on 2026-12-04.
+
+**Reasoning:** Technical validation, static rendering evidence and qualitative human visual inspection provide sufficient evidence for the immediate development decision. Additional controlled presentation testing is unlikely to materially change the next development priority.
+
+**Existing Decisions Affected:**
+- Refines *Presentation-First Combat Evaluation* (2026-12-03): its "controlled human evaluation" is satisfied for this purpose by the qualitative inspection, not by a controlled comparison.
+- Refines the recommended evaluation sequence in the Combat Interaction working reference (§12.4, checkpoint A).
+- Preserves *Transition to a First Integrated Playable Experience* (2026-11-17) and all previously approved combat directions.
+
+**Evidence:** `working/GOLDKING_E1_A1_ASSET_SUITABILITY_WORKING_v0.1.md`, covering:
+- A1 asset and licensing findings;
+- the A2 implementation and gameplay-isolation check;
+- automated validation;
+- the loading correction;
+- Quon's 2026-12-04 visual inspection: five Good, four Acceptable, no blocking issues reported.
+
+The inspection was a single-developer qualitative check, not a controlled A/B test.
+
+**Questions Still Open:** Quantitative presentation benefits, broader player preferences, animation quality, final asset production, licensing, and specific combat mechanics.
+
+**Not approved by this entry:**
+- Validation of P007's combat mechanics.
+- Final status for any temporary asset.
+- Checkpoint B (Core Combat Refinement) scope or implementation, or checkpoints C–D.
+- Any candidate combat mechanic, including the backstep preference recorded in the inspection.
+- A permanent animation pipeline.
+- A prototype identifier (including P008).
+- First Integrated Playable implementation.
+
+---
+
 # Deferred Decisions
 
 ## 2026-11-11 — Procedural Generation
@@ -1617,6 +1678,7 @@ Individual encounters may still use controlled arenas when appropriate.
 - Expedition milestone layers and regional variety (Experimental Ideas; see Gameplay Foundation §10)
 - Whether the settlement becomes a new kingdom
 - Potential old-kingdom vs. new-kingdom narrative choice
+- Combat presentation: E1-A2 accepted as the Minimum Evaluable Presentation and working baseline (2026-12-04; E1-A3 omitted); quantitative presentation benefits, broader player preferences, animation quality, final asset production and collaborator licensing remain open
 - Final visual style
 - Final Gold King character design
 - Mythological regions
