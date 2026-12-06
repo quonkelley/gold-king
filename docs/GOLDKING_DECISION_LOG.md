@@ -4,7 +4,7 @@
 **Version:** 0.1  
 **Created:** November 11, 2026  
 **Last Consolidated:** 2026-11-27 (merged the 2026-11-22/23 narrative and early-adventure entries from the dated working copy; no decision status changed)  
-**Last Updated:** 2026-12-04 (added *Minimum Evaluable Presentation Acceptance & Working Baseline* Approved Direction: E1-A2 accepted, E1-A3 omitted; status update on *Presentation-First Combat Evaluation*; Major Open Questions combat-presentation line updated); 2026-12-03 (added *Presentation-First Combat Evaluation* Approved Direction authorizing the bounded E1-A1 asset suitability investigation; Major Open Questions combat-presentation line added); 2026-12-03 (added seven consolidated high-level combat Approved Direction entries from the Combat Controls & Interaction Model investigation: balanced hybrid tactical evasion, seamless free combat and optional opponent focus, player intention and spatially honest attacks, readable multi-enemy combat pressure, intuitive combat with optional precision, input-method parity and ergonomics, predictable action priority; dated status clarifications on the 2026-11-15, 2026-11-17, 2026-11-27, and 2026-12-02 *Responsive Tactical Evasion* entries; Major Open Questions combat lines updated); 2026-12-02 (added five consolidated high-level combat Approved Direction entries from the Combat Controls & Interaction Model investigation: responsive attack startup and directional commitment, fluid movement and weighted strikes, skill-based depth, balanced offense/defense, responsive tactical evasion; dated status clarifications on the 2026-11-15, 2026-11-17, and 2026-11-27 entries; Major Open Questions combat lines updated); 2026-12-01 (added seven consolidated Approved Direction entries from the *Anatomy of a Treasure Discovery* workshop: layered/regional mystery, discovery iceberg and diverse treasure challenges, folklore-inspired identity, mixed treasure persistence, foundational Midas influence and gold powers, ordinary/extraordinary wealth, local supernatural consistency; status note on *Midas-Inspired Gilding*); 2026-11-29 (added six 2026-11-28 Approved Direction entries on gold acquisition and treasure design: layered acquisition, hidden/knowledge-based discovery, contextual and natural wealth, reward variety and heroic prosperity, treasure-driven pacing, treasure-hunting player fantasy)
+**Last Updated:** 2026-12-06 (added *B1 — Movement & Directional Control Acceptance and Working Baseline*; Major Open Questions combat-presentation note updated); 2026-12-05 (status update on *B1 — Movement & Directional Control*: bounded implementation authorized); 2026-12-04 (added *Checkpoint B — Core Combat Refinement* and *B1 — Movement & Directional Control* Approved Directions; status update on *Minimum Evaluable Presentation Acceptance & Working Baseline*; Major Open Questions combat-presentation line updated); 2026-12-04 (added *Minimum Evaluable Presentation Acceptance & Working Baseline* Approved Direction: E1-A2 accepted, E1-A3 omitted; status update on *Presentation-First Combat Evaluation*; Major Open Questions combat-presentation line updated); 2026-12-03 (added *Presentation-First Combat Evaluation* Approved Direction authorizing the bounded E1-A1 asset suitability investigation; Major Open Questions combat-presentation line added); 2026-12-03 (added seven consolidated high-level combat Approved Direction entries from the Combat Controls & Interaction Model investigation: balanced hybrid tactical evasion, seamless free combat and optional opponent focus, player intention and spatially honest attacks, readable multi-enemy combat pressure, intuitive combat with optional precision, input-method parity and ergonomics, predictable action priority; dated status clarifications on the 2026-11-15, 2026-11-17, 2026-11-27, and 2026-12-02 *Responsive Tactical Evasion* entries; Major Open Questions combat lines updated); 2026-12-02 (added five consolidated high-level combat Approved Direction entries from the Combat Controls & Interaction Model investigation: responsive attack startup and directional commitment, fluid movement and weighted strikes, skill-based depth, balanced offense/defense, responsive tactical evasion; dated status clarifications on the 2026-11-15, 2026-11-17, and 2026-11-27 entries; Major Open Questions combat lines updated); 2026-12-01 (added seven consolidated Approved Direction entries from the *Anatomy of a Treasure Discovery* workshop: layered/regional mystery, discovery iceberg and diverse treasure challenges, folklore-inspired identity, mixed treasure persistence, foundational Midas influence and gold powers, ordinary/extraordinary wealth, local supernatural consistency; status note on *Midas-Inspired Gilding*); 2026-11-29 (added six 2026-11-28 Approved Direction entries on gold acquisition and treasure design: layered acquisition, hidden/knowledge-based discovery, contextual and natural wealth, reward variety and heroic prosperity, treasure-driven pacing, treasure-hunting player fantasy)
 
 ## Purpose
 
@@ -1494,6 +1494,112 @@ The inspection was a single-developer qualitative check, not a controlled A/B te
 - A prototype identifier (including P008).
 - First Integrated Playable implementation.
 
+*Status update (2026-12-04):* Quon later approved the Checkpoint B milestone scope and the B1 planning direction. See *Checkpoint B — Core Combat Refinement* and *B1 — Movement & Directional Control* below. Checkpoint B implementation and checkpoints C–D remain unapproved.
+
+---
+
+## 2026-12-04 — Checkpoint B — Core Combat Refinement
+
+**Category:** Development Milestone / Combat Refinement
+
+**Decision:** Establish Checkpoint B as a bounded, coherent single-opponent combat refinement milestone on the accepted E1 presentation baseline. Investigate movement, aiming, opponent focus, attack commitment, tactical evasion and enemy interaction through manageable playable increments:
+
+- B1 — Movement & Directional Control
+- B2 — Aiming & Opponent Focus
+- B3 — Attack Lifecycle & Weight
+- B4 — Tactical Evasion
+- B5 — Enemy Interaction & Combat Rhythm
+- B6 — Integrated Duel Evaluation
+
+These are increments within one milestone, not six independently numbered prototypes.
+
+**Status:** Approved Direction — approved by Quon on 2026-12-04.
+
+**Reasoning:** E1 provides enough presentation to evaluate combat. P007 findings and the established combat philosophy justify direct gameplay refinement. Developing interconnected mechanics in a shared playable environment supports faster iteration and meaningful human evaluation.
+
+**Existing Decisions Affected:**
+- Builds on *Expressive Adventure Combat Philosophy* (2026-11-27) and the twelve combat interaction directions (2026-12-02 and 2026-12-03), which are unchanged.
+- Follows *Minimum Evaluable Presentation Acceptance & Working Baseline* (2026-12-04), which named Checkpoint B as the next planning priority.
+- Adopts checkpoint B of the combat-first sequence in the Combat Interaction working reference §12.4 as an approved milestone. Checkpoints C–D remain Strong Recommendations.
+- Supports First Integrated Playable planning (*Transition to a First Integrated Playable Experience*, 2026-11-17). Does not authorize First Integrated Playable implementation.
+
+**Questions Still Open:** Specific mechanics, controls, tuning, architecture, animation solutions and final acceptance criteria.
+
+**Not approved by this entry:** Implementation of any increment or candidate mechanic; each needs its own specification and approval. Also not approved: checkpoints C–D, multiple enemies, a prototype identifier (including P008), a permanent combat or animation framework, or First Integrated Playable implementation.
+
+---
+
+## 2026-12-04 — B1 — Movement & Directional Control
+
+**Category:** Combat Refinement / Movement & Directional Control
+
+**Decision:** Preserve continuous analog movement, investigate movement responsiveness, separate gameplay direction from displayed sprite direction, and improve visual directional stability while preserving existing combat functionality.
+
+**Status:** Approved Direction — approved by Quon on 2026-12-04. Technical planning authorized; runtime implementation pending review.
+
+**Reasoning:** E1 human inspection reported abrupt movement, discrete visual direction transitions and foot sliding. Repository inspection confirmed continuous analog travel, highly responsive movement tuning (5.0 m/s, 80 m/s² acceleration, 120 m/s² deceleration) and eight-direction gameplay facing.
+
+**Existing Decisions Affected:**
+- First increment of *Checkpoint B — Core Combat Refinement* (2026-12-04).
+- Consistent with *Fluid Movement & Weighted Strikes* (2026-12-02) and *Input Method Parity & Ergonomics* (2026-12-03).
+- P001 and P007 movement and facing values remain Prototype Assumptions, and the P007 and E1 scenes remain historical fixtures.
+
+**Questions Still Open:** Final tuning, hysteresis, animation cadence, architecture, and precise attack-direction behavior.
+
+**Not approved by this entry:**
+- The proposed specification and technical plan (`features/checkpoint_b1_movement_directional_control.md`), including its candidate profiles (Balanced 45/90, Weighted 30/70), the 8° hysteresis tolerance, the facilitator key and any reversal-braking change.
+- Any change to attack geometry, dodge direction or attack commitment.
+- Any B2–B6 work.
+
+*Status update (2026-12-05):* The Creative Director accepted the B1 specification and thin-extension plan with amendments, and Quon's handoff authorized **bounded B1 implementation and validation** (record: the feature specification's Approval Record). The candidate profiles (Existing 80/120, Balanced 45/90, Weighted 30/70) and the 8° tolerance are authorized **for comparison testing only**. They are not final tuning. Reversal braking, any change to attack, dodge, focus, damage or enemy rules, and B2–B6 remain unauthorized.
+
+*Status update (2026-12-06):* B1 was implemented, evaluated and accepted as the working baseline, with Existing tuning as the default. See *B1 — Movement & Directional Control Acceptance and Working Baseline* (2026-12-06).
+
+---
+
+## 2026-12-06 — B1 — Movement & Directional Control Acceptance and Working Baseline
+
+**Category:** Combat Refinement / Movement & Directional Control
+
+**Decision:** Accept B1 as the working foundation for subsequent combat refinement. Retain:
+- Existing movement tuning as the default (5 m/s, 80 m/s² acceleration, 120 m/s² deceleration);
+- Balanced and Weighted as optional development comparisons (F9);
+- the directional separation (continuous gameplay facing, snapped compatibility facing for existing combat rules, independent displayed facing);
+- accumulated walk-cycle playback;
+- the provisional 8° visual hysteresis.
+
+The current B1 movement investigation is concluded.
+
+**Status:** Approved Direction — working baseline, 2026-12-06 (Creative Director decision relayed by Quon's handoff).
+
+**Reasoning:** B1's technical validation passed. Existing movement received positive keyboard feedback, and the later comparison found no noticeable improvement from the alternative profiles. More movement tuning is unlikely to change the immediate development decision.
+
+**Evidence:**
+- Human findings: feature specification §13 and Prototype Log, *Checkpoint B1 evidence*.
+- Session 1 (2026-12-05): Jason, Existing profile, keyboard, Good on all nine rated areas.
+- Later report: "the movement felt the same across different modes". The tester, device, procedure and attempt counts for that comparison were not recorded.
+- Automated validation: B1 70/70.
+
+**Existing Decisions Affected:**
+- Closes the implementation authorized under *B1 — Movement & Directional Control* (2026-12-04; status update 2026-12-05).
+- Advances *Checkpoint B — Core Combat Refinement* (2026-12-04) to B2.
+- Builds on *Minimum Evaluable Presentation Acceptance & Working Baseline* (2026-12-04): the working scene for combat refinement is now `game/prototypes/checkpoint_b/combat_refinement.tscn`. The P007 and E1 scenes remain unchanged historical fixtures.
+
+**Questions Still Open:**
+- Physical controller evaluation.
+- Final movement tuning.
+- Final locomotion animation and stride cadence.
+- Direction-relative movement speeds.
+- Sprite and combat direction alignment.
+- Eventual combat-facing precision.
+- Reversal-specific braking, if future evidence warrants it.
+
+**Not approved by this entry:**
+- Production validation of GoldKing's movement or combat system.
+- Final movement tuning, or a finding that the three profiles are objectively equivalent.
+- The playtest-raised candidates (direction-relative locomotion, context-sensitive evasion). These are Experimental Ideas in the Combat Interaction working reference §13.5.
+- B2 scope, candidate mechanics or implementation; B3–B6; checkpoints C–D; P008; First Integrated Playable implementation.
+
 ---
 
 # Deferred Decisions
@@ -1678,7 +1784,7 @@ Individual encounters may still use controlled arenas when appropriate.
 - Expedition milestone layers and regional variety (Experimental Ideas; see Gameplay Foundation §10)
 - Whether the settlement becomes a new kingdom
 - Potential old-kingdom vs. new-kingdom narrative choice
-- Combat presentation: E1-A2 accepted as the Minimum Evaluable Presentation and working baseline (2026-12-04; E1-A3 omitted); quantitative presentation benefits, broader player preferences, animation quality, final asset production and collaborator licensing remain open
+- Combat presentation: E1-A2 accepted as the Minimum Evaluable Presentation and working baseline (2026-12-04; E1-A3 omitted); quantitative presentation benefits, broader player preferences, animation quality, final asset production and collaborator licensing remain open. *Status note (2026-12-04):* Checkpoint B — Core Combat Refinement approved as a milestone (B1–B6); B1 movement and directional-control planning authorized, implementation not authorized. *Status note (2026-12-06):* B1 accepted as the working baseline (Existing tuning default; physical-controller evaluation and final tuning open); next planning priority B2 — Aiming & Opponent Focus, scope and implementation not authorized
 - Final visual style
 - Final Gold King character design
 - Mythological regions

@@ -405,8 +405,11 @@ The foundational prototype cycle (P001–P007) concluded on 2026-11-17. See `doc
 
 The broader goal remains **planning** a First Integrated Playable Experience (Approved Direction; `docs/GOLDKING_DECISION_LOG.md`, 2026-11-17).
 
-- **E1 is accepted** as the working presentation baseline (Decision Log, 2026-12-04, *Minimum Evaluable Presentation Acceptance & Working Baseline*). Use `game/prototypes/e1/e1_presentation.tscn` as the context for combat work, and leave P007 unchanged.
-- The current planning priority is **Checkpoint B — Core Combat Refinement**. Its implementation is **not authorized** until its scope and specification are approved.
+- **E1 is accepted** as the working presentation baseline (Decision Log, 2026-12-04, *Minimum Evaluable Presentation Acceptance & Working Baseline*). Its scene is now a historical fixture, carried forward by the Checkpoint B scene below. Leave P007 and E1 unchanged.
+- **Checkpoint B — Core Combat Refinement** is an approved milestone (Decision Log, 2026-12-04), split into increments B1–B6.
+  - **B1 — Movement & Directional Control is accepted** as the working baseline (Decision Log, 2026-12-06). Use `game/prototypes/checkpoint_b/combat_refinement.tscn` as the context for combat work, with Existing tuning as the default.
+  - **The next planning priority is B2 — Aiming & Opponent Focus.** Its scope and implementation are **not authorized**; B2–B6 are not authorized.
+  - No staging, commit, merge or push without approval.
 - No integrated-playable specification or implementation has been approved. Do not begin implementing it unless explicitly authorized.
 - Focused prototypes remain available when a significant uncertainty needs isolated testing; not every feature needs its own prototype.
 - The Prototype Log, Decision Log, Gameplay Foundation, and Established Canon (`docs/GOLDKING_CONTEXT.md`) remain authoritative as described above.

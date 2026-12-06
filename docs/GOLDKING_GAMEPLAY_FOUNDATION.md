@@ -2,7 +2,7 @@
 
 **Status:** Working design document  
 **Version:** 0.1  
-**Last Updated:** 2026-12-04 (§9: added the *Minimum Evaluable Presentation Acceptance & Working Baseline* Approved Direction; E1 closed, E1-A3 omitted, Checkpoint B next for planning); 2026-12-03 (§9: added the *Presentation-First Combat Evaluation* Approved Direction and E1-A1 authorization status); 2026-12-03 (§9: added the seven high-level combat interaction directions recorded 2026-12-03, reconciled the Current Investigation and Open Questions to separate approved principles from unresolved algorithms and tuning, and summarized the recommended combat-first evaluation approach; P007 evidence and MEP status unchanged); 2026-12-02 (§9: added the five high-level combat interaction directions approved 2026-12-02, the Combat Interaction Working Reference and asset production research cross-references, and qualified the Current Investigation and Open Questions status); 2026-12-01 (added §11 subsections for the 2026-12-01 treasure-discovery and mythology directions, replaced the completed *Anatomy of a Treasure Discovery* note, updated the §5 gold-powers status, and added cross-references in §2, §4, §8–§10); 2026-12-01 (documentation-only: added §1 Visual Development Working Reference cross-reference; approved presentation direction unchanged); 2026-11-29 (added §11 for the 2026-11-28 gold acquisition and treasure design directions; cross-references in §2, §4–§8, §10)\
+**Last Updated:** 2026-12-06 (§9: B1 accepted as working baseline; B2 next for planning); 2026-12-05 (§9: B1 implementation authorization status update); 2026-12-04 (§9: added the *Checkpoint B — Core Combat Refinement* milestone and *B1 — Movement & Directional Control* planning direction); 2026-12-04 (§9: added the *Minimum Evaluable Presentation Acceptance & Working Baseline* Approved Direction; E1 closed, E1-A3 omitted, Checkpoint B next for planning); 2026-12-03 (§9: added the *Presentation-First Combat Evaluation* Approved Direction and E1-A1 authorization status); 2026-12-03 (§9: added the seven high-level combat interaction directions recorded 2026-12-03, reconciled the Current Investigation and Open Questions to separate approved principles from unresolved algorithms and tuning, and summarized the recommended combat-first evaluation approach; P007 evidence and MEP status unchanged); 2026-12-02 (§9: added the five high-level combat interaction directions approved 2026-12-02, the Combat Interaction Working Reference and asset production research cross-references, and qualified the Current Investigation and Open Questions status); 2026-12-01 (added §11 subsections for the 2026-12-01 treasure-discovery and mythology directions, replaced the completed *Anatomy of a Treasure Discovery* note, updated the §5 gold-powers status, and added cross-references in §2, §4, §8–§10); 2026-12-01 (documentation-only: added §1 Visual Development Working Reference cross-reference; approved presentation direction unchanged); 2026-11-29 (added §11 for the 2026-11-28 gold acquisition and treasure design directions; cross-references in §2, §4–§8, §10)\
 **Purpose:** Capture approved gameplay/presentation direction while keeping unresolved systems clearly marked as open.  
 **Note:** These decisions guide prototyping and may still change when playtesting reveals better answers.
 
@@ -338,6 +338,33 @@ Before introducing substantial new combat mechanics, pursue a bounded Minimum Ev
 - This does not validate P007's combat mechanics or finalize the temporary assets.
 - **Next planning priority:** Checkpoint B — Core Combat Refinement. Its scope and implementation are not approved.
 - Record: `working/GOLDKING_E1_A1_ASSET_SUITABILITY_WORKING_v0.1.md` §§30–31.
+
+*Status update (2026-12-04):* Quon approved the Checkpoint B milestone scope and the B1 planning direction (next subsection).
+
+### Approved Direction: Checkpoint B — Core Combat Refinement (2026-12-04)
+*Status: Approved Direction (approved by Quon, 2026-12-04; Decision Log, "Checkpoint B — Core Combat Refinement" and "B1 — Movement & Directional Control").*
+
+- **Milestone:** a bounded single-opponent combat refinement on the E1 presentation baseline, in six playable increments within one milestone, not separate prototypes:
+  - B1 Movement & Directional Control;
+  - B2 Aiming & Opponent Focus;
+  - B3 Attack Lifecycle & Weight;
+  - B4 Tactical Evasion;
+  - B5 Enemy Interaction & Combat Rhythm;
+  - B6 Integrated Duel Evaluation.
+- **B1 direction:** keep continuous analog movement, investigate responsiveness, separate gameplay direction from the displayed sprite direction, and improve visual directional stability without changing existing combat behavior.
+  - Technical planning is authorized; implementation is not.
+  - Proposed specification: `features/checkpoint_b1_movement_directional_control.md`.
+  - *Status update (2026-12-05):* bounded B1 implementation and validation authorized (see that specification's Approval Record). The candidate movement profiles and hysteresis tolerance are for comparison testing, not approved tuning.
+  - *Status update (2026-12-06):* **B1 accepted as the working baseline** (Decision Log, *B1 — Movement & Directional Control Acceptance and Working Baseline*). The scene for further combat refinement is `game/prototypes/checkpoint_b/combat_refinement.tscn`.
+    - **Retained:** Existing tuning as the default (5 m/s, 80/120 m/s²); Balanced and Weighted as optional comparisons; directional separation; accumulated walk phase; provisional 8° hysteresis.
+    - **Evidence:** positive keyboard feedback on Existing, and no perceived difference between profiles. Controller use and final tuning are unvalidated.
+    - **Next planning priority:** B2 — Aiming & Opponent Focus. Its scope and implementation are not authorized.
+    - **Playtest-raised Experimental Ideas** (direction-relative locomotion, context-sensitive evasion): Combat Interaction working reference §13.5.
+- **Not approved:**
+  - implementation of any increment;
+  - any candidate mechanic, control, tuning value or architecture;
+  - checkpoints C–D, multiple enemies or a prototype identifier (including P008);
+  - First Integrated Playable implementation.
 
 ### Open Questions
 Exact controls, bindings, and aiming (optional precision and input-method parity approved at high level 2026-12-03); targeting implementation and aim-assistance algorithm (free combat with optional focus and player-intention priority approved at high level 2026-12-03); target acquisition, switching, and release; hit processing for multiple-target attacks (spatially honest multi-target capability approved at high level 2026-12-03); enemy coordination in multiple-enemy encounters (readable group pressure approved at high level 2026-12-03); dodge rules, protection timing, and values (evasion philosophy approved 2026-12-02; hybrid evasion approved at high level 2026-12-03); attack commitment windows, cancellation, input buffering, and action arbitration (high-level commitment direction approved 2026-12-02; predictable action priority approved at high level 2026-12-03); stagger and interruption rules; weapon types, roster, and equipment slots; relic behavior and synergy rules; temporary vs. permanent combat abilities; weapon discovery and unlock rules; combat progression; enemy designs and balancing; combat presentation; gold-power implementation, supernatural gold powers, and Midas-inspired abilities (see §5; not canon). An active, potentially combat, gold power is a preferred avenue for future investigation (2026-12-01), not an approved ability or combat mechanic.
