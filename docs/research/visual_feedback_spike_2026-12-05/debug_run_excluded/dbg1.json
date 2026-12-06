@@ -1,0 +1,45 @@
+{
+  "attack_elapsed_s": 0.08333,
+  "attack_phase": "ACTIVE",
+  "camera_note": "Camera never yaws (pitch only). Screen right = world +X, screen up = world -Z (away from camera). Directions are [x, z] on the ground plane.",
+  "camera_position": [
+    0.45,
+    8.6691,
+    9.7723
+  ],
+  "camera_rotation_deg": [
+    -52.0,
+    0.0,
+    0.0
+  ],
+  "committed_attack_direction_xz": [
+    1.0,
+    0.0
+  ],
+  "displayed_facing_index": 0,
+  "enemy_position": [
+    0.0,
+    0.0,
+    -3.0
+  ],
+  "facing_direction_xz": [
+    1.0,
+    0.0
+  ],
+  "frames_drawn_at_capture": 45,
+  "frames_drawn_at_sample": 45,
+  "godot_version": "4.7.2-stable (official)",
+  "physics_frame_at_sample": 46,
+  "player_position": [
+    0.45,
+    0.001,
+    3.0
+  ],
+  "renderer": "mobile",
+  "run_id": "dbg1",
+  "scene": "res://game/prototypes/p007_combat_foundation.tscn",
+  "screenshot": "dbg1.png",
+  "sword_arc_degrees": 110.0,
+  "sword_reach_m": 1.4,
+  "synchronization": "state sampled, game paused, next completed frame captured, state re-sampled - MISMATCH"
+}

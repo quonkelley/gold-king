@@ -1,0 +1,304 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+-- scene isolation
+PASS  P007 scene loads directly
+PASS  exactly one King
+PASS  default main scene is still P006
+PASS  P007 scene references no P004-P006 resources
+PASS  camera never yaws, so world-plane input is camera-relative
+PASS  King keeps player.tscn's single collision shape
+-- eight-direction facing
+PASS  starts facing up
+PASS  input (1.0, 0.0) faces index 0
+PASS  input (1.0, 1.0) faces index 1
+PASS  input (0.0, 1.0) faces index 2
+PASS  input (-1.0, 1.0) faces index 3
+PASS  input (-1.0, 0.0) faces index 4
+PASS  input (-1.0, -1.0) faces index 5
+PASS  input (0.0, -1.0) faces index 6
+PASS  input (1.0, -1.0) faces index 7
+PASS  diagonal speed is normalized (5.00 m/s)
+PASS  neutral input keeps the last facing
+PASS  input of 0.3 does not change facing (drift guard)
+PASS  22.4 deg snaps right, 22.6 deg snaps down-right
+PASS  -22.6 deg snaps up-right
+PASS  one second of walking covers ~move_speed (4.88 m), not double
+PASS  east wall stops the King (x = 5.55)
+-- sector geometry
+PASS  point ahead inside reach is inside
+PASS  point behind is outside
+PASS  point exactly at reach is inside (inclusive)
+PASS  point just past reach is outside
+PASS  point exactly on the 55-degree arc edge is inside
+PASS  point at 56 degrees is outside a 110-degree arc
+PASS  point to the side (90 degrees) is outside
+PASS  diagonal sector: ahead inside, behind outside
+PASS  height is ignored (ground-plane test)
+PASS  every drawn arc vertex, rotated to the facing, lies inside the tested sector
+PASS  yaw_for points mesh forward along the facing
+-- sword timing, direction lock, hit limits
+PASS  enemy starts with 3 health
+PASS  press starts a swing in windup
+PASS  attack direction snapshot = facing
+PASS  no damage during windup
+PASS  enemy inside the arc for the whole active window takes exactly 1 hit
+PASS  swing returns to idle after ~0.40 s
+PASS  holding attack does not chain swings
+PASS  swing from the key press has finished before the echo arrives
+PASS  a key-repeat echo does not start another swing
+P007 encounter | victory | time 2.92 s | King health 3/3 | enemy health 0/3 | hits dealt 3 | hits taken 0 | swings 3 | dodges 0 | confirmed dodges 0 | cancels 0 | enemy attacks 0 started, 0 completed | walked 1.1 m | controls A | focused 0.00 of 2.92 s | focus acquired 0, released: press 0, range 0, defeat 0, invalid 0, king defeated 0 | focused/unfocused: swings 0/3, sword hits 0/3, dodges 0/0, damage taken 0/0, retreat swings 0/0, retreat hits 0/0 | sword 110 deg 1.40 m, 0.08/0.12/0.20 s, cancel last 0.10 s | dodge 1.75 m 0.20 s, iframes 0.04-0.16 s, cooldown 0.70 s | King health 3 | enemy health 3, speed 3.0, range 1.50, windup 0.50 (commit 0.25), strike 0.15 (1.80 m, 90 deg), recovery 0.60
+PASS  presses during a swing are ignored (no buffering)
+PASS  enemy behind the King is not hit
+PASS  enemy 1.6 m ahead (beyond 1.4 reach) is not hit
+PASS  turning mid-swing changes facing but not the locked attack direction
+PASS  the locked arc still hits the enemy it was aimed at
+PASS  enemy placed in the new facing direction mid-swing is not hit
+PASS  diagonal swing hits an enemy 1.2 m along the diagonal
+PASS  up-left swing misses an enemy to the right
+PASS  real swing: enemy at 54 deg / 1.3 m is hit
+PASS  real swing: enemy at 57 deg / 1.3 m is missed
+PASS  real swing: enemy center at 1.38 m (inside reach) is hit
+P007 encounter | victory | time 2.02 s | King health 3/3 | enemy health 0/3 | hits dealt 3 | hits taken 0 | swings 4 | dodges 0 | confirmed dodges 0 | cancels 0 | enemy attacks 0 started, 0 completed | walked 1.2 m | controls A | focused 0.00 of 2.02 s | focus acquired 0, released: press 0, range 0, defeat 0, invalid 0, king defeated 0 | focused/unfocused: swings 0/4, sword hits 0/3, dodges 0/0, damage taken 0/0, retreat swings 0/0, retreat hits 0/0 | sword 110 deg 1.40 m, 0.08/0.12/0.20 s, cancel last 0.10 s | dodge 1.75 m 0.20 s, iframes 0.04-0.16 s, cooldown 0.70 s | King health 3 | enemy health 3, speed 3.0, range 1.50, windup 0.50 (commit 0.25), strike 0.15 (1.80 m, 90 deg), recovery 0.60
+PASS  third hit defeats the enemy
+PASS  a defeated enemy takes no further hits
+PASS  arc hidden while idle
+PASS  arc shown at swing start, rotated to the locked direction
+PASS  arc bright while active, hidden in recovery
+-- dodge movement, direction, hold, cooldown, collision
+PASS  neutral input dodges along the retained facing
+PASS  one dodge covers ~1.75 m once, not double (1.75 m)
+PASS  no slide after the dodge ends
+PASS  dodge follows the current input direction
+PASS  facing snaps the same input (24 deg) to down-right (index 1)
+PASS  holding dodge for 2 s gives exactly one dodge
+PASS  first dodge accepted
+PASS  dodge at 0.50 s after start rejected (cooldown)
+PASS  dodge at 0.683 s after start rejected
+PASS  dodge at 0.70 s after start accepted
+PASS  dodge into the east wall stops at the wall (x = 5.55)
+PASS  dodge into the enemy stops at its body (z = 1.40)
+PASS  attack is ignored during a dodge
+PASS  attack is available as soon as the dodge ends
+-- invulnerability boundaries (0.04-0.16 s)
+PASS  0.017 s into dodge: hit
+PASS  0.033 s into dodge: hit (before window)
+PASS  0.050 s into dodge: dodged
+PASS  0.100 s into dodge: dodged
+PASS  0.150 s into dodge: dodged
+PASS  0.167 s into dodge: hit (after window)
+PASS  0.183 s into dodge (still dodging): hit
+PASS  a hit removes 1 health
+PASS  no stale invulnerability after the dodge
+PASS  2 hits: still standing
+P007 encounter | defeat | time 0.07 s | King health 0/3 | enemy health 3/3 | hits dealt 0 | hits taken 3 | swings 0 | dodges 0 | confirmed dodges 0 | cancels 0 | enemy attacks 0 started, 0 completed | walked 0.0 m | controls A | focused 0.00 of 0.07 s | focus acquired 0, released: press 0, range 0, defeat 0, invalid 0, king defeated 0 | focused/unfocused: swings 0/0, sword hits 0/0, dodges 0/0, damage taken 0/3, retreat swings 0/0, retreat hits 0/0 | sword 110 deg 1.40 m, 0.08/0.12/0.20 s, cancel last 0.10 s | dodge 1.75 m 0.20 s, iframes 0.04-0.16 s, cooldown 0.70 s | King health 3 | enemy health 3, speed 3.0, range 1.50, windup 0.50 (commit 0.25), strike 0.15 (1.80 m, 90 deg), recovery 0.60
+PASS  3 hits: King defeated
+PASS  hits after defeat are ignored
+PASS  defeated King cannot attack or dodge
+-- late-recovery dodge cancellation
+PASS  rejected in windup (0.033 s)
+PASS  rejected in active (0.100 s)
+PASS  rejected in active (0.183 s)
+PASS  rejected in early recovery (0.217 s, 0.183 s left)
+PASS  rejected in early recovery (0.283 s, 0.117 s left)
+PASS  accepted in late recovery (0.300 s, 0.100 s left)
+PASS  cancel ends the swing cleanly and starts the dodge
+PASS  accepted in late recovery (0.367 s)
+PASS  accepted when idle after the swing
+PASS  late-recovery cancel accepted
+PASS  cancelled swing never hits again (no prolonged hitbox)
+PASS  Left Shift in late recovery cancels into a dodge
+-- input isolation
+PASS  dodge = Left Shift + gamepad east (B)
+PASS  dodge key is Left Shift specifically
+PASS  attack bindings unchanged (J, Space, west)
+PASS  strike bindings unchanged (same as attack)
+PASS  interact bindings unchanged
+PASS  restart_test bindings unchanged
+PASS  move_left bindings unchanged
+PASS  dodge shares no event with ui_accept / ui_cancel / ui_select
+PASS  no historical script reads the dodge action (23 files scanned)
+-- enemy approach, telegraph, commit, strike, recovery
+P007 encounter | defeat | time 5.57 s | King health 0/3 | enemy health 3/3 | hits dealt 0 | hits taken 3 | swings 0 | dodges 0 | confirmed dodges 0 | cancels 0 | enemy attacks 3 started, 2 completed | walked 0.0 m | controls A | focused 0.00 of 5.57 s | focus acquired 0, released: press 0, range 0, defeat 0, invalid 0, king defeated 0 | focused/unfocused: swings 0/0, sword hits 0/0, dodges 0/0, damage taken 0/3, retreat swings 0/0, retreat hits 0/0 | sword 110 deg 1.40 m, 0.08/0.12/0.20 s, cancel last 0.10 s | dodge 1.75 m 0.20 s, iframes 0.04-0.16 s, cooldown 0.70 s | King health 3 | enemy health 3, speed 3.0, range 1.50, windup 0.50 (commit 0.25), strike 0.15 (1.80 m, 90 deg), recovery 0.60
+PASS  state sequence: idle, approach, windup, strike, recovery, approach ([0, 1, 2, 3, 4, 1, 2, 3, 4, 1, 2, 3, 0])
+PASS  attacks started (3) and completed (2) are counted
+PASS  approach speed 3.00 m/s is below the King's 5.0
+PASS  windup starts at ~1.5 m (1.45 m)
+PASS  windup aims at the King, not yet committed
+PASS  telegraph visible and pointing along the strike direction
+PASS  before commit the aim tracks the King
+PASS  telegraph turns solid at commit
+PASS  commit happens at ~0.25 s into the windup (0.250 s)
+PASS  committed strike direction stays fixed while the King circles
+PASS  every telegraph vertex lies inside the tested strike sector
+PASS  telegraph hidden in recovery
+PASS  enemy stands still through recovery
+PASS  recovery ends after ~0.6 s
+-- first-contact strike resolution (Amendment A1)
+PASS  (a) dodge started just before the strike
+PASS  (a) first contact during invulnerability = confirmed dodge
+PASS  (a) King stayed in the active zone after invulnerability ended (3 ticks)
+PASS  (a) the dodged strike never becomes damage; one dodge recorded
+PASS  (b) King inside for the whole strike takes exactly 1 hit
+PASS  (f) the next strike begins with a fresh, unresolved state
+PASS  (e) a strike that never touches the King does no damage
+PASS  (c) first contact outside invulnerability hits
+PASS  (c) dodging after the hit adds no dodge and no second hit
+PASS  (d) strike active, King outside and no longer invulnerable
+PASS  (d) entering the zone after invulnerability ended is a hit
+-- no contact damage, enemy defeat, player defeat
+PASS  held enemy: King pressing into its body for 1.5 s takes no damage
+P007 encounter | defeat | time 4.67 s | King health 0/3 | enemy health 3/3 | hits dealt 0 | hits taken 3 | swings 0 | dodges 0 | confirmed dodges 0 | cancels 0 | enemy attacks 3 started, 2 completed | walked 2.9 m | controls A | focused 0.00 of 4.67 s | focus acquired 0, released: press 0, range 0, defeat 0, invalid 0, king defeated 0 | focused/unfocused: swings 0/0, sword hits 0/0, dodges 0/0, damage taken 0/3, retreat swings 0/0, retreat hits 0/0 | sword 110 deg 1.40 m, 0.08/0.12/0.20 s, cancel last 0.10 s | dodge 1.75 m 0.20 s, iframes 0.04-0.16 s, cooldown 0.70 s | King health 3 | enemy health 3, speed 3.0, range 1.50, windup 0.50 (commit 0.25), strike 0.15 (1.80 m, 90 deg), recovery 0.60
+PASS  King took 3 hit(s), every one during a strike (other states seen: [])
+P007 encounter | victory | time 0.27 s | King health 3/3 | enemy health 0/3 | hits dealt 1 | hits taken 0 | swings 1 | dodges 0 | confirmed dodges 0 | cancels 0 | enemy attacks 1 started, 0 completed | walked 1.8 m | controls A | focused 0.00 of 0.27 s | focus acquired 0, released: press 0, range 0, defeat 0, invalid 0, king defeated 0 | focused/unfocused: swings 0/1, sword hits 0/1, dodges 0/0, damage taken 0/0, retreat swings 0/0, retreat hits 0/0 | sword 110 deg 1.40 m, 0.08/0.12/0.20 s, cancel last 0.10 s | dodge 1.75 m 0.20 s, iframes 0.04-0.16 s, cooldown 0.70 s | King health 3 | enemy health 3, speed 3.0, range 1.50, windup 0.50 (commit 0.25), strike 0.15 (1.80 m, 90 deg), recovery 0.60
+PASS  enemy killed in windup is defeated and its telegraph is gone
+PASS  defeated enemy never strikes or moves again
+PASS  defeated enemy no longer blocks the King
+P007 encounter | defeat | time 0.60 s | King health 0/3 | enemy health 3/3 | hits dealt 0 | hits taken 1 | swings 0 | dodges 0 | confirmed dodges 0 | cancels 0 | enemy attacks 1 started, 0 completed | walked 1.8 m | controls A | focused 0.00 of 0.60 s | focus acquired 0, released: press 0, range 0, defeat 0, invalid 0, king defeated 0 | focused/unfocused: swings 0/0, sword hits 0/0, dodges 0/0, damage taken 0/1, retreat swings 0/0, retreat hits 0/0 | sword 110 deg 1.40 m, 0.08/0.12/0.20 s, cancel last 0.10 s | dodge 1.75 m 0.20 s, iframes 0.04-0.16 s, cooldown 0.70 s | King health 3 | enemy health 3, speed 3.0, range 1.50, windup 0.50 (commit 0.25), strike 0.15 (1.80 m, 90 deg), recovery 0.60
+PASS  third hit (health 1 -> 0) defeats the King
+PASS  enemy stops attacking once the King is defeated
+-- encounter result, HUD, diagnostics, retry
+PASS  HUD shows full health
+P007 encounter | victory | time 1.17 s | King health 3/3 | enemy health 0/3 | hits dealt 3 | hits taken 0 | swings 3 | dodges 0 | confirmed dodges 0 | cancels 0 | enemy attacks 0 started, 0 completed | walked 1.0 m | controls A | focused 0.00 of 1.17 s | focus acquired 0, released: press 0, range 0, defeat 0, invalid 0, king defeated 0 | focused/unfocused: swings 0/3, sword hits 0/3, dodges 0/0, damage taken 0/0, retreat swings 0/0, retreat hits 0/0 | sword 110 deg 1.40 m, 0.08/0.12/0.20 s, cancel last 0.10 s | dodge 1.75 m 0.20 s, iframes 0.04-0.16 s, cooldown 0.70 s | King health 3 | enemy health 3, speed 3.0, range 1.50, windup 0.50 (commit 0.25), strike 0.15 (1.80 m, 90 deg), recovery 0.60
+PASS  three sword hits win the encounter
+PASS  result line records the win and all 3 hits (killing hit included)
+PASS  HUD shows the enemy at 0
+PASS  hit feedback popup spawned
+PASS  mid-dodge with cooldown running before retry
+PASS  R reloads the encounter after a win
+PASS  after win: retry restores health, positions, facing, cooldowns, phases, counters; one enemy
+P007 encounter | defeat | time 0.60 s | King health 0/3 | enemy health 3/3 | hits dealt 0 | hits taken 1 | swings 0 | dodges 0 | confirmed dodges 0 | cancels 0 | enemy attacks 1 started, 0 completed | walked 1.8 m | controls A | focused 0.00 of 0.60 s | focus acquired 0, released: press 0, range 0, defeat 0, invalid 0, king defeated 0 | focused/unfocused: swings 0/0, sword hits 0/0, dodges 0/0, damage taken 0/1, retreat swings 0/0, retreat hits 0/0 | sword 110 deg 1.40 m, 0.08/0.12/0.20 s, cancel last 0.10 s | dodge 1.75 m 0.20 s, iframes 0.04-0.16 s, cooldown 0.70 s | King health 3 | enemy health 3, speed 3.0, range 1.50, windup 0.50 (commit 0.25), strike 0.15 (1.80 m, 90 deg), recovery 0.60
+PASS  losing all health ends the encounter as a defeat
+PASS  win/loss prompt shows the retry key
+PASS  the result is recorded once per attempt
+PASS  R reloads the encounter after a loss
+PASS  after loss: retry restores health, positions, facing, cooldowns, phases, counters; one enemy
+PASS  R reloads mid-fight
+PASS  mid-fight: retry restores health, positions, facing, cooldowns, phases, counters; one enemy
+PASS  diagnostics hidden by default
+PASS  F3 shows the diagnostics panel
+PASS  F3 hides it again
+PASS  F4 holds the enemy
+PASS  held enemy does not act
+PASS  F4 releases it
+-- focus acquisition (Mode B), Mode A ignores focus
+PASS  a fresh encounter starts in Mode A, unfocused
+PASS  Mode A: focus press does nothing (facing stays movement-based)
+PASS  Mode B: acquires the living enemy at 6.0 m
+PASS  focus target is the Training Enemy
+PASS  second press releases (reason: press)
+PASS  acquires at exactly 7.0 m (inclusive)
+PASS  rejects at 7.1 m
+PASS  failed acquisition changes nothing
+P007 encounter | victory | time 0.05 s | King health 3/3 | enemy health 0/3 | hits dealt 3 | hits taken 0 | swings 0 | dodges 0 | confirmed dodges 0 | cancels 0 | enemy attacks 0 started, 0 completed | walked 0.0 m | controls A | focused 0.00 of 0.05 s | focus acquired 0, released: press 0, range 0, defeat 0, invalid 0, king defeated 0 | focused/unfocused: swings 0/0, sword hits 0/0, dodges 0/0, damage taken 0/0, retreat swings 0/0, retreat hits 0/0 | sword 110 deg 1.40 m, 0.08/0.12/0.20 s, cancel last 0.10 s | dodge 1.75 m 0.20 s, iframes 0.04-0.16 s, cooldown 0.70 s | King health 3 | enemy health 3, speed 3.0, range 1.50, windup 0.50 (commit 0.25), strike 0.15 (1.80 m, 90 deg), recovery 0.60
+PASS  a defeated enemy cannot be focused
+PASS  a removed enemy cannot be focused (no error)
+PASS  holding focus for 1 s toggles exactly once
+PASS  the Tab key focuses (ui_focus_next overlap does not block it)
+PASS  Tab key-repeat echoes do not toggle focus
+-- focus release: defeat, removal, range hysteresis, King defeat
+PASS  focused at 1.0 m
+P007 encounter | victory | time 0.20 s | King health 3/3 | enemy health 0/3 | hits dealt 3 | hits taken 0 | swings 1 | dodges 0 | confirmed dodges 0 | cancels 0 | enemy attacks 0 started, 0 completed | walked 0.0 m | controls A | focused 0.08 of 0.20 s | focus acquired 1, released: press 0, range 0, defeat 1, invalid 0, king defeated 0 | focused/unfocused: swings 1/0, sword hits 1/0, dodges 0/0, damage taken 0/0, retreat swings 0/0, retreat hits 0/0 | sword 110 deg 1.40 m, 0.08/0.12/0.20 s, cancel last 0.10 s | dodge 1.75 m 0.20 s, iframes 0.04-0.16 s, cooldown 0.70 s | King health 3 | enemy health 3, speed 3.0, range 1.50, windup 0.50 (commit 0.25), strike 0.15 (1.80 m, 90 deg), recovery 0.60
+PASS  focus releases on the tick the enemy is defeated (reason: defeat)
+PASS  cannot re-focus the defeated enemy
+PASS  focused at 3.0 m
+PASS  focus releases when the enemy is removed (reason: invalid)
+PASS  focused at 6.0 m
+PASS  still focused at 8.9 m (beyond the 7.0 m acquire range)
+PASS  120 ticks alternating 8.5 / 9.0 m: no release
+PASS  releases beyond 9.0 m (9.1 m, reason: range)
+PASS  re-acquire rejected at 8.0 m
+PASS  re-acquired at 7.0 m
+PASS  focused at 4.0 m
+P007 encounter | defeat | time 0.10 s | King health 0/3 | enemy health 3/3 | hits dealt 0 | hits taken 3 | swings 0 | dodges 0 | confirmed dodges 0 | cancels 0 | enemy attacks 0 started, 0 completed | walked 0.0 m | controls A | focused 0.02 of 0.10 s | focus acquired 1, released: press 0, range 0, defeat 0, invalid 0, king defeated 1 | focused/unfocused: swings 0/0, sword hits 0/0, dodges 0/0, damage taken 3/0, retreat swings 0/0, retreat hits 0/0 | sword 110 deg 1.40 m, 0.08/0.12/0.20 s, cancel last 0.10 s | dodge 1.75 m 0.20 s, iframes 0.04-0.16 s, cooldown 0.70 s | King health 3 | enemy health 3, speed 3.0, range 1.50, windup 0.50 (commit 0.25), strike 0.15 (1.80 m, 90 deg), recovery 0.60
+PASS  King defeat releases focus
+PASS  a defeated King cannot focus
+PASS  a new encounter starts unfocused
+-- focused facing: eight-direction snap toward the enemy; movement unchanged
+PASS  Mode B unfocused: facing follows movement
+PASS  Mode A: walking away turns the King away (down)
+PASS  Mode B focused at 3.0 m
+PASS  focused retreat moves exactly as far as Mode A (2.383 vs 2.383 m)
+PASS  focused retreat keeps facing the enemy (up)
+PASS  focused at 4.0 m
+PASS  strafing: facing is always one of the eight snapped directions toward the enemy
+PASS  strafing right turns the facing up -> up-left, never toward the movement
+PASS  facing tracks the enemy to right / down / up-left / left
+PASS  enemy 20 deg right of up: facing snaps to exactly up (no continuous aim)
+PASS  enemy 25 deg right of up: facing snaps to up-right
+PASS  moving right with the enemy to the left: sprite faces left (target)
+PASS  enemy straight up: last flip kept
+PASS  after release with no input, the last facing is kept
+PASS  after release, movement input turns the King again (right)
+-- focused sword: snapshot at start, no tracking, same reach and arc, no auto-approach
+PASS  focused at 1.0 m
+PASS  sword reach and arc unchanged in Mode B (1.4 m, 110 deg)
+PASS  swing snapshots the focused facing (up); arc drawn along it
+PASS  enemy moved 90 deg aside mid-swing: swing does not follow it (no hit)
+PASS  facing itself keeps tracking (right) for the next swing
+PASS  focused, enemy dead centre at 1.5 m
+PASS  beyond the 1.4 m reach: no hit even when focused
+PASS  focused, enemy dead centre at 1.3 m
+PASS  inside reach: exactly one hit
+PASS  focused, enemy 20 deg off up at 1.2 m
+PASS  swing direction is the snapped facing (up), not the exact bearing
+PASS  20 deg off the snapped direction is inside the 55 deg half-arc: hit
+PASS  focused at 3.0 m, no input
+PASS  focus never moves the King toward the target
+PASS  focused at 0.9 m
+PASS  focused: attack while retreating hits the enemy
+PASS  Mode A: the same retreat turns the swing away (down) and misses
+-- focused dodge: input direction, neutral along facing, persistence, timing unchanged
+PASS  focused at 4.0 m
+PASS  focused: dodge follows the movement input (right), not the target
+PASS  focus stays on during the dodge
+PASS  focused dodge covers ~1.75 m to the right (1.77 m)
+PASS  after the dodge: still focused, facing the enemy's snapped bearing
+PASS  focused at 4.0 m, neutral input
+PASS  neutral focused dodge goes along the current facing (toward the enemy)
+PASS  open space: the full 1.75 m toward the enemy
+PASS  focused at 1.5 m, neutral input
+PASS  neutral focused dodge into the enemy stops at its body, no overlap (gap 0.90 m)
+PASS  focused at 2.0 m
+PASS  attack right after a sideways dodge swings at the enemy (up-left)
+PASS  focused: invulnerability window unchanged (ticks 3-9 dodged; 1, 2, 10, 11 hit)
+PASS  focused: late-recovery cancel window unchanged (ticks 18+ accepted, 2-17 rejected)
+PASS  focused
+PASS  focused: first dodge accepted
+PASS  focused: cooldown still blocks at 0.683 s
+PASS  focused: dodge accepted at 0.70 s
+-- target_focus input isolation
+PASS  target_focus = Tab + gamepad RB
+PASS  target_focus shares no event with UI confirm/cancel or any gameplay action
+PASS  no focusable Control in the P007 scene, so Tab (also ui_focus_next) moves no GUI focus
+PASS  no historical script reads target_focus or the P007 mode (23 files scanned)
+-- A/B mode switch, focus marker and HUD, comparison logging
+PASS  the experiment starts in Mode A
+PASS  HUD shows Mode A; no focus marker or ring
+PASS  F2 reloads the encounter
+PASS  F2 switched to Mode B; the new attempt starts unfocused
+PASS  after F2: retry restores health, positions, facing, cooldowns, phases, counters; one enemy
+PASS  HUD shows Mode B with focus off
+PASS  focused: HUD says FOCUS ON; marker and ground ring shown
+PASS  marker above and ring under the focused enemy
+PASS  focused dodge
+PASS  release hides the marker and ring at once
+PASS  unfocused dodge
+P007 encounter | victory | time 2.42 s | King health 1/3 | enemy health 0/3 | hits dealt 3 | hits taken 2 | swings 3 | dodges 2 | confirmed dodges 0 | cancels 0 | enemy attacks 0 started, 0 completed | walked 1.3 m | controls B | focused 0.95 of 2.42 s | focus acquired 2, released: press 1, range 0, defeat 1, invalid 0, king defeated 0 | focused/unfocused: swings 2/1, sword hits 2/1, dodges 1/1, damage taken 1/1, retreat swings 0/0, retreat hits 0/0 | sword 110 deg 1.40 m, 0.08/0.12/0.20 s, cancel last 0.10 s | dodge 1.75 m 0.20 s, iframes 0.04-0.16 s, cooldown 0.70 s | King health 3 | enemy health 3, speed 3.0, range 1.50, windup 0.50 (commit 0.25), strike 0.15 (1.80 m, 90 deg), recovery 0.60
+PASS  victory while focused: focus released, marker and ring hidden
+INFO  P007 encounter | victory | time 2.42 s | King health 1/3 | enemy health 0/3 | hits dealt 3 | hits taken 2 | swings 3 | dodges 2 | confirmed dodges 0 | cancels 0 | enemy attacks 0 started, 0 completed | walked 1.3 m | controls B | focused 0.95 of 2.42 s | focus acquired 2, released: press 1, range 0, defeat 1, invalid 0, king defeated 0 | focused/unfocused: swings 2/1, sword hits 2/1, dodges 1/1, damage taken 1/1, retreat swings 0/0, retreat hits 0/0 | sword 110 deg 1.40 m, 0.08/0.12/0.20 s, cancel last 0.10 s | dodge 1.75 m 0.20 s, iframes 0.04-0.16 s, cooldown 0.70 s | King health 3 | enemy health 3, speed 3.0, range 1.50, windup 0.50 (commit 0.25), strike 0.15 (1.80 m, 90 deg), recovery 0.60
+PASS  result line records Mode B
+PASS  result line counts acquisitions and releases by reason
+PASS  result line splits focused/unfocused swings, hits, dodges, damage
+PASS  split counters reconcile with the encounter totals
+PASS  focused time is part of the attempt time (0.95 of 2.42 s)
+PASS  R reloads in Mode B
+PASS  Retry keeps Mode B and starts unfocused
+PASS  Mode B retry: retry restores health, positions, facing, cooldowns, phases, counters; one enemy
+PASS  F2 again
+PASS  F2 switched back to Mode A
+P007 encounter | victory | time 1.23 s | King health 3/3 | enemy health 0/3 | hits dealt 3 | hits taken 0 | swings 3 | dodges 0 | confirmed dodges 0 | cancels 0 | enemy attacks 0 started, 0 completed | walked 1.0 m | controls A | focused 0.00 of 1.23 s | focus acquired 0, released: press 0, range 0, defeat 0, invalid 0, king defeated 0 | focused/unfocused: swings 0/3, sword hits 0/3, dodges 0/0, damage taken 0/0, retreat swings 0/0, retreat hits 0/0 | sword 110 deg 1.40 m, 0.08/0.12/0.20 s, cancel last 0.10 s | dodge 1.75 m 0.20 s, iframes 0.04-0.16 s, cooldown 0.70 s | King health 3 | enemy health 3, speed 3.0, range 1.50, windup 0.50 (commit 0.25), strike 0.15 (1.80 m, 90 deg), recovery 0.60
+PASS  Mode A result line: controls A, zero focused time
+PASS  Mode A has zero focused activity
+PASS  mode metadata cleared after the test (no state left for later tests)
+
+266 passed, 0 failed

@@ -4,7 +4,7 @@
 **Version:** 0.1  
 **Created:** November 11, 2026  
 **Last Consolidated:** 2026-11-27 (merged the 2026-11-22/23 narrative and early-adventure entries from the dated working copy; no decision status changed)  
-**Last Updated:** 2026-12-06 (added *B1 — Movement & Directional Control Acceptance and Working Baseline*; Major Open Questions combat-presentation note updated); 2026-12-05 (status update on *B1 — Movement & Directional Control*: bounded implementation authorized); 2026-12-04 (added *Checkpoint B — Core Combat Refinement* and *B1 — Movement & Directional Control* Approved Directions; status update on *Minimum Evaluable Presentation Acceptance & Working Baseline*; Major Open Questions combat-presentation line updated); 2026-12-04 (added *Minimum Evaluable Presentation Acceptance & Working Baseline* Approved Direction: E1-A2 accepted, E1-A3 omitted; status update on *Presentation-First Combat Evaluation*; Major Open Questions combat-presentation line updated); 2026-12-03 (added *Presentation-First Combat Evaluation* Approved Direction authorizing the bounded E1-A1 asset suitability investigation; Major Open Questions combat-presentation line added); 2026-12-03 (added seven consolidated high-level combat Approved Direction entries from the Combat Controls & Interaction Model investigation: balanced hybrid tactical evasion, seamless free combat and optional opponent focus, player intention and spatially honest attacks, readable multi-enemy combat pressure, intuitive combat with optional precision, input-method parity and ergonomics, predictable action priority; dated status clarifications on the 2026-11-15, 2026-11-17, 2026-11-27, and 2026-12-02 *Responsive Tactical Evasion* entries; Major Open Questions combat lines updated); 2026-12-02 (added five consolidated high-level combat Approved Direction entries from the Combat Controls & Interaction Model investigation: responsive attack startup and directional commitment, fluid movement and weighted strikes, skill-based depth, balanced offense/defense, responsive tactical evasion; dated status clarifications on the 2026-11-15, 2026-11-17, and 2026-11-27 entries; Major Open Questions combat lines updated); 2026-12-01 (added seven consolidated Approved Direction entries from the *Anatomy of a Treasure Discovery* workshop: layered/regional mystery, discovery iceberg and diverse treasure challenges, folklore-inspired identity, mixed treasure persistence, foundational Midas influence and gold powers, ordinary/extraordinary wealth, local supernatural consistency; status note on *Midas-Inspired Gilding*); 2026-11-29 (added six 2026-11-28 Approved Direction entries on gold acquisition and treasure design: layered acquisition, hidden/knowledge-based discovery, contextual and natural wealth, reward variety and heroic prosperity, treasure-driven pacing, treasure-hunting player fantasy)
+**Last Updated:** 2026-12-06 (added *B1 — Movement & Directional Control Acceptance and Working Baseline*; Major Open Questions combat-presentation note updated); 2026-12-05 (added *Visual Feedback Capability Spike Closeout*: spike accepted as a bounded technical investigation; permanent tooling adoption Deferred); 2026-12-05 (status update on *B1 — Movement & Directional Control*: bounded implementation authorized); 2026-12-04 (added *Checkpoint B — Core Combat Refinement* and *B1 — Movement & Directional Control* Approved Directions; status update on *Minimum Evaluable Presentation Acceptance & Working Baseline*; Major Open Questions combat-presentation line updated); 2026-12-04 (added *Minimum Evaluable Presentation Acceptance & Working Baseline* Approved Direction: E1-A2 accepted, E1-A3 omitted; status update on *Presentation-First Combat Evaluation*; Major Open Questions combat-presentation line updated); 2026-12-03 (added *Presentation-First Combat Evaluation* Approved Direction authorizing the bounded E1-A1 asset suitability investigation; Major Open Questions combat-presentation line added); 2026-12-03 (added seven consolidated high-level combat Approved Direction entries from the Combat Controls & Interaction Model investigation: balanced hybrid tactical evasion, seamless free combat and optional opponent focus, player intention and spatially honest attacks, readable multi-enemy combat pressure, intuitive combat with optional precision, input-method parity and ergonomics, predictable action priority; dated status clarifications on the 2026-11-15, 2026-11-17, 2026-11-27, and 2026-12-02 *Responsive Tactical Evasion* entries; Major Open Questions combat lines updated); 2026-12-02 (added five consolidated high-level combat Approved Direction entries from the Combat Controls & Interaction Model investigation: responsive attack startup and directional commitment, fluid movement and weighted strikes, skill-based depth, balanced offense/defense, responsive tactical evasion; dated status clarifications on the 2026-11-15, 2026-11-17, and 2026-11-27 entries; Major Open Questions combat lines updated); 2026-12-01 (added seven consolidated Approved Direction entries from the *Anatomy of a Treasure Discovery* workshop: layered/regional mystery, discovery iceberg and diverse treasure challenges, folklore-inspired identity, mixed treasure persistence, foundational Midas influence and gold powers, ordinary/extraordinary wealth, local supernatural consistency; status note on *Midas-Inspired Gilding*); 2026-11-29 (added six 2026-11-28 Approved Direction entries on gold acquisition and treasure design: layered acquisition, hidden/knowledge-based discovery, contextual and natural wealth, reward variety and heroic prosperity, treasure-driven pacing, treasure-hunting player fantasy)
 
 ## Purpose
 
@@ -1554,6 +1554,49 @@ These are increments within one milestone, not six independently numbered protot
 *Status update (2026-12-05):* The Creative Director accepted the B1 specification and thin-extension plan with amendments, and Quon's handoff authorized **bounded B1 implementation and validation** (record: the feature specification's Approval Record). The candidate profiles (Existing 80/120, Balanced 45/90, Weighted 30/70) and the 8° tolerance are authorized **for comparison testing only**. They are not final tuning. Reversal braking, any change to attack, dodge, focus, damage or enemy rules, and B2–B6 remain unauthorized.
 
 *Status update (2026-12-06):* B1 was implemented, evaluated and accepted as the working baseline, with Existing tuning as the default. See *B1 — Movement & Directional Control Acceptance and Working Baseline* (2026-12-06).
+
+---
+
+## 2026-12-05 — Visual Feedback Capability Spike Closeout
+
+**Category:** Development Tooling / AI-Assisted Workflow
+
+**Decision:** Accept the Visual Feedback Capability Spike as a successful bounded technical investigation. Keep its native Godot visual-diagnostics method as a research reference, and preserve its evidence. Permanent tooling adoption is deferred.
+
+**Status:** Approved Direction — approved by Quon on 2026-12-05. Permanent tooling adoption: Deferred.
+
+**Reasoning:** In an isolated `git archive` workspace of `a443e3c`, using the unchanged P007 scene, the spike achieved:
+- six successful scripted executions
+- six synchronized screenshot and runtime-state captures
+- six correct comparative visual diagnoses (3 defects, 3 clean)
+- zero human interventions
+- P007 regression 266/266
+- no changes to protected repository files
+
+The diagnoses were comparative: the evaluator used the paired conditions. All six attacks missed, so gameplay equivalence covers non-contact swings only. Full record: `working/GOLDKING_VISUAL_FEEDBACK_SPIKE_WORKING_v0.1.md`. Evidence: `research/visual_feedback_spike_2026-12-05/`.
+
+**Existing Decisions Affected:** None.
+
+**Questions Still Open:**
+- Independent visual judgment.
+- Subtle defect detection.
+- Equivalence in scenarios where attacks hit.
+- Autonomous correction.
+- Cross-platform reliability.
+- AI costs.
+- Measured development productivity improvements.
+
+**Not approved by this entry:**
+- Adopting the temporary runner, or any permanent diagnostic tooling.
+- Changing the development workflow.
+- Installing an MCP integration or any dependency.
+- Further visual-tooling experiments. These remain unapproved research candidates:
+  - closed-loop visual correction (preferably when a relevant development task naturally arises)
+  - independent visual defect evaluation
+  - automated animation verification
+  - productivity comparisons
+  - broader editor and runtime integration
+  - Godot MCP evaluation
 
 ---
 

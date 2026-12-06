@@ -1,0 +1,6 @@
+ M AGENTS.md
+ M CLAUDE.md
+ M docs/GOLDKING_DECISION_LOG.md
+ M docs/GOLDKING_GAMEPLAY_FOUNDATION.md
+ M docs/working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md
+?? docs/features/checkpoint_b1_movement_directional_control.md
