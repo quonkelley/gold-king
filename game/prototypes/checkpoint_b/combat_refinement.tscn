@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://game/prototypes/checkpoint_b/combat_refinement.gd" id="1_script"]
+[ext_resource type="PackedScene" path="res://game/prototypes/p007_combat_foundation.tscn" id="2_p007"]
+[ext_resource type="Script" path="res://game/prototypes/checkpoint_b/refinement_king.gd" id="3_king"]
+
+[node name="CombatRefinement" type="Node3D"]
+script = ExtResource("1_script")
+
+[node name="P007" parent="." instance=ExtResource("2_p007")]
+
+[node name="King" parent="P007" node_paths=PackedStringArray("opponent")]
+script = ExtResource("3_king")
+opponent = NodePath("../TrainingEnemy")
+display_hysteresis_degrees = 8.0
+
+[node name="B1HUD" type="CanvasLayer" parent="."]
+
+[node name="RefinementLabel" type="Label" parent="B1HUD"]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -900.0
+offset_top = -150.0
+offset_right = -24.0
+offset_bottom = -52.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.1, 0.07, 0.03, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 2
+vertical_alignment = 2
+text = "Profile: Existing"

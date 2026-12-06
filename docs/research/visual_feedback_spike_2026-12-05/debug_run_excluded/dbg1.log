@@ -1,0 +1,8 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+D3D12 12_0 - Forward Mobile - Using Device #0: Intel - Intel(R) Iris(R) Xe Graphics
+
+VF launch id=dbg1 godot=4.7.2-stable (official) renderer=mobile
+VF scene ready res://game/prototypes/p007_combat_foundation.tscn
+VF input attack pressed at script tick 36
+VF capture ok dbg1.png 1280x720
+VF result id=dbg1 sync_ok=false arc_yaw_ok=true

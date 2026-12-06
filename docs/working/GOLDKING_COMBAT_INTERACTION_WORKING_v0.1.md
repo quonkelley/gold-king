@@ -555,6 +555,8 @@ The following records are compact Decision Log wording, consolidated December 2 
 
 **Status (2026-12-03):** The Creative Director investigation of the Combat Controls & Interaction Model is complete for its current stage. Dodge, stagger/interruption, multi-enemy and action-priority discussions produced the seven directions recorded on 2026-12-03 (§13.1) and the leading candidates in §§5.3, 6.1–6.2, 7.1–7.2, 9.4–9.5 and 10–10.2. The MEP / E1 handoff above was posted to the parallel Asset Development & Art Pipeline conversation; its findings are not yet available here. **Next:** bring the asset findings and this combat design together at the decision checkpoint in §12.5 before approving any playable development scope. FIP planning remains approved; its implementation remains unauthorized.
 **Status (2026-12-04):** The §12.5 decision checkpoint has been passed. The asset findings returned, E1 was accepted as the working presentation baseline, and E1-A3 was omitted (§12.5 status update). **Next:** plan Checkpoint B — Core Combat Refinement in the Creative Director conversation. Its scope, and any implementation, require separate approval. FIP implementation remains unauthorized.
+**Status (2026-12-04, later):** Quon approved Checkpoint B — Core Combat Refinement as a milestone of six increments (B1–B6) and the B1 Movement & Directional Control planning direction (Decision Log, 2026-12-04). This adopts checkpoint B of §12.4 as an approved milestone; checkpoints C–D remain Strong Recommendations. B1 planning: `features/checkpoint_b1_movement_directional_control.md`. No increment's implementation and no candidate mechanic in this reference is approved.
+**Status (2026-12-06):** B1 was implemented and accepted as the working baseline. Existing movement tuning stays the default, and the scene `game/prototypes/checkpoint_b/combat_refinement.tscn` is the context for further combat refinement (Decision Log, 2026-12-06). **Next planning priority:** B2 — Aiming & Opponent Focus. Its scope, candidate mechanics and implementation are not authorized. Playtest-raised candidates: §13.5.
 
 ### 13.4 Revision history and limitations
 
@@ -563,7 +565,42 @@ The following records are compact Decision Log wording, consolidated December 2 
 - **v0.1 revision — 2026-12-03:** Integrated the approved temporary consolidation brief `GOLDKING_COMBAT_INTERACTION_CONSOLIDATION_2026-12-03.md` (not retained in the repository). Recorded seven high-level directions in the Decision Log and Gameplay Foundation §9; added the [Approved — recorded 2026-12-03] key and dated status notes in §§1, 5–7, 9–10, 12–13 without removing earlier wording; added §§5.3, 6.1, 6.2 (renamed from the unnumbered *Input ergonomics* subsection, with the 2026-12-02 mapping retained), 7.1, 7.2, 9.4, 9.5, 10.1 (numbered the existing creature-interaction subsection), 10.2, 12.4 and 12.5; updated §13.1–13.3. All new mechanics, bindings, arbitration rules and evaluation checkpoints are unapproved candidates or Strong Recommendations. Filename and major version retained so existing cross-references stay valid. No gameplay tests, new measurements, asset verification, canon or implementation approval.
 - **v0.1 status update — 2026-12-03:** Recorded the *Presentation-First Combat Evaluation* approval and E1-A1 authorization boundary in §12.5 and §13.2. No candidate, evidence or other status change.
 - **v0.1 status update — 2026-12-04:** Recorded E1 acceptance, the E1-A3 omission and Checkpoint B as the next planning priority in §12.5 and §13.2, with a status note in §13.3. No candidate mechanic approved; no new combat measurements.
+- **v0.1 status update — 2026-12-04 (later):** Recorded the Checkpoint B milestone and B1 planning approvals in §13.3. No candidate, evidence or other status change.
+- **v0.1 status update — 2026-12-06:** Recorded B1 acceptance as the working baseline in §13.3 and added §13.5 (two playtest-raised Experimental Ideas from Jason). No candidate promoted; no mechanic approved.
 - Update on meaningful design approvals, playtest evidence, or a scoped asset/FIP decision. Do not record every brainstorm or replace historical assumptions without an explicit status note.
+
+### 13.5 Playtest-raised candidates (B1, 2026-12-05)
+
+**[Experimental]** Both ideas below were raised by Jason during B1 playtesting. Neither is approved, implemented or tuned. They are recorded as candidates for the named increments, whose scope is itself not yet approved.
+
+#### Direction-Relative Locomotion — candidate for B2 investigation
+- **Origin:** Jason, 2026-12-05.
+- **Status:** Experimental Idea.
+- **Idea:** the King moves slightly slower backward than forward, relative to his maintained facing.
+- **Not a focus penalty:** this should not be an arbitrary cost of enabling opponent focus. Under the current controls, backward locomotion normally occurs only during focus, because free-facing movement turns the King toward his travel direction. Future independent aiming (§6) could also create backward movement without focus.
+- **Potential benefits:**
+  - a natural distinction between holding an offensive orientation and turning to flee;
+  - meaningful mobility trade-offs;
+  - more physically believable locomotion;
+  - tactical use of focus without adding controls.
+- **[Open]** directional speed multipliers, interpolation between directions, lateral behavior, and interaction with attack commitment (§8). No numerical tuning is approved.
+
+#### Context-Sensitive Evasion — candidate for B4 investigation
+- **Origin:** Jason, 2026-12-05.
+- **Status:** Experimental Idea.
+- **Idea:** one evasion input, whose behavior depends on movement intent relative to facing:
+  - neutral movement input: spot dodge;
+  - free or forward movement: directional dodge roll;
+  - backward movement relative to maintained facing: backstep.
+- **Additional Creative Director recommendation, not part of Jason's proposal:** a lateral quickstep while maintaining facing.
+- **Fit with approved direction:** must preserve *Balanced Hybrid Tactical Evasion* (2026-12-03). A spot dodge could offer timing-based protection without displacement; the directional actions provide physical escape and repositioning. Relates to §§9.2–9.4 and the E1 inspection's backstep preference.
+- **[Open]**
+  - protection windows and action recovery;
+  - displacement, collision and lateral evasion;
+  - diagonal classification;
+  - shared cooldowns;
+  - animation support;
+  - repeated-use balance.
 
 ---
 

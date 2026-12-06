@@ -2418,6 +2418,23 @@ The next development stage is **planning** a First Integrated Playable Experienc
 - **Evidence:** qualitative visual inspection only. It does not change any P001–P007 finding or outcome, and does not validate P007's combat mechanics.
 - **Record:** `docs/working/GOLDKING_E1_A1_ASSET_SUITABILITY_WORKING_v0.1.md` §§28–31.
 
+### Cross-reference (2026-12-06): Checkpoint B1 evidence (not a numbered prototype)
+
+- **What it was:** B1 — Movement & Directional Control, the first increment of Checkpoint B (Core Combat Refinement). It has **no prototype identifier and is not P008**.
+  - **Scene:** `game/prototypes/checkpoint_b/combat_refinement.tscn`, the unchanged P007 gameplay on the E1 presentation, with a thin refinement King and visual.
+  - **What it added:** continuous gameplay facing, displayed-facing hysteresis, accumulated walk phase, and three movement profiles.
+- **Outcome:** accepted as the working baseline, with Existing tuning (5 m/s, 80/120 m/s²) as the default (Decision Log, 2026-12-06).
+- **Human evidence [Player Report]:**
+  - **Session 1 (2026-12-05):** Jason, Existing profile, keyboard. Good on all nine rated areas.
+  - **Not evaluated in Session 1:** Balanced, Weighted, a physical controller, foot sliding (separately) and the sprite/attack direction mismatch (separately).
+  - **Later comparison:** the user reported no noticeable difference between the profiles. The tester, device, procedure and attempt counts were not recorded.
+- **Measured data:**
+  - B1 check 70/70 (four runs).
+  - Full suite 782 passed, 1 failed. The P006 failure predates B1 and remains unresolved: it reproduced on a clean `main` checkout.
+- **Confidence:** Existing movement is acceptable to this tester on keyboard (single session, qualitative). The profiles are **not** shown to be objectively equivalent. Controller use and final tuning are unvalidated.
+- **Effect on earlier findings:** none. P001 and P007 outcomes and values are unchanged.
+- **Record:** `docs/features/checkpoint_b1_movement_directional_control.md` §13.
+
 The sequences and planning notes above are kept as history.
 
 This sequence is not permanent.

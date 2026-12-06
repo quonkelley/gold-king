@@ -1,0 +1,6 @@
+48e7122a clean right
+f61f33a0 clean up
+5df430d5 defect up
+e21f5027 defect right
+aea05077 clean downleft
+0353445c defect downleft
