@@ -455,6 +455,21 @@ Use:
 
 Do not duplicate the same information across several files unless there is a clear reason.
 
+### GitHub-First Documentation Workflow
+
+Approved Direction, 2026-12-09. See `docs/GOLDKING_DECISION_LOG.md`, *GitHub-First Documentation & Knowledge Management*.
+
+- Committed project documentation on `main` is the authoritative repository source, subject to the existing source hierarchy.
+- ChatGPT project conversations retrieve current documentation directly from GitHub; uploaded snapshots are fallback only.
+- Routine manual synchronization into ChatGPT Project Sources is no longer required.
+- Documentation updates are available for authoritative retrieval once reviewed, approved, merged and pushed to GitHub.
+- Formal source reviews and development handoffs identify the repository commit consulted.
+- Existing documentation authority, validation, human approval and Git change-safety requirements remain unchanged.
+
+Do not introduce a separate Project Sources synchronization step during milestone closeout.
+
+This decision grants no standing authorization for direct ChatGPT repository writes, automated documentation submissions or agent-assisted merges. The separately authorized Investigation 005 is limited to the two-file documentation closeout on an isolated branch and a draft pull request; merge requires separate approval.
+
 ---
 
 ## Repository Structure
