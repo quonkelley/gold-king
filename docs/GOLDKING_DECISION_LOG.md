@@ -4,7 +4,7 @@
 **Version:** 0.1  
 **Created:** November 11, 2026  
 **Last Consolidated:** 2026-11-27 (merged the 2026-11-22/23 narrative and early-adventure entries from the dated working copy; no decision status changed)  
-**Last Updated:** 2026-12-06 (added *B1 — Movement & Directional Control Acceptance and Working Baseline*; Major Open Questions combat-presentation note updated); 2026-12-05 (added *Visual Feedback Capability Spike Closeout*: spike accepted as a bounded technical investigation; permanent tooling adoption Deferred); 2026-12-05 (status update on *B1 — Movement & Directional Control*: bounded implementation authorized); 2026-12-04 (added *Checkpoint B — Core Combat Refinement* and *B1 — Movement & Directional Control* Approved Directions; status update on *Minimum Evaluable Presentation Acceptance & Working Baseline*; Major Open Questions combat-presentation line updated); 2026-12-04 (added *Minimum Evaluable Presentation Acceptance & Working Baseline* Approved Direction: E1-A2 accepted, E1-A3 omitted; status update on *Presentation-First Combat Evaluation*; Major Open Questions combat-presentation line updated); 2026-12-03 (added *Presentation-First Combat Evaluation* Approved Direction authorizing the bounded E1-A1 asset suitability investigation; Major Open Questions combat-presentation line added); 2026-12-03 (added seven consolidated high-level combat Approved Direction entries from the Combat Controls & Interaction Model investigation: balanced hybrid tactical evasion, seamless free combat and optional opponent focus, player intention and spatially honest attacks, readable multi-enemy combat pressure, intuitive combat with optional precision, input-method parity and ergonomics, predictable action priority; dated status clarifications on the 2026-11-15, 2026-11-17, 2026-11-27, and 2026-12-02 *Responsive Tactical Evasion* entries; Major Open Questions combat lines updated); 2026-12-02 (added five consolidated high-level combat Approved Direction entries from the Combat Controls & Interaction Model investigation: responsive attack startup and directional commitment, fluid movement and weighted strikes, skill-based depth, balanced offense/defense, responsive tactical evasion; dated status clarifications on the 2026-11-15, 2026-11-17, and 2026-11-27 entries; Major Open Questions combat lines updated); 2026-12-01 (added seven consolidated Approved Direction entries from the *Anatomy of a Treasure Discovery* workshop: layered/regional mystery, discovery iceberg and diverse treasure challenges, folklore-inspired identity, mixed treasure persistence, foundational Midas influence and gold powers, ordinary/extraordinary wealth, local supernatural consistency; status note on *Midas-Inspired Gilding*); 2026-11-29 (added six 2026-11-28 Approved Direction entries on gold acquisition and treasure design: layered acquisition, hidden/knowledge-based discovery, contextual and natural wealth, reward variety and heroic prosperity, treasure-driven pacing, treasure-hunting player fantasy)
+**Last Updated:** 2026-12-09 (added *GitHub-First Documentation & Knowledge Management* Approved Direction); 2026-12-06 (added *B1 — Movement & Directional Control Acceptance and Working Baseline*; Major Open Questions combat-presentation note updated); 2026-12-05 (added *Visual Feedback Capability Spike Closeout*: spike accepted as a bounded technical investigation; permanent tooling adoption Deferred); 2026-12-05 (status update on *B1 — Movement & Directional Control*: bounded implementation authorized); 2026-12-04 (added *Checkpoint B — Core Combat Refinement* and *B1 — Movement & Directional Control* Approved Directions; status update on *Minimum Evaluable Presentation Acceptance & Working Baseline*; Major Open Questions combat-presentation line updated); 2026-12-04 (added *Minimum Evaluable Presentation Acceptance & Working Baseline* Approved Direction: E1-A2 accepted, E1-A3 omitted; status update on *Presentation-First Combat Evaluation*; Major Open Questions combat-presentation line updated); 2026-12-03 (added *Presentation-First Combat Evaluation* Approved Direction authorizing the bounded E1-A1 asset suitability investigation; Major Open Questions combat-presentation line added); 2026-12-03 (added seven consolidated high-level combat Approved Direction entries from the Combat Controls & Interaction Model investigation: balanced hybrid tactical evasion, seamless free combat and optional opponent focus, player intention and spatially honest attacks, readable multi-enemy combat pressure, intuitive combat with optional precision, input-method parity and ergonomics, predictable action priority; dated status clarifications on the 2026-11-15, 2026-11-17, 2026-11-27, and 2026-12-02 *Responsive Tactical Evasion* entries; Major Open Questions combat lines updated); 2026-12-02 (added five consolidated high-level combat Approved Direction entries from the Combat Controls & Interaction Model investigation: responsive attack startup and directional commitment, fluid movement and weighted strikes, skill-based depth, balanced offense/defense, responsive tactical evasion; dated status clarifications on the 2026-11-15, 2026-11-17, and 2026-11-27 entries; Major Open Questions combat lines updated); 2026-12-01 (added seven consolidated Approved Direction entries from the *Anatomy of a Treasure Discovery* workshop: layered/regional mystery, discovery iceberg and diverse treasure challenges, folklore-inspired identity, mixed treasure persistence, foundational Midas influence and gold powers, ordinary/extraordinary wealth, local supernatural consistency; status note on *Midas-Inspired Gilding*); 2026-11-29 (added six 2026-11-28 Approved Direction entries on gold acquisition and treasure design: layered acquisition, hidden/knowledge-based discovery, contextual and natural wealth, reward variety and heroic prosperity, treasure-driven pacing, treasure-hunting player fantasy)
 
 ## Purpose
 
@@ -1642,6 +1642,47 @@ The current B1 movement investigation is concluded.
 - Final movement tuning, or a finding that the three profiles are objectively equivalent.
 - The playtest-raised candidates (direction-relative locomotion, context-sensitive evasion). These are Experimental Ideas in the Combat Interaction working reference §13.5.
 - B2 scope, candidate mechanics or implementation; B3–B6; checkpoints C–D; P008; First Integrated Playable implementation.
+
+---
+
+## 2026-12-09 — GitHub-First Documentation & Knowledge Management
+
+**Category:** Development Workflow / Knowledge Management
+
+**Decision:** Adopt a GitHub-first documentation workflow for GoldKing.
+
+- The `main` branch is the authoritative location for committed project documentation, subject to the existing source hierarchy.
+- ChatGPT project conversations retrieve relevant documentation directly from GitHub when current project knowledge is required.
+- Routine manual synchronization of committed documentation into ChatGPT Project Sources is discontinued.
+- Uploaded Project Sources may serve as fallback snapshots but must not override current authoritative repository documents. Disclose unavailable GitHub access before relying on potentially outdated snapshots.
+- Formal source reviews and development handoffs identify the repository commit consulted.
+- Existing source hierarchy, human approval requirements, documentation validation and Git change-management procedures remain unchanged.
+
+**Status:** Approved Direction — approved by Quon, 2026-12-09.
+
+**Reasoning:** Three successful read-only integration tests demonstrated persistent GitHub connectivity, independent retrieval across project conversations, commit-pinned document retrieval, detection of missing or stale uploaded documents, and retrieval of revised and newly created documents after a merge. Routine duplicate uploads introduce unnecessary administrative effort and synchronization risk.
+
+**Verification Evidence:**
+- Test 1 — initial GitHub integration proof of concept (2026-12-04), at `a443e3ce346a1e8a7ebc67d13e2bd18e95e9e121`.
+- Test 2 — independent repository retrieval from a separate GoldKing ChatGPT project conversation (2026-12-04), also at `a443e3c`. Tests 1 and 2 used the same commit but verified different capabilities.
+- Test 3 — post-merge freshness verification (2026-12-09), at `32607dfa02c53f1f7d9025eea58a5861256e6938`: 10/10 reported integration checks passed. This verifies retrieval, not gameplay or exhaustive document equality.
+- Detailed test records reside in GoldKing ChatGPT project conversations outside the repository.
+
+**Existing Decisions Affected:**
+- Routine manual Project Sources synchronization is superseded.
+- Existing documentation authority and repository approval procedures are preserved.
+- No changes to narrative canon, gameplay direction, prototype conclusions, milestone or implementation authorization.
+
+**Questions Still Open:**
+- Direct branch-based documentation submission from ChatGPT as a standing workflow.
+- Agent-assisted documentation review and coordination.
+- Long-term retention of redundant uploaded snapshots.
+
+**Deferred:**
+- Jason's integration onboarding until his music and sound responsibilities begin.
+- Custom synchronization infrastructure unless a demonstrated need arises.
+
+**Approval Boundary:** This decision approves GitHub-first retrieval and discontinuation of routine manual synchronization. It does not establish standing authorization for autonomous repository writes, direct changes to `main`, automated merges or additional agent infrastructure. Quon separately authorized Investigation 005 as a bounded exception to prepare this documentation-only closeout on an isolated branch, commit and push only the two specified files, and open a draft pull request for review. Merge requires separate approval. This experiment does not approve a permanent submission workflow.
 
 ---
 

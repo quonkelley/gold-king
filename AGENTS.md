@@ -455,6 +455,16 @@ Use:
 
 Do not duplicate the same information across several files unless there is a clear reason.
 
+### GitHub-First Documentation Workflow
+
+Approved by Quon, 2026-12-09. See `docs/GOLDKING_DECISION_LOG.md`, *GitHub-First Documentation & Knowledge Management*.
+
+- Committed documentation on `main` is authoritative, subject to the existing source hierarchy.
+- Formal source reviews and development handoffs identify the repository commit consulted.
+- Do not include manual ChatGPT Project Sources synchronization in documentation or milestone closeout.
+
+This decision grants no standing authorization for direct ChatGPT repository writes, automated documentation submissions or agent-assisted merges.
+
 ---
 
 ## Repository Structure
