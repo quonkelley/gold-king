@@ -1663,9 +1663,10 @@ The current B1 movement investigation is concluded.
 **Reasoning:** Three successful read-only integration tests demonstrated persistent GitHub connectivity, independent retrieval across project conversations, commit-pinned document retrieval, detection of missing or stale uploaded documents, and retrieval of revised and newly created documents after a merge. Routine duplicate uploads introduce unnecessary administrative effort and synchronization risk.
 
 **Verification Evidence:**
-- Initial verification (2026-12-04): `a443e3ce346a1e8a7ebc67d13e2bd18e95e9e121`.
-- Post-merge verification (2026-12-09): `32607dfa02c53f1f7d9025eea58a5861256e6938`.
-- Post-merge integration test: 10/10 reported checks passed. This verifies retrieval, not gameplay or exhaustive document equality.
+- Test 1 — initial GitHub integration proof of concept (2026-12-04), at `a443e3ce346a1e8a7ebc67d13e2bd18e95e9e121`.
+- Test 2 — independent repository retrieval from a separate GoldKing ChatGPT project conversation (2026-12-04), also at `a443e3c`. Tests 1 and 2 used the same commit but verified different capabilities.
+- Test 3 — post-merge freshness verification (2026-12-09), at `32607dfa02c53f1f7d9025eea58a5861256e6938`: 10/10 reported integration checks passed. This verifies retrieval, not gameplay or exhaustive document equality.
+- Detailed test records reside in GoldKing ChatGPT project conversations outside the repository.
 
 **Existing Decisions Affected:**
 - Routine manual Project Sources synchronization is superseded.
