@@ -13,9 +13,6 @@
       "Bash(git branch --show-current)"
     ],
     "ask": [
-      "Bash(git add *)",
-      "Bash(git commit *)",
-      "Bash(git switch *)",
       "Bash(git checkout *)",
       "Bash(git restore *)",
       "Bash(godot *)",

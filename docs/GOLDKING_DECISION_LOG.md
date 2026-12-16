@@ -1686,6 +1686,83 @@ The current B1 movement investigation is concluded.
 
 ---
 
+## 2026-12-15 — Minimum Viable Security & Agent Autonomy (Investigations 006C/006D)
+
+**Category:** Development Workflow / Agent Security
+
+**Decision:** Adopt a practical, bounded agent-autonomy configuration for GoldKing and return to gameplay development. Investigations 006C and 006D are combined into this single implementation pass. The goal is sufficient practical security, not exhaustive security qualification.
+
+- **Repository:** remains public.
+- **GitHub access for agents:** the official hosted GitHub MCP server, configured per machine and never committed.
+  - Exposed tools are restricted to repository, issue and pull request reads plus issue comments.
+  - Lockdown mode is enabled.
+  - Write, merge, branch, file and workflow tools are excluded both server-side and by Claude Code deny rules.
+- **MCP credential:** a fine-grained personal access token limited to this repository.
+  - Permissions: Metadata read, Contents read, Issues read/write, Pull requests read; 90-day expiry.
+  - Stored in the operating system's credential store and supplied by a header helper, not written into configuration.
+  - Git publishing authority stays separate from this credential.
+- **Repository protection:** an active GitHub branch ruleset (`GoldKing Main Protection`) on `main` blocks force pushes and branch deletion, with no bypass list.
+  - No required reviews, status checks, linear history or mandatory pull requests, so the approved local `--no-ff` merge, milestone tag and branch cleanup procedures are unchanged.
+- **Claude Code:**
+  - Auto mode is activated per session (`claude --permission-mode auto` or Shift+Tab). It is not set globally, and project-level `defaultMode` stays `default`.
+  - `bypassPermissions` is never used.
+  - Native Bash sandboxing is enabled in local settings: fail closed, no unsandboxed fallback, network limited to GitHub hosts, and writes limited to the project and Godot's per-project data folder.
+  - Existing deny rules for sensitive files, credentials and destructive Git and filesystem operations are retained.
+- **Committed permissions:** `git add`, `git commit` and `git switch` are no longer forced to prompt. They are governed by Auto mode and assignment-level authorization. `git checkout`, `git restore`, `git push` and Godot invocations still prompt; merges and force operations remain restricted.
+- **Approval model:** assignment-level authorization, as documented in `AGENTS.md` (*Assignment-Level Authorization*).
+
+**Status:** Approved Direction — approved by Quon, 2026-12-15. Local configuration has been established and verified as recorded below. Permanent operational adoption is subject to Quon's final review of this pass.
+
+**Reasoning:** Investigation 006B Phase A (Issue #3) showed that native sandboxing is compatible with GoldKing's Git inspection and all eight Godot validation commands. Its one blocker was that sandboxed GitHub CLI cannot read its configuration. A scoped MCP credential removes the need for agent GitHub CLI access and keeps broader personal credentials out of routine agent work, without custom infrastructure. Per-action conversational approvals for routine local work added cost without meaningful protection.
+
+**Verification Evidence (2026-12-15, Claude Code 2.1.348, local):**
+- **GitHub MCP:**
+  - Connected with the fine-grained token supplied by the header helper.
+  - Retrieved the authenticated identity, Issue #3, and `CLAUDE.md` from `main` at `b819f75`.
+- **Effective tool inventory:** exactly the nine intended tools — eight reads plus `add_issue_comment`. No write, merge, branch, file or workflow tools were exposed.
+- **Credential scope:** repository selection and permissions were configured by Quon in GitHub as instructed. Claude did not read the token, and no tool exposes its grants.
+- **Ruleset:** GitHub reports exactly two active rules on `main`, `deletion` and `non_fast_forward`, from one repository ruleset. The ruleset name and empty bypass list were configured by Quon as instructed; this API does not show them.
+- **Auto mode:** active in the session. Native sandbox: active, with GitHub CLI unavailable inside it as expected.
+- **Godot:** the P007 regression ran sandboxed, 266 passed / 0 failed, exit 0. The only error was the known certificate warning.
+- **Safeguards:** existing deny rules were retained and the original local rules confirmed intact. No credentials, local paths or art appear in tracked changes. `game/` and `tests/` are unchanged from `b819f75`.
+- **Not verified:** whether sandboxed Git can reach the keychain Git credential (push remains human-run). The other seven Godot commands were not re-run; Phase A covered them.
+
+**Accepted Phase A findings (Issue #3):**
+- Accepted as a completed compatibility experiment, not as security qualification.
+- Known limitations remain documented:
+  - A Godot macOS system certificate warning inside the sandbox; harmless for offline work.
+  - Process substitution is unavailable inside the sandbox.
+  - Licensed-art checks are skipped when the art is absent.
+  - Pre-existing shutdown warnings.
+  - Unconfirmed prompt behaviour for denied network hosts.
+  - Unconfirmed Git hooks/config write protection.
+
+**Accepted residual risks:**
+- Keychain storage and Bash deny rules reduce, but do not eliminate, credential exposure. A broad personal GitHub CLI login and the Git HTTPS credential helper remain on the development machine. They are not revoked or changed. Push remains human-approved, and force pushes are denied both locally and by the ruleset.
+- MCP calls run outside the Bash sandbox. The fine-grained token's permissions are the underlying authority boundary.
+- Fine-grained tokens can read any public repository.
+- Lockdown mode is a best-effort prompt-injection filter, not an authorization boundary. Issue, pull request and file content remains data, never authorization.
+- Auto mode's classifier and the sandbox are not complete security boundaries. This configuration is not suitable for arbitrary unattended or untrusted workloads.
+
+**Deferred:**
+- Remaining 006B Phase B and Phase C experiments.
+- Dedicated agent VM/container or separate clone.
+- Custom authentication proxies, GitHub Apps or credential masking.
+- CI/CD.
+- Formal approval-reduction benchmarks.
+- Godot certificate-store remediation.
+- Unrelated MCP integrations.
+
+All of these can be revisited if a real development need arises.
+
+**Existing Decisions Affected:** None of canon, gameplay direction, prototype conclusions or milestone authorization. GitHub-First Documentation (2026-12-09) is unchanged; MCP is now the agent's GitHub retrieval path.
+
+**Approval Boundary:** Pushing, merging into `main`, scope changes, new dependencies or integrations, security configuration and credential changes, destructive operations, publishing builds or licensed art, and promoting experimental gameplay decisions all still require separate explicit human approval. Human playtesting and creative approval remain mandatory.
+
+**Next priorities:** Investigation 004 (workflow), then B2 — Aiming & Opponent Focus planning (gameplay). No gameplay implementation is authorized by this entry.
+
+---
+
 # Deferred Decisions
 
 ## 2026-11-11 — Procedural Generation
