@@ -43,8 +43,8 @@ Do not silently invent missing requirements.
     - **Snapped compatibility facing** still drives attacks, the neutral dodge and the cue. Continuous gameplay facing and the hysteresis display direction feed presentation only.
     - **Keep untouched:** the B1 scripts and scene, except under an approved increment that changes them.
     - Final tuning and controller validation remain open.
-  - **Next planning priority: B2 — Aiming & Opponent Focus.** Its scope, candidate mechanics and implementation are **not authorized**.
-  - **Not approved:** B2–B6 work, any candidate mechanic (including the playtest-raised ideas in the Combat Interaction working reference §13.5), any tuning value as final, checkpoints C–D, P008, multiple enemies, and First Integrated Playable implementation.
+  - **Next planning priority: Pass 01 — Player Combat Control & Expression (B2–B4).** Pass 02 — Enemy Interaction & Integrated Duel covers B5–B6. Gameplay scope and implementation remain unauthorized.
+  - **Not approved:** B2–B6 gameplay implementation, any candidate mechanic (including the playtest-raised ideas in the Combat Interaction working reference §13.5), any tuning value as final, checkpoints C–D, P008, multiple enemies, and First Integrated Playable implementation.
 - Adventure 01 (*A Very Profitable Rescue*) is an approved working creative blueprint, not an implementation authorization (Decision Log, 2026-11-27; candidate details in `docs/working/GOLDKING_EARLY_ADVENTURES_WORKING_v0.2.md`).
 - Focused prototypes remain available for significant unresolved questions.
 - Approved gameplay directions and Established Canon remain authoritative.
@@ -144,6 +144,8 @@ Never report subjective claims such as "movement feels great," "combat is balanc
 ---
 
 ## Required Workflow for Code Changes
+
+Follow the [GoldKing Development Workflow](docs/GOLDKING_DEVELOPMENT_WORKFLOW.md) for broader, bounded feature briefs and explicit implementation authorization. A pass can group related increments into one playable improvement. Use each increment’s validation requirements as internal checkpoints and consolidate human playtesting around the playable pass. Assignment-level authorization, testing requirements, tool restrictions and separate approval for publishing and merging still apply.
 
 For non-trivial implementation tasks:
 
