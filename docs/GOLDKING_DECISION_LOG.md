@@ -1527,6 +1527,8 @@ These are increments within one milestone, not six independently numbered protot
 
 **Not approved by this entry:** Implementation of any increment or candidate mechanic; each needs its own specification and approval. Also not approved: checkpoints C–D, multiple enemies, a prototype identifier (including P008), a permanent combat or animation framework, or First Integrated Playable implementation.
 
+**Status update (2026-12-21):** See [Checkpoint B Development Passes](#2026-12-21--checkpoint-b-development-passes) for the current pass-level planning and authorization structure.
+
 ---
 
 ## 2026-12-04 — B1 — Movement & Directional Control
@@ -1759,7 +1761,44 @@ All of these can be revisited if a real development need arises.
 
 **Approval Boundary:** Pushing, merging into `main`, scope changes, new dependencies or integrations, security configuration and credential changes, destructive operations, publishing builds or licensed art, and promoting experimental gameplay decisions all still require separate explicit human approval. Human playtesting and creative approval remain mandatory.
 
-**Next priorities:** Investigation 004 (workflow), then B2 — Aiming & Opponent Focus planning (gameplay). No gameplay implementation is authorized by this entry.
+**Next priorities (as of 2026-12-15):** Investigation 004 (workflow), then B2 — Aiming & Opponent Focus planning (gameplay). No gameplay implementation is authorized by this entry.
+
+**Status update (2026-12-20):** Quon approved permanent operational adoption of the consolidated 006C/006D configuration. [Issue #3](https://github.com/quonkelley/gold-king/issues/3) was closed as completed. The [final acceptance comment](https://github.com/quonkelley/gold-king/issues/3#issuecomment-7892325118) records independent review of [merge commit `68d3b58c508014f643541f2a51dde80ff2eb8270`](https://github.com/quonkelley/gold-king/commit/68d3b58c508014f643541f2a51dde80ff2eb8270) and main protection, and acceptance of the reported verification results with the residual risks and deferrals above. Local credential grants, sandboxed Git credential access and the issue-comment prompt remained outside independent verification.
+
+---
+
+## 2026-12-21 — Accelerated Development Workflow (Investigation 004)
+
+**Category:** Development Workflow
+
+**Status:** Approved Direction — approved by Quon.
+
+**Decision:** Organize work around coherent playable improvements, broader feature briefs, bounded autonomous implementation and consolidated human checkpoints. The five stages are Creative Design & Feature Brief, Technical Planning & Implementation Authorization, Autonomous Development, Human Playtesting & Creative Review, and Acceptance & Integration. See the [Development Workflow](GOLDKING_DEVELOPMENT_WORKFLOW.md).
+
+**Reasoning:** Reduce repeated planning cycles, handoffs and routine permission interruptions while preserving technical validation and human creative authority. Evaluate the outcome through actual development.
+
+**Existing Decisions Affected:** Investigation 005 collaboration between ChatGPT and Claude Code is operational through GitHub documentation, issues and MCP. Use these capabilities where they reduce manual transfers. The December 9 GitHub-first decision and December 15 assignment-level authorization continue to apply.
+
+**Approval Boundary:** Workflow adoption grants no gameplay implementation authority.
+
+---
+
+## 2026-12-21 — Checkpoint B Development Passes
+
+**Category:** Development Milestone / Combat Refinement
+
+**Status:** Approved Direction — approved by Quon.
+
+**Decision:** Group the remaining Checkpoint B increments into two development passes with internal validation checkpoints and consolidated playable review.
+
+- **Pass 01 — Player Combat Control & Expression:** B2 — Aiming & Opponent Focus, B3 — Attack Lifecycle & Weight, and B4 — Tactical Evasion.
+- **Pass 02 — Enemy Interaction & Integrated Duel:** B5 — Enemy Interaction & Combat Rhythm and B6 — Integrated Duel Evaluation.
+
+**Existing Decisions Affected:** The December 4 Checkpoint B milestone now uses pass-level briefs and bounded authorization in place of separate increment specifications and approvals as the default. The passes carry no P-series identifiers. The December 6 B1 acceptance and Existing tuning baseline, E1 presentation baseline and approved combat principles continue to apply.
+
+**Questions Still Open:** Pass 01 creative direction and acceptance criteria, controls, mechanics, tuning and architecture. Physical-controller evaluation and final movement tuning remain open.
+
+**Approval Boundary:** B2–B6 retain their original identifiers, design questions, learning objectives and validation requirements. Both passes are part of the single-opponent Checkpoint B milestone. Scope, candidate mechanics, tuning, architecture and gameplay implementation for B2–B6 require separate approval. Checkpoints C–D, multiple enemies, P008 and First Integrated Playable implementation remain unauthorized.
 
 ---
 
@@ -1945,7 +1984,7 @@ Individual encounters may still use controlled arenas when appropriate.
 - Expedition milestone layers and regional variety (Experimental Ideas; see Gameplay Foundation §10)
 - Whether the settlement becomes a new kingdom
 - Potential old-kingdom vs. new-kingdom narrative choice
-- Combat presentation: E1-A2 accepted as the Minimum Evaluable Presentation and working baseline (2026-12-04; E1-A3 omitted); quantitative presentation benefits, broader player preferences, animation quality, final asset production and collaborator licensing remain open. *Status note (2026-12-04):* Checkpoint B — Core Combat Refinement approved as a milestone (B1–B6); B1 movement and directional-control planning authorized, implementation not authorized. *Status note (2026-12-06):* B1 accepted as the working baseline (Existing tuning default; physical-controller evaluation and final tuning open); next planning priority B2 — Aiming & Opponent Focus, scope and implementation not authorized
+- Combat presentation: E1-A2 accepted as the Minimum Evaluable Presentation and working baseline (2026-12-04; E1-A3 omitted); quantitative presentation benefits, broader player preferences, animation quality, final asset production and collaborator licensing remain open. *Status note (2026-12-04):* Checkpoint B — Core Combat Refinement approved as a milestone (B1–B6); B1 movement and directional-control planning authorized, implementation not authorized. *Status note (2026-12-06):* B1 accepted as the working baseline (Existing tuning default; physical-controller evaluation and final tuning open); next planning priority at B1 acceptance was B2 — Aiming & Opponent Focus. *Status note (2026-12-21):* Pass 01 (B2–B4) creative planning is next under the approved two-pass structure. B2–B6 scope and gameplay implementation remain unauthorized.
 - Final visual style
 - Final Gold King character design
 - Mythological regions
