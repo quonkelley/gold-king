@@ -2435,6 +2435,17 @@ The next development stage is **planning** a First Integrated Playable Experienc
 - **Effect on earlier findings:** none. P001 and P007 outcomes and values are unchanged.
 - **Record:** `docs/features/checkpoint_b1_movement_directional_control.md` §13.
 
+### Checkpoint B • Pass 01 initial human playtest
+
+**Player report, preliminary** — Quon played the local Pass 01 scene with keyboard and mouse and a physical controller. This is one tester's feedback on the build before Pass 01.1. Jason's evaluation is outstanding. Attempt counts and device models were unspecified.
+
+- Quon found Existing movement satisfactory. Controller combat felt considerably smoother than keyboard and mouse. Shoulder attacks felt comfortable while aiming.
+- Right-stick aiming gave him strong intentional control. Opponent focus reduced coordination demands. Both felt natural independently. He currently prefers manual aim for general exploration and combat, and instinctively wanted to hold the trigger to maintain focus.
+- He preferred the option to attack from the keyboard. He described roll rotation as excessively fast and raised no concern about physical travel speed.
+- Quon suggested that familiarity with the inputs may explain some earlier difficulty concerns. That explanation remains open. Simple, responsive and satisfying attacks remain a creative priority.
+
+**Follow-up** — [Pass 01.1](features/checkpoint_b_pass01_player_combat_control_expression.md) compares focus gestures and roll playback and introduces experimental keyboard bindings. The initial report provides the reason to test those changes. Their effects and final acceptance await further human play.
+
 The sequences and planning notes above are kept as history.
 
 This sequence is not permanent.

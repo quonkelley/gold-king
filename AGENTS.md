@@ -4,6 +4,8 @@
 
 This file provides durable, repository-level guidance for AI coding agents working on **GoldKing**.
 
+Codex, Claude Code and Antigravity follow this shared contract when assigned by Quon or Jason. Agent-specific permissions and tools do not transfer.
+
 Keep this file concise and operational. Do not turn it into a duplicate game design document. Detailed canon, gameplay direction, decisions, and prototype findings live in `/docs`.
 
 When instructions conflict, follow this priority:
@@ -30,7 +32,7 @@ Do not silently invent missing requirements.
 **Current priority:** Planning the First Integrated Playable Experience. The P001–P007 foundational prototype cycle concluded on 2026-11-17 (see `docs/GOLDKING_PROTOTYPE_LOG.md` and `docs/GOLDKING_DECISION_LOG.md`).
 
 - No First Integrated Playable specification or implementation is authorized yet.
-- Current design investigation (2026-11-27): the Combat Controls & Interaction Model and minimum evaluable presentation (Gameplay Foundation §9; `docs/working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md`). Twelve high-level combat directions are recorded in the Decision Log (five dated 2026-12-02, seven dated 2026-12-03); its mechanics, values and controls remain unapproved, and so are its evaluation checkpoints other than Checkpoint B (approved as a milestone, below). Do not implement combat changes from it.
+- See Gameplay Foundation §9 and the Decision Log for current combat decisions. The Combat Interaction working reference alone grants no implementation authority.
 - *Minimum Evaluable Presentation Acceptance & Working Baseline* (Approved Direction, 2026-12-04; refines *Presentation-First Combat Evaluation*, 2026-12-03): E1 is closed (E1-A1 and E1-A2 accepted; E1-A3 omitted).
   - **Working baseline for combat work:** `game/prototypes/e1/e1_presentation.tscn`, the unchanged P007 gameplay with read-only stock-art adapters. F7 switches to the original placeholders. *(Superseded for combat refinement on 2026-12-06 by the Checkpoint B scene below, which carries E1 forward.)*
   - **Keep untouched:** the P007 scene and its history.
@@ -39,12 +41,12 @@ Do not silently invent missing requirements.
   - **New third-party assets:** add them to the repository only after confirming their license permits collaborator distribution.
 - *Checkpoint B — Core Combat Refinement* (Approved Direction, 2026-12-04): a single-opponent combat refinement milestone on the E1 baseline, in increments B1–B6 (one milestone, not separate prototypes).
   - **B1 — Movement & Directional Control is accepted** as the working baseline (Decision Log, 2026-12-06; record in `docs/features/checkpoint_b1_movement_directional_control.md` §13).
-    - **Working scene for combat refinement:** `game/prototypes/checkpoint_b/combat_refinement.tscn`. Existing tuning is the default; Balanced and Weighted (F9) are optional comparisons.
-    - **Snapped compatibility facing** still drives attacks, the neutral dodge and the cue. Continuous gameplay facing and the hysteresis display direction feed presentation only.
+    - **B1 reference scene:** `game/prototypes/checkpoint_b/combat_refinement.tscn`. Existing tuning is the default; Balanced and Weighted (F9) are optional comparisons.
+    - **In B1**, snapped compatibility facing still drives attacks, the neutral dodge and the cue. Continuous gameplay facing and the hysteresis display direction feed presentation only.
     - **Keep untouched:** the B1 scripts and scene, except under an approved increment that changes them.
     - Final tuning and controller validation remain open.
-  - **Next planning priority: Pass 01 — Player Combat Control & Expression (B2–B4).** Pass 02 — Enemy Interaction & Integrated Duel covers B5–B6. Gameplay scope and implementation remain unauthorized.
-  - **Not approved:** B2–B6 gameplay implementation, any candidate mechanic (including the playtest-raised ideas in the Combat Interaction working reference §13.5), any tuning value as final, checkpoints C–D, P008, multiple enemies, and First Integrated Playable implementation.
+  - **Pass 01 — Player Combat Control & Expression (B2–B4)** is authorized for bounded local implementation and validation under the [approved brief](docs/features/checkpoint_b_pass01_player_combat_control_expression.md). Quon approved direction and comparisons on 2026-12-21. Codex is assigned. Play `game/prototypes/checkpoint_b/pass01.tscn` with F6. Preserve B1, E1 and P007. Human playtesting and acceptance remain pending. Pass 02 (B5–B6) gameplay remains unauthorized.
+  - Bindings, experimental variants and final tuning remain unaccepted. No additional enemies, C–D, P008 or First Integrated Playable implementation.
 - Adventure 01 (*A Very Profitable Rescue*) is an approved working creative blueprint, not an implementation authorization (Decision Log, 2026-11-27; candidate details in `docs/working/GOLDKING_EARLY_ADVENTURES_WORKING_v0.2.md`).
 - Focused prototypes remain available for significant unresolved questions.
 - Approved gameplay directions and Established Canon remain authoritative.
@@ -314,6 +316,12 @@ The walk-phase checks are skipped when `assets_local/rgs_dev` is absent.
 
 ```bash
 <godot> --headless --path . --script res://tests/checkpoint_b/b1_movement_check.gd
+```
+
+Pass 01 has a separate check for continuous aim, combat phases, input arbitration, evasion and comparison settings.
+
+```bash
+<godot> --headless --path . --script res://tests/checkpoint_b/pass01_check.gd
 ```
 
 The default main scene (F5) is P006. To play an earlier prototype, open its scene in `game/prototypes/` and use Run Current Scene (F6).

@@ -415,8 +415,8 @@ The broader goal remains **planning** a First Integrated Playable Experience (Ap
 
 - **E1 is accepted** as the working presentation baseline (Decision Log, 2026-12-04, *Minimum Evaluable Presentation Acceptance & Working Baseline*). Its scene is now a historical fixture, carried forward by the Checkpoint B scene below. Leave P007 and E1 unchanged.
 - **Checkpoint B — Core Combat Refinement** is an approved milestone (Decision Log, 2026-12-04), split into increments B1–B6.
-  - **B1 — Movement & Directional Control is accepted** as the working baseline (Decision Log, 2026-12-06). Use `game/prototypes/checkpoint_b/combat_refinement.tscn` as the context for combat work, with Existing tuning as the default.
-  - **The next gameplay planning priority is Pass 01 — Player Combat Control & Expression (B2–B4).** Pass 02 — Enemy Interaction & Integrated Duel covers B5–B6. Gameplay scope and implementation remain unauthorized.
+  - **B1 — Movement & Directional Control is accepted** as the working baseline (Decision Log, 2026-12-06). Use `game/prototypes/checkpoint_b/combat_refinement.tscn` as the B1 reference, with Existing tuning as the default.
+  - **Pass 01 — Player Combat Control & Expression (B2–B4)** is authorized for bounded local implementation and validation under the [approved brief](docs/features/checkpoint_b_pass01_player_combat_control_expression.md). Quon approved direction and comparisons on 2026-12-21. Codex is assigned. Play `game/prototypes/checkpoint_b/pass01.tscn` with F6. Preserve B1, E1 and P007. Human playtesting and acceptance remain pending. Pass 02 (B5–B6) gameplay remains unauthorized.
   - Staging and local commits only as authorized by an approved assignment; no merge or push without separate approval.
 - **Workflow:** Investigation 004 is Approved Direction, Investigation 005 collaboration is operational, and Investigation 006 is complete and permanently adopted.
 - No integrated-playable specification or implementation has been approved. Do not begin implementing it unless explicitly authorized.

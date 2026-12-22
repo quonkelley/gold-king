@@ -1,12 +1,14 @@
 # GoldKing — Combat Controls & Interaction Model
 
-**Version:** 0.1 (revised 2026-12-03)  
-**Date:** 2026-12-02; revised 2026-12-03  
+**Version:** 0.1 (status update 2026-12-21)\
+**Date:** 2026-12-02; revised 2026-12-03 and 2026-12-21\
 **Status:** Working design reference — mixed Approved Direction, leading candidates, Strong Recommendations, Experimental Ideas, Prototype Assumptions and Open Questions. Twelve high-level combat directions approved by Quon are recorded in `GOLDKING_DECISION_LOG.md` (five dated 2026-12-02, seven dated 2026-12-03) and Gameplay Foundation §9 (§13). No new Established Canon, finalized combat implementation, feature specification, prototype ID or First Integrated Playable (FIP) scope is established here.  
 **Repository location:** `docs/working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md`  
 **Provenance:** GoldKing — First Integrated Playable / Creative Director conversation, including the Combat Controls & Interaction Model investigation and the December 2 and December 3 creative-direction consolidations, following the November 27 Expressive Adventure Combat approval. The December 3 revision integrates the approved temporary brief `GOLDKING_COMBAT_INTERACTION_CONSOLIDATION_2026-12-03.md`, which is not retained as a separate project document. Dates below distinguish consolidation dates from historical source dates; individual conversational approval timestamps are not independently established and no separate approval by Jason is inferred.
 
 ## 1. Authority, purpose and boundaries
+
+**Status update (2026-12-21)** — For Checkpoint B Pass 01, read earlier candidate statuses with §13.6 and the [Decision Log](../GOLDKING_DECISION_LOG.md). This working reference grants no implementation authority.
 
 This reference preserves the reasoning behind the current combat direction, identifies candidate interactions, and guides the next bounded design and gameplay evaluations. It is a companion to, not a replacement for, the governing documents.
 
@@ -521,6 +523,8 @@ The following records are compact Decision Log wording, consolidated December 2 
 
 ### 13.2 Remaining status boundaries
 
+**Status update (2026-12-21)** — For Checkpoint B Pass 01, read earlier candidate statuses with §13.6 and the [Decision Log](../GOLDKING_DECISION_LOG.md). This working reference grants no implementation authority.
+
 *Updated 2026-12-03.* Where a status changed, the 2026-12-02 status is kept in parentheses.
 
 | Subject | Status |
@@ -560,7 +564,11 @@ The following records are compact Decision Log wording, consolidated December 2 
 
 **Status (2026-12-21):** Quon approved Pass 01 — Player Combat Control & Expression (B2–B4) and Pass 02 — Enemy Interaction & Integrated Duel (B5–B6) within Checkpoint B. Pass 01 creative planning is next on the accepted B1 baseline. The existing learning objectives, validation requirements and candidate statuses carry forward. Gameplay implementation remains unauthorized. See [Gameplay Foundation §9](../GOLDKING_GAMEPLAY_FOUNDATION.md#9-combat-identity).
 
+**Later on 2026-12-21** — Quon approved B2–B4 direction and bounded local implementation with five amendments. See §13.6. Human gameplay acceptance remains pending.
+
 ### 13.4 Revision history and limitations
+
+- 2026-12-21 — Added Pass 01 status notes and §13.6 while preserving the earlier candidates.
 
 - **v0.1 — 2026-12-02:** Consolidates current conversational combat approvals and preferences, P007 evidence, unresolved interaction candidates, asset/presentation requirements and recommended evaluation approach. No new gameplay results, repository edits, asset verification, canon or implementation approval. The five approvals are not yet recorded in the supplied authoritative Sources. Numerical candidate values are illustrative and no independent combat research or live asset/license check was performed for this consolidation.
 - **v0.1 synchronization — 2026-12-02:** Repository integration. Recorded the five approvals in the Decision Log and Gameplay Foundation §9; replaced "pending consolidation" labels with "recorded 2026-12-02"; added consolidation status notes (§1, §13.1, §13.3). The asset research report was subsequently added at `docs/research/GoldKing_Efficient_Game_Asset_Production_and_Animation_Pipeline_Research_v1.0.md` and cross-referenced in §1 and §13.3. No substantive content, candidate, evidence or status change; version retained.
@@ -573,7 +581,7 @@ The following records are compact Decision Log wording, consolidated December 2 
 
 ### 13.5 Playtest-raised candidates (B1, 2026-12-05)
 
-**[Experimental]** Both ideas below were raised by Jason during B1 playtesting. Neither is approved, implemented or tuned. They are recorded as candidates for the named increments, whose scope is itself not yet approved.
+**[Experimental]** Both ideas below were raised by Jason during B1 playtesting. At that time neither was approved, implemented or tuned. See §13.6 for the subsequent approval to compare them.
 
 #### Direction-Relative Locomotion — candidate for B2 investigation
 - **Origin:** Jason, 2026-12-05.
@@ -603,6 +611,15 @@ The following records are compact Decision Log wording, consolidated December 2 
   - shared cooldowns;
   - animation support;
   - repeated-use balance.
+
+---
+
+### 13.6 Pass 01 status reconciliation (2026-12-21)
+
+- **§§5–6** — Explicit aim → valid toggled focus → meaningful movement → last facing. Manual aim preserves selection. Invalid focus clears without replacement. Contextual threat orientation and passive cursor steering are outside the baseline. Use the provisional six-action map in the [brief](../features/checkpoint_b_pass01_player_combat_control_expression.md). Omit wheel and LT-flick switching.
+- **§§7–8** — Limited correction supersedes start-of-swing locking for this pass. Active direction is committed. Startup and eligible recovery can yield to evasion. Evade wins ready ties. Use one press per action and brief expiring buffers. Held repeat remains outside scope. Active weight and hit-stop require comparison.
+- **§9** — Move to evade, or go backward from maintained facing at neutral whether focused or free. P007’s forward neutral and the last-travel fallback are superseded here. Keep brief protection, collision and recovery.
+- **§§12–13.5** — Jason’s reduced backward movement under maintained aim or focus and contextual evade are approved for evaluation only. Test free/forward roll, backward backstep, lateral directional dodge and neutral spot dodge. Defer the separate lateral quickstep idea. No result, permanent mechanic or final value is implied. Preserve B1 and E1 evidence and the single-opponent boundary.
 
 ---
 

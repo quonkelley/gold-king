@@ -35,8 +35,7 @@ A reusable brief should capture:
 
 - **Quon and Jason** own creative direction and final gameplay decisions, evaluate playable results and provide human approvals.
 - **ChatGPT in Creative Director and planning roles** helps explore options, draft briefs and organize decisions for human review.
-- **Claude Code** implements and validates authorized assignments and reports results.
-- **Other authorized agents, including Codex,** may handle appropriate assigned work within the same boundaries. Roles can overlap by assignment. Adopting additional agent workflows permanently requires human approval.
+- **Assigned engineering agents** — Codex, Claude Code and Antigravity may plan, implement, test, review and document work within the assignment given by Quon or Jason. AGENTS.md is the shared instruction source. Tool-specific operating rules and credentials do not transfer between agents. Use the approved brief, repository commit and validation evidence for handoff.
 
 ## Bounded Autonomy
 
