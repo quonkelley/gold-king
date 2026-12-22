@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://dc5kxwyfm6hcj"]
+
+[ext_resource type="PackedScene" path="res://game/prototypes/checkpoint_b/combat_refinement.tscn" id="1_base"]
+[ext_resource type="Script" uid="uid://deb0bfaxae7uh" path="res://game/prototypes/checkpoint_b/pass01.gd" id="2_root"]
+[ext_resource type="Script" uid="uid://bsjkibgmpupme" path="res://game/prototypes/checkpoint_b/pass01_king.gd" id="3_king"]
+[ext_resource type="Script" uid="uid://h5b6ok0cc36k" path="res://game/prototypes/checkpoint_b/pass01_encounter.gd" id="4_encounter"]
+
+[node name="Pass01" unique_id=1646467287 instance=ExtResource("1_base")]
+script = ExtResource("2_root")
+focus_mode = 1
+roll_playback_speed = 1.0
+relative_locomotion = false
+active_mobility = 0.7
+hit_stop_ticks = 2
+contextual_evade = false
+
+[node name="P007" parent="." index="0"]
+script = ExtResource("4_encounter")
+
+[node name="King" parent="P007" index="3"]
+script = ExtResource("3_king")
+buffer_seconds = 0.1
+correction_degrees = 30.0
+backstep_scale = 0.7
+retreat_scale = 0.8
+facing_deadzone = 0.35
+sword_arc_degrees = 110.0
+sword_reach = 1.4
+sword_windup = 0.08
+sword_active = 0.12
+sword_recovery = 0.2
+dodge_distance = 1.75
+dodge_duration = 0.2
+iframe_start = 0.04
+iframe_end = 0.16
+dodge_cooldown = 0.7
+dodge_cancel_window = 0.1
+max_health = 3
+focus_available = false
+focus_acquire_range = 7.0
+focus_release_range = 9.0
+
+[editable path="P007"]
