@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://ca6yquugev4o2"]
+
+[ext_resource type="PackedScene" uid="uid://dc5kxwyfm6hcj" path="res://game/prototypes/checkpoint_b/pass01.tscn" id="1_base"]
+[ext_resource type="Script" uid="uid://cstmaxvtgx5fv" path="res://game/prototypes/checkpoint_b/pass02.gd" id="2_root"]
+[ext_resource type="Script" uid="uid://b8w8sckbtcsfw" path="res://game/prototypes/checkpoint_b/pass02_encounter.gd" id="3_duel"]
+[ext_resource type="Script" uid="uid://0rs3ngrtkwik" path="res://game/prototypes/checkpoint_b/pass02_king.gd" id="4_king"]
+[ext_resource type="Script" uid="uid://ddlpf0qb8hsvp" path="res://game/prototypes/checkpoint_b/pass02_enemy.gd" id="5_beetle"]
+
+[node name="Pass02" unique_id=1413791607 instance=ExtResource("1_base")]
+script = ExtResource("2_root")
+presentation = 0
+feedback = 1
+interruption = 1
+stop_ticks = 0
+roll_timing = 2
+focus_gesture = 1
+swing_audio = true
+impact_audio = true
+spark = true
+recoil = true
+hit_pose = true
+flash = true
+
+[node name="P007" parent="." index="0"]
+script = ExtResource("3_duel")
+
+[node name="King" parent="P007" index="3"]
+script = ExtResource("4_king")
+
+[node name="TrainingEnemy" parent="P007" index="4"]
+script = ExtResource("5_beetle")
+max_health = 5
+start_delay = 0.45
+move_speed = 4.5
+attack_trigger_range = 1.65
+windup = 0.4
+commit_time = 0.2
+recovery = 0.3
+damage = 2
+
+[editable path="P007"]
