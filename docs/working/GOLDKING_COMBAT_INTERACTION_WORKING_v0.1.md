@@ -8,6 +8,8 @@
 
 ## 1. Authority, purpose and boundaries
 
+**Status update (2026-12-22)** — Quon accepted the [Pass 02.2 duel](../features/checkpoint_b_pass02_enemy_interaction_integrated_duel.md) as the working single-opponent baseline. See §13.7. Earlier statuses are dated. This reference and *The Science and Art of Satisfying Combat* inform experiments only.
+
 **Status update (2026-12-21)** — For Checkpoint B Pass 01, read earlier candidate statuses with §13.6 and the [Decision Log](../GOLDKING_DECISION_LOG.md). This working reference grants no implementation authority.
 
 This reference preserves the reasoning behind the current combat direction, identifies candidate interactions, and guides the next bounded design and gameplay evaluations. It is a companion to, not a replacement for, the governing documents.
@@ -523,6 +525,8 @@ The following records are compact Decision Log wording, consolidated December 2 
 
 ### 13.2 Remaining status boundaries
 
+**Status update (2026-12-22)** — Quon accepted the [Pass 02.2 duel](../features/checkpoint_b_pass02_enemy_interaction_integrated_duel.md) as the working single-opponent baseline. See §13.7. Earlier statuses are dated. This reference and *The Science and Art of Satisfying Combat* inform experiments only.
+
 **Status update (2026-12-21)** — For Checkpoint B Pass 01, read earlier candidate statuses with §13.6 and the [Decision Log](../GOLDKING_DECISION_LOG.md). This working reference grants no implementation authority.
 
 *Updated 2026-12-03.* Where a status changed, the 2026-12-02 status is kept in parentheses.
@@ -544,7 +548,7 @@ The following records are compact Decision Log wording, consolidated December 2 
 | Stamina, blocking, parrying, perfect-dodge rewards, combo trees, defensive relics, supernatural combat powers, expanded weapon roster | Recommended initial exclusions (§9.5), not formal Deferred/Rejected |
 | Weapon roster, relic interactions, gold-power mechanics, bosses | Open; future dedicated work |
 | Minimum Evaluable Presentation, stock pack shortlist, E1/E2 | E1 accepted 2026-12-04 as MEP and working baseline (temporary assets; E1-A3 omitted; §12.5). Final pack selection, animation pipeline and E2 remain unapproved (was: E1-A1 authorized 2026-12-03; earlier: candidate experiments) |
-| Combat-first evaluation checkpoints A–D (§12.4) | A complete via E1 (2026-12-04); B (Core Combat Refinement) is the next planning priority, scope unapproved; C–D not approved; no prototype ID |
+| Combat-first evaluation checkpoints A–D (§12.4) | A complete via E1 (2026-12-04). B was then a planning priority. Quon accepted the 02.2 single-opponent baseline on 2026-12-22 (§13.7). C–D remain unapproved. No prototype ID. |
 | Condensed Adventure 01 FIP | Candidate, no scope or implementation approval |
 
 ### 13.3 Consolidation and next steps
@@ -566,8 +570,11 @@ The following records are compact Decision Log wording, consolidated December 2 
 
 **Later on 2026-12-21** — Quon approved B2–B4 direction and bounded local implementation with five amendments. See §13.6. Human gameplay acceptance remains pending.
 
+**2026-12-22** — The bounded B5–B6 investigation culminated in acceptance of the integrated duel. See §13.7 for the scope of that decision.
+
 ### 13.4 Revision history and limitations
 
+- 2026-12-22 — Recorded Pass 02.2 acceptance and retained the historical candidates.
 - 2026-12-21 — Added Pass 01 status notes and §13.6 while preserving the earlier candidates.
 
 - **v0.1 — 2026-12-02:** Consolidates current conversational combat approvals and preferences, P007 evidence, unresolved interaction candidates, asset/presentation requirements and recommended evaluation approach. No new gameplay results, repository edits, asset verification, canon or implementation approval. The five approvals are not yet recorded in the supplied authoritative Sources. Numerical candidate values are illustrative and no independent combat research or live asset/license check was performed for this consolidation.
@@ -620,6 +627,12 @@ The following records are compact Decision Log wording, consolidated December 2 
 - **§§7–8** — Limited correction supersedes start-of-swing locking for this pass. Active direction is committed. Startup and eligible recovery can yield to evasion. Evade wins ready ties. Use one press per action and brief expiring buffers. Held repeat remains outside scope. Active weight and hit-stop require comparison.
 - **§9** — Move to evade, or go backward from maintained facing at neutral whether focused or free. P007’s forward neutral and the last-travel fallback are superseded here. Keep brief protection, collision and recovery.
 - **§§12–13.5** — Jason’s reduced backward movement under maintained aim or focus and contextual evade are approved for evaluation only. Test free/forward roll, backward backstep, lateral directional dodge and neutral spot dodge. Defer the separate lateral quickstep idea. No result, permanent mechanic or final value is implied. Preserve B1 and E1 evidence and the single-opponent boundary.
+
+### 13.7 Checkpoint B acceptance (2026-12-22)
+
+Quon accepted the combined experience after playing 02.2. The precedence in §13.6 now uses Hold in the saved duel. Manual aim preserves a valid held selection. Releasing the last focus input clears it. Toggle remains a comparison. Normal travel, reduced active movement, simple evasion and Slow Center are the saved choices. The beetle’s locked step is enemy movement only.
+
+The [Decision Log](../GOLDKING_DECISION_LOG.md) defines the approval. The [Prototype Log](../GOLDKING_PROTOTYPE_LOG.md) records the difficulty rejection of 02.1 and subsequent evidence. No individual comparison, tuning value or broader scope is promoted here.
 
 ---
 

@@ -29,7 +29,7 @@ Do not silently invent missing requirements.
 **Team size:** Small independent team  
 **Primary presentation:** 2.5D top-down; 3D environments with 2D characters  
 **Camera:** Controlled top-down/elevated gameplay camera  
-**Current priority:** Planning the First Integrated Playable Experience. The P001–P007 foundational prototype cycle concluded on 2026-11-17 (see `docs/GOLDKING_PROTOTYPE_LOG.md` and `docs/GOLDKING_DECISION_LOG.md`).
+**Current priority:** Checkpoint B Stage 5 acceptance and integration review. Integration requires separate authorization. The broader goal is planning the First Integrated Playable Experience. The P001–P007 foundational prototype cycle concluded on 2026-11-17 (see `docs/GOLDKING_PROTOTYPE_LOG.md` and `docs/GOLDKING_DECISION_LOG.md`).
 
 - No First Integrated Playable specification or implementation is authorized yet.
 - See Gameplay Foundation §9 and the Decision Log for current combat decisions. The Combat Interaction working reference alone grants no implementation authority.
@@ -45,7 +45,8 @@ Do not silently invent missing requirements.
     - **In B1**, snapped compatibility facing still drives attacks, the neutral dodge and the cue. Continuous gameplay facing and the hysteresis display direction feed presentation only.
     - **Keep untouched:** the B1 scripts and scene, except under an approved increment that changes them.
     - Final tuning and controller validation remain open.
-  - **Pass 01 — Player Combat Control & Expression (B2–B4)** is authorized for bounded local implementation and validation under the [approved brief](docs/features/checkpoint_b_pass01_player_combat_control_expression.md). Quon approved direction and comparisons on 2026-12-21. Codex is assigned. Play `game/prototypes/checkpoint_b/pass01.tscn` with F6. Preserve B1, E1 and P007. Human playtesting and acceptance remain pending. Pass 02 (B5–B6) gameplay remains unauthorized.
+  - **Pass 01 / 01.1 (B2–B4)** remains the [player-control comparison](docs/features/checkpoint_b_pass01_player_combat_control_expression.md). Preserve it alongside B1, E1 and P007.
+  - **Pass 02.2 (B5–B6)** is the [accepted working single-opponent baseline](docs/features/checkpoint_b_pass02_enemy_interaction_integrated_duel.md) per Quon, 2026-12-22. Run `game/prototypes/checkpoint_b/pass02.tscn` with F6, unchanged. Acceptance covers the combined prototype. Individual experiments, production architecture and final tuning remain open.
   - Bindings, experimental variants and final tuning remain unaccepted. No additional enemies, C–D, P008 or First Integrated Playable implementation.
 - Adventure 01 (*A Very Profitable Rescue*) is an approved working creative blueprint, not an implementation authorization (Decision Log, 2026-11-27; candidate details in `docs/working/GOLDKING_EARLY_ADVENTURES_WORKING_v0.2.md`).
 - Focused prototypes remain available for significant unresolved questions.
@@ -318,10 +319,11 @@ The walk-phase checks are skipped when `assets_local/rgs_dev` is absent.
 <godot> --headless --path . --script res://tests/checkpoint_b/b1_movement_check.gd
 ```
 
-Pass 01 has a separate check for continuous aim, combat phases, input arbitration, evasion and comparison settings.
+Pass 01 has a separate check for continuous aim, combat phases, input arbitration, evasion and comparison settings. Pass 01.1 at `a88dc09` saves Hold/1.00×/two ticks. The local zero-stop variation also differs from the historical Toggle/0.80×/zero-stop test setup. Keep historical comparisons isolated. See the Pass 02 brief for matched comparison instructions. Run Pass 02 independently.
 
 ```bash
 <godot> --headless --path . --script res://tests/checkpoint_b/pass01_check.gd
+<godot> --headless --path . --script res://tests/checkpoint_b/pass02_check.gd
 ```
 
 The default main scene (F5) is P006. To play an earlier prototype, open its scene in `game/prototypes/` and use Run Current Scene (F6).

@@ -2,7 +2,9 @@
 
 **Status** — Approved Direction for B2–B4 per Quon, 2026-12-21. Quon authorized this bounded local implementation and validation under Workflow v1.0, including the five independent review amendments. Review basis `8b1b7fdd5c44668168502c1328fac771727771b8`, Decision Log entries for E1, Checkpoint B, B1, Development Passes and Pass 01 direction and assignment, Gameplay Foundation §9 and B1 §13.
 
-**Pass 01.1** — Quon authorized local refinement of roll presentation, keyboard controls and a Hold comparison for the approved Toggle baseline. The [initial player report](../GOLDKING_PROTOTYPE_LOG.md#checkpoint-b--pass-01-initial-human-playtest) records one tester's observations. Jason's evaluation, preferred bindings, focus gesture, roll rate and creative acceptance remain open. Keep Existing movement, the duel rules and the four earlier comparisons as controls. Combat difficulty and travel speed stay at the Pass 01 baseline.
+**Stage 5 update (2026-12-22)** — Quon accepted the combined [Pass 02.2 duel](checkpoint_b_pass02_enemy_interaction_integrated_duel.md). Pass 01.1 remains the player-control comparison. Its earlier review criteria below describe the investigation. They do not establish independent device coverage, a preferred binding set or a separate acceptance of each trial.
+
+**Pass 01.1** — Quon authorized local refinement of roll presentation, keyboard controls and a Hold comparison for the approved Toggle baseline. The [initial player report](../GOLDKING_PROTOTYPE_LOG.md#checkpoint-b--pass-01-initial-human-playtest) records one tester's observations. Jason's evaluation and final bindings, focus gesture and roll rate remain open. Keep Existing movement, the duel rules and the four earlier comparisons as controls. Combat difficulty and travel speed stay at the Pass 01 baseline.
 
 **Reference** — Godot 4.7.2 stable, `game/prototypes/checkpoint_b/combat_refinement.tscn`, Existing at 5.0 m/s with 80 m/s² acceleration and 120 m/s² deceleration. Keep F9 profile comparisons, F7 stock/placeholder switching, accumulated walk phase and provisional 8° display hysteresis. Preserve P007, E1 and B1 historical scenes and tests. Changes to the snapped combat rules apply only to Pass 01.
 
@@ -14,7 +16,9 @@ Quon approved the consolidated plan as amended for local implementation by Codex
 
 Open `game/prototypes/checkpoint_b/pass01.tscn` in Godot 4.7.2 and press F6. F5 stays on P006. R or Back retries. F3 shows diagnostics. F4 holds the opponent. F7 changes presentation and F9 changes movement profile, both restarting the attempt. For paired trials use the root Inspector group **Pass 01 comparisons**, change one value and restart. The direction-relative comparison initially uses 80% speed directly backward. The historical F2 mode gate is inactive.
 
-### Reproducing the setup
+### Reproducing the original comparison
+
+The table gives the historical test setup. The checkpoint at `a88dc09` saves Hold, 1.00× and two stop ticks. The later local scene has zero stop ticks. Tests that tap and release Q assume Toggle. With stop off, changing only the default gesture to Toggle in an isolated test restored all ten failing checks. At two ticks of stop, four checks still expect earlier action timing. The integrated duel sets its own focus, roll and stop independently. Preserve the saved scenes when comparing.
 
 | Root Inspector property | Start | Paired trial |
 |---|---|---|

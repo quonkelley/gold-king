@@ -411,12 +411,13 @@ Avoid duplicating the same information across several files.
 
 The foundational prototype cycle (P001–P007) concluded on 2026-11-17. See `docs/GOLDKING_PROTOTYPE_LOG.md`.
 
-The broader goal remains **planning** a First Integrated Playable Experience (Approved Direction; `docs/GOLDKING_DECISION_LOG.md`, 2026-11-17).
+Current work is Checkpoint B Stage 5 acceptance and integration review. Integration requires separate authorization. The broader goal remains **planning** a First Integrated Playable Experience (Approved Direction; `docs/GOLDKING_DECISION_LOG.md`, 2026-11-17).
 
 - **E1 is accepted** as the working presentation baseline (Decision Log, 2026-12-04, *Minimum Evaluable Presentation Acceptance & Working Baseline*). Its scene is now a historical fixture, carried forward by the Checkpoint B scene below. Leave P007 and E1 unchanged.
 - **Checkpoint B — Core Combat Refinement** is an approved milestone (Decision Log, 2026-12-04), split into increments B1–B6.
   - **B1 — Movement & Directional Control is accepted** as the working baseline (Decision Log, 2026-12-06). Use `game/prototypes/checkpoint_b/combat_refinement.tscn` as the B1 reference, with Existing tuning as the default.
-  - **Pass 01 — Player Combat Control & Expression (B2–B4)** is authorized for bounded local implementation and validation under the [approved brief](docs/features/checkpoint_b_pass01_player_combat_control_expression.md). Quon approved direction and comparisons on 2026-12-21. Codex is assigned. Play `game/prototypes/checkpoint_b/pass01.tscn` with F6. Preserve B1, E1 and P007. Human playtesting and acceptance remain pending. Pass 02 (B5–B6) gameplay remains unauthorized.
+  - **Pass 01 / 01.1 (B2–B4)** remains the [player-control comparison](docs/features/checkpoint_b_pass01_player_combat_control_expression.md). Preserve it alongside B1, E1 and P007.
+  - **Pass 02.2 (B5–B6)** is the [accepted working single-opponent baseline](docs/features/checkpoint_b_pass02_enemy_interaction_integrated_duel.md) per Quon, 2026-12-22. Run `game/prototypes/checkpoint_b/pass02.tscn` with F6, unchanged. Acceptance covers the combined prototype. Individual experiments, production architecture and final tuning remain open.
   - Staging and local commits only as authorized by an approved assignment; no merge or push without separate approval.
 - **Workflow:** Investigation 004 is Approved Direction, Investigation 005 collaboration is operational, and Investigation 006 is complete and permanently adopted.
 - No integrated-playable specification or implementation has been approved. Do not begin implementing it unless explicitly authorized.
