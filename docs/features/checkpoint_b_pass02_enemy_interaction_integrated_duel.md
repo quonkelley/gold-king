@@ -87,7 +87,7 @@ Keep observations, player reports and interpretation separate. Record independen
 
 ## Original Pass 02 mechanics and ownership
 
-The starting revision was `8b1b7fdd5c44668168502c1328fac771727771b8` plus the reviewed Pass 01.1 working files. Local documentation checkpoint `4a50121` and playable checkpoint `a88dc09` preserve them. Pass 02 inherits [Pass 01.1](checkpoint_b_pass01_player_combat_control_expression.md). Preserve P007, E1, B1, Pass 01.1, the global bindings and all previous tests.
+The starting revision was `8b1b7fdd5c44668168502c1328fac771727771b8` plus the reviewed Pass 01.1 working files. Local documentation checkpoint `691d4f1` (originally `4a50121` before local identity rewrite) and playable checkpoint `11b0331` (originally `a88dc09`) preserve them. Pass 02 inherits [Pass 01.1](checkpoint_b_pass01_player_combat_control_expression.md). Preserve P007, E1, B1, Pass 01.1, the global bindings and all previous tests.
 
 - The root owns settings and the inherited freeze coordinator. The King adds an active transition and developer contact samples. The encounter confirms each damage event from enemy health change. The feedback node generates temporary mono PCM and a directional burst. Both visual adapters read simulation state.
 - The enemy remains a three-hit beetle. Windup starts at W0 at up to 1.50 m. Sword reach is 1.40 m. The King moves first and can hit at attack ages 5–11. Developer diagnostics report distance, phase and contact. A stationary attempt at the trigger edge can miss. Human intent must be reported separately.
@@ -107,7 +107,7 @@ Run sequentially with Godot 4.7.2 from the project root. Use the P003–P007 reg
 <godot> --headless --path . --script res://tests/checkpoint_b/pass02_check.gd
 ```
 
-First run unchanged Pass 01 tests on the actual saved scene. Pass 01.1 at the start of 02.1 used Hold/1.00×/zero stop, differing from the two ticks at the earlier checkpoint. In a separate local project copy only, set Focus Mode to Toggle, Roll Playback Speed to 0.80 and Hit Stop Ticks to 0. Run the same tests there. Preserve the original settings and assertions. Count each suite once per total. Distinguish failures from warnings and missing-art skips.
+First run unchanged Pass 01 tests on the actual saved scene. Historically, Pass 01.1 at the start of 02.1 used Hold/1.00×/zero stop (differing from the two ticks at checkpoint `11b0331`, originally `a88dc09`), requiring an isolated Toggle/0.80×/zero-stop copy to match earlier test assumptions. Final engineering closeout (`c2f5d36`) isolated `tests/checkpoint_b/pass01_check.gd` so the standard Pass 01 command explicitly pins historical comparison defaults in `fresh()` while separately verifying the committed saved scene defaults (`Hold`, `1.00×`, two stop ticks) via `fresh_saved()`. Preserve the original scenes and assertions. Count each suite once per total. Distinguish failures from warnings and missing-art skips.
 
 The Pass 02 suite keeps 02.1 timing and health assertions in an in-memory fixture. Retry reloads the actual saved scene. The live 02.2 checks independently exercise spawn, projected lock, interruption, impact, cues, collision, lethal order and input routes. LIVE rows list sword contacts, incoming hits and recovery counters from tick zero. INPUT rows use T0 for contact, a for action age and separate attack and evade trials. EXPIRY rows explicitly seed a pending request because ordinary active contact is too early to buffer a follow-up. ROLL rows show pose indices followed by the clip that takes over.
 

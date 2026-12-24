@@ -319,7 +319,7 @@ The walk-phase checks are skipped when `assets_local/rgs_dev` is absent.
 <godot> --headless --path . --script res://tests/checkpoint_b/b1_movement_check.gd
 ```
 
-Pass 01 has a separate check for continuous aim, combat phases, input arbitration, evasion and comparison settings. Pass 01.1 at `a88dc09` saves Hold/1.00×/two ticks. The local zero-stop variation also differs from the historical Toggle/0.80×/zero-stop test setup. Keep historical comparisons isolated. See the Pass 02 brief for matched comparison instructions. Run Pass 02 independently.
+Pass 01 has a separate check for continuous aim, combat phases, input arbitration, evasion and comparison settings. Pass 01.1 at `11b0331` (originally `a88dc09` before local identity rewrite) saves Hold/1.00×/two ticks. As of `c2f5d36`, `pass01_check.gd` explicitly establishes the historical Toggle/0.80×/zero-stop comparison defaults in `fresh()` and separately verifies the committed saved scene defaults (`Hold`/1.00×/two ticks) without overriding them. Run Pass 02 independently.
 
 ```bash
 <godot> --headless --path . --script res://tests/checkpoint_b/pass01_check.gd

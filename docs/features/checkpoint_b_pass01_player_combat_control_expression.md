@@ -18,7 +18,7 @@ Open `game/prototypes/checkpoint_b/pass01.tscn` in Godot 4.7.2 and press F6. F5 
 
 ### Reproducing the original comparison
 
-The table gives the historical test setup. The checkpoint at `a88dc09` saves Hold, 1.00× and two stop ticks. The later local scene has zero stop ticks. Tests that tap and release Q assume Toggle. With stop off, changing only the default gesture to Toggle in an isolated test restored all ten failing checks. At two ticks of stop, four checks still expect earlier action timing. The integrated duel sets its own focus, roll and stop independently. Preserve the saved scenes when comparing.
+The table gives the historical test setup. The Pass 01.1 playable checkpoint `11b0331` (originally `a88dc09` before local identity rewrite) saves Hold, 1.00× and two stop ticks. The later local working-tree variation has zero stop ticks. Historical tests that tap and release Q assume Toggle and zero stop; prior to closeout, running them against the saved defaults produced 146/159 (with two-tick stop) or 149/159 (with zero stop), whereas restoring Toggle and zero stop passed 159/159. During Checkpoint B final engineering closeout (`c2f5d36`), `tests/checkpoint_b/pass01_check.gd` was updated so `fresh()` explicitly establishes the historical Toggle/0.80×/zero-stop baseline (preserving per-test overrides) while `saved_defaults()` separately loads the unmodified committed scene via `fresh_saved()` to verify Hold focus, 1.00× roll and two-tick hit-stop behavior. The integrated duel sets its own focus, roll and stop independently. Preserve the saved scenes when comparing.
 
 | Root Inspector property | Start | Paired trial |
 |---|---|---|
@@ -218,3 +218,5 @@ Run one consolidated review with Quon and Jason. Record tester, physical device/
 | Can the baseline be promoted? | Only after physical play and explicit human acceptance. Numerical candidates, device mapping, experiment selection and any change to approved direction remain human-owned. |
 
 Routine engineering covers typed field names, tick conversion, isolated input sampling, tolerances for float comparisons, node wiring, test fixtures and debugging within the approved plan. Surface material deviations in behavior or scope. Avoid blocking on routine implementation details. This assignment confers no permanent architecture or final tuning approval.
+
+**Deferred engineering observation — multiple controllers (2026-12-24):** `pass01.gd` (inherited by `pass02.gd`) tracks a single scalar `_pad_id` and shared right-stick/left-trigger state across all joypad devices. When multiple controllers or background virtual joysticks are connected simultaneously, button or axis events from a second device overwrite `_pad_id`, `_stick` or `_trigger_down`, which can interfere with manual aim, Hold-focus hysteresis or disconnect cleanup. Recorded for future input maintenance; no controller redesign is implemented in Checkpoint B.
