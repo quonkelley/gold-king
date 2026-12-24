@@ -9,6 +9,14 @@ const Enemy := preload("res://game/prototypes/p007/training_enemy.gd")
 const Sector := preload("res://game/prototypes/p007/combat_sector.gd")
 const Encounter := preload("res://game/prototypes/checkpoint_b/pass01_encounter.gd")
 const MOVES := ["move_left", "move_right", "move_up", "move_down"]
+const HISTORICAL_OPTIONS := {
+	"focus_mode": Pass.FocusMode.TOGGLE,
+	"roll_playback_speed": 0.8,
+	"relative_locomotion": false,
+	"active_mobility": 0.7,
+	"hit_stop_ticks": 0,
+	"contextual_evade": false,
+}
 
 var arena: Pass
 var k: King
@@ -50,6 +58,14 @@ func move(v: Vector2) -> void:
 
 
 func fresh(options: Dictionary = {}, profile: int = 0, stock: bool = false) -> void:
+	await _load_scene(HISTORICAL_OPTIONS.merged(options, true), profile, stock)
+
+
+func fresh_saved(profile: int = 0, stock: bool = false) -> void:
+	await _load_scene({}, profile, stock)
+
+
+func _load_scene(options: Dictionary, profile: int, stock: bool) -> void:
 	move(Vector2.ZERO)
 	root.set_meta(Pass.PROFILE_META, profile)
 	root.set_meta(Pass.STOCK_META, stock)
@@ -119,6 +135,7 @@ func _run() -> void:
 	await focus_modes()
 	await roll_comparison()
 	await hit_stop()
+	await saved_defaults()
 	await boundary_cases()
 	move(Vector2.ZERO)
 	unload_current_scene()
@@ -801,6 +818,87 @@ func hit_stop() -> void:
 	await wait(2)
 	check(arena.stopped_ticks == 0 and arena.actor.freeze_remaining == 0
 		and arena.actor.health == 3, "retry during freeze starts clean")
+
+
+func saved_defaults() -> void:
+	print("-- committed Pass 01.1 saved scene defaults")
+	await fresh_saved(0, true)
+	check(arena.focus_mode == Pass.FocusMode.HOLD
+		and is_equal_approx(arena.roll_playback_speed, 1.0)
+		and arena.hit_stop_ticks == 2
+		and not arena.relative_locomotion
+		and is_equal_approx(arena.active_mobility, 0.7)
+		and not arena.contextual_evade,
+		"saved scene loads committed Hold, 1.00x roll, 2-tick stop and baseline flags")
+	key(KEY_Q)
+	await wait()
+	check(not k.focused, "saved Hold ignores short Q tap")
+	key_edge(KEY_Q, true)
+	await wait(2)
+	check(k.focused and k.focus_target == e and k.aim_source == "focus",
+		"saved Hold acquires while Q is held")
+	stick(Vector2.RIGHT)
+	await wait()
+	check(k.focused and k.aim_source == "aim", "saved Hold preserves target during manual override")
+	stick(Vector2.ZERO)
+	await wait()
+	check(k.focused and k.aim_source == "focus" and k.focus_acquisitions == 1,
+		"saved Hold resumes focus after manual override")
+	key_edge(KEY_Q, false)
+	await wait()
+	check(not k.focused and k.focus_target == null, "saved Hold releases focus on Q release")
+	await fresh_saved(0, true)
+	var visual := arena.king_visual as Pass.PassVisual
+	check(is_equal_approx(visual.roll_speed, 1.0), "saved visual adapter receives 1.00x roll speed")
+	key(KEY_SHIFT)
+	var mid_frame: int = -1
+	var exit_clip: String = ""
+	for age in 13:
+		await wait()
+		if visual.active and age == 6:
+			visual._update_visual(0.0)
+			mid_frame = visual.current_frame
+		elif visual.active and age == 12:
+			visual._update_visual(0.0)
+			exit_clip = visual.current_clip
+	check(not k.dodging and absf(k.global_position.z - 1.75) < 0.01 and k.dodge_cooldown_left > 0.0,
+		"saved roll completes 1.75 m travel in 12 ticks")
+	if visual.active:
+		check(mid_frame == 6 and exit_clip == "idle",
+			"saved 1.00x roll plays mid-frame 6 and finishes cleanly on travel exit")
+	else:
+		skipped += 1
+		print("SKIP  saved 1.00x roll frames (local King art absent)")
+	await fresh_saved(0, true)
+	e.held = false
+	e.global_position.z = -1.25
+	mouse(MOUSE_BUTTON_LEFT)
+	await wait(6)
+	var enemy_time: float = e.state_time
+	var encounter_time: float = duel.elapsed
+	var tick: int = k.input_tick
+	var pos: Vector3 = k.global_position
+	check(k.attack_age == 5 and e.health == 2 and arena.stopped_ticks == 0,
+		"saved scene completes sword contact before hit-stop")
+	move(Vector2.LEFT)
+	await wait(2)
+	check(arena.stopped_ticks == 2 and k.attack_age == 5 and e.state_time == enemy_time
+		and duel.elapsed == encounter_time and k.global_position == pos and k.input_tick == tick + 2,
+		"saved 2-tick hit-stop holds actors and encounter time while input clock advances")
+	await wait()
+	check(k.attack_age == 6 and e.state_time > enemy_time and duel.elapsed > encounter_time
+		and k.global_position != pos,
+		"saved scene resumes motion and timers after 2-tick hit-stop")
+	move(Vector2.ZERO)
+	send_key(KEY_R)
+	await scene_changed
+	arena = current_scene as Pass
+	await wait()
+	check(arena.focus_mode == Pass.FocusMode.HOLD
+		and is_equal_approx(arena.roll_playback_speed, 1.0)
+		and arena.hit_stop_ticks == 2
+		and arena.stopped_ticks == 0,
+		"retry reloads committed saved defaults cleanly")
 
 func boundary_cases() -> void:
 	print("-- additional live and buffered boundary cases")
