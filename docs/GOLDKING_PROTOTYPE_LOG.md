@@ -2435,6 +2435,89 @@ The next development stage is **planning** a First Integrated Playable Experienc
 - **Effect on earlier findings:** none. P001 and P007 outcomes and values are unchanged.
 - **Record:** `docs/features/checkpoint_b1_movement_directional_control.md` §13.
 
+### Checkpoint B • Pass 01 initial human playtest
+
+**Player report, preliminary** — Quon played the local Pass 01 scene with keyboard and mouse and a physical controller. This is one tester's feedback on the build before Pass 01.1. Jason's evaluation is outstanding. Attempt counts and device models were unspecified.
+
+- Quon found Existing movement satisfactory. Controller combat felt considerably smoother than keyboard and mouse. Shoulder attacks felt comfortable while aiming.
+- Right-stick aiming gave him strong intentional control. Opponent focus reduced coordination demands. Both felt natural independently. He currently prefers manual aim for general exploration and combat, and instinctively wanted to hold the trigger to maintain focus.
+- He preferred the option to attack from the keyboard. He described roll rotation as excessively fast and raised no concern about physical travel speed.
+- Quon suggested that familiarity with the inputs may explain some earlier difficulty concerns. That explanation remains open. Simple, responsive and satisfying attacks remain a creative priority.
+
+**Follow-up** — [Pass 01.1](features/checkpoint_b_pass01_player_combat_control_expression.md) compares focus gestures and roll playback and introduces experimental keyboard bindings. The initial report provides the reason to test those changes. Their effects and final acceptance await further human play.
+
+### Checkpoint B • Pass 01.1 follow-up and Pass 02 baseline (2026-12-22)
+
+**Player report** — Quon found keyboard-only combat more approachable, valued precise aiming and held focus, barely noticed the 0.80× roll change and could not perceive two stop ticks. Jason's independent evaluation remains open.
+
+**Observed configuration** — The local Pass 01.1 scene at `11b0331` (originally `a88dc09` before local identity rewrite) saves Hold, 1.00× roll, two stop ticks, normal travel, 70% active mobility and simple evasion. The saved values alone do not establish the conditions of each earlier play session.
+
+**Automated baseline** — Godot 4.7.2 on Windows, 60 Hz, local art present. The unchanged Pass 01 suite passed 146/159 with those saved settings. Its focus gestures and recovery checks assume different defaults. An isolated copy using Toggle, 0.80× and zero stop passed 159/159. Neither run skipped checks. The prior 941/942 overall result belongs to the earlier evaluation.
+
+**Interpretation** — Isolate visible contact, timing and pose selection before considering any changes to control. A test configuration discrepancy cannot establish a player preference.
+
+### Checkpoint B • Pass 02 local mechanical evidence (2026-12-22)
+
+**Conditions** — [Single-opponent candidate](features/checkpoint_b_pass02_enemy_interaction_integrated_duel.md) on local Pass 01.1 checkpoint `11b0331` (originally `a88dc09`). Windows Godot 4.7.2, 60 Hz, local King art present. Quiet starts with Existing movement, normal travel, 70% strike mobility, simple evasion, Hold, coordinated cues, early cancellation, zero stop and redistributed roll.
+
+**Automated measurements** — [Pass 02 checks](../tests/checkpoint_b/pass02_check.gd) passed 180/180 in real time with no skips. The saved Pass 01.1 comparison repeated the same 13 failures and the isolated historical configuration repeated 159/159.
+
+- At 1.25 m, W9 attack initiation hit on W14 and canceled. W10 hit on W15 and left a locked threat. W30 nonlethal contact allowed retaliation. A killing blow prevented it. At the 1.50 m trigger edge the stationary attempt missed. Closing from W9 brought the gap to 1.1417 m at first contact.
+- After cancellation, protected tracking took another hit and the beetle struck at +43. In the extended durability fixture, 15 contacts produced four interruptions and four completed strikes. The ordinary three-hit trial ended in victory after one retaliation. Evading and closing again produced a recovery hit without extending recovery.
+- Stop values 0/3/4/5 survived serialization and retry. From first contact at attack age 5, the first legal evades were T+13/16/17/18 and attacks T+19/22/23/24 in separate traces. Ages remained 18 and 24. Presses on the contact tick and through the pauses were sampled too early for the six-tick buffer. Seeded requests expired on their input-clock boundary.
+- For all three schedules, movement, collision, protection, cooldown and attack traces matched Pass 01.1. Redistributed reached frame 10 during travel. Control and Slow Center reached frame 9 and lost the remaining poses on continuous motion, held wall input or immediate attack. At rest both completed through frame 12.
+
+**Interpretation and human review** — These cases establish opportunities and limits. Rendered readability, audibility, perceived weight, grip comfort, apparent lost inputs, independent discovery, dominance and voluntary replay remain open for Quon and Jason. No technique or value is accepted.
+
+### Checkpoint B • Pass 02.1 beetle pressure (2026-12-22)
+
+**Quon's report on Pass 02** — Repeated attacks consistently won without health loss and walking away was easy. Highlights and interruption were clear. Quon enjoyed the contact, expressive opponent and Slow Center roll. Hit-stop provided no noticeable benefit. Exact movement, focus and press timing were unrecorded.
+
+**Method** — Replayed 86 deterministic input sequences at 60 Hz through the saved Pass 02 scene and [the refinement](features/checkpoint_b_pass02_enemy_interaction_integrated_duel.md). Five groups used Space presses every 4, 7, 12 or 16 ticks at four start offsets. One additional attack trial included a late retreat and re-entry. Five probes observed a single strike. The prior scene with Slow Center alone reproduced all 86 prior outcomes. These scripted cases are specific examples, not estimates of player win rates.
+
+**Measured timing** — In all 16 stationary 1.25 m trials the King lost one heart. A typical first contact at sword age 5 interrupted, the protected strike hit 43 ticks later and the killing blow landed at +48. With forward movement from spawn and Space every seven ticks starting on tick 4, first contact occurred at sword age 11 on tick 64. The next hits were 82 and 107. The protected windup began at 77 and locked at 92. The King acted first at 107 and killed the beetle before strike entry. Three additional edge-timed cases killed at +42 or +43. These four clean wins persisted.
+
+**Measured spacing** — Clean wins changed from 5 to 4 across 81 attack trials. In the retreat-and-return case the beetle struck at tick 48 with the King 1.929 m from the original position. The old strike missed. The step reached 1.779 m separation on tick 50 and cost one heart. Both duels ended on tick 77. The separate late walking probe also changed from miss to hit. Early withdrawal, lateral escape, staying outside total reach and a protected roll remained safe. The visible health text, damage counts and King health agreed throughout.
+
+**Mechanical checks** — Godot 4.7.2 at 60 Hz, Windows, local art present. The original Pass 02 suite passed 180/180 and the expanded suite passed 239/239 in real time, zero skips. Open-space displacement increased by 0.05 m on each of W30–W35 and held at 0.30 m through W38. The saved Pass 01.1 scene now had zero stop ticks. Its unchanged checks returned 149/159 with the same ten focus-related failures before and after. The isolated Toggle/0.80×/zero-stop runs both passed 159/159.
+
+**Interpretation** — Timing can prevent strike entry entirely. Spacing can defeat an active sector. Quon's frequency of clean wins was not reproduced across the scripted timings, and the original inputs cannot be inferred. The step addresses late escape only. No cadence, health, interruption policy or player controls changed. No missing damage or HUD update was found in the measured runs. Whether this is enough pressure, how accurately players read the preview and whether to accept Checkpoint B remain open.
+
+### Checkpoint B • Pass 02.2 single beetle (2026-12-22)
+
+**Human finding on 02.1.** Quon rejected the difficulty. Repeated attacks still won, the step added personality without perceptible danger, and avoiding retaliation felt unnecessary. He liked the roll and considers the highlights temporary test aids.
+
+**Local experiment.** The [Pass 02 brief](features/checkpoint_b_pass02_enemy_interaction_integrated_duel.md) records the saved tuning. The five-hit beetle deals two hearts, pursues at 4.5 m/s after 27 ticks, winds up within 1.65 m, locks at W12 and strikes at W24. The normal opening lasts 18 ticks and an interruption costs six ticks. The step, feedback and player are unchanged. From 6 m, a stationary player first faced windup at tick 85 and took damage on 109. Walking straight in without attacking brought those events to 41 and 65. Tick 0 is the first input frame.
+
+**Matched replay.** At 60 Hz, discrete Space intervals of 4, 7, 12 and 16 ticks crossed offsets of 0, 4, 9 and 13. Each row reports King victories / defeats. Five separate single-strike probes are excluded from duel totals.
+
+| Route | 02.1 | 02.2 |
+|---|---:|---:|
+| Stand 1.25 m away | 16 / 0 | 0 / 16 |
+| Walk from spawn, attack from tick 42 plus offset | 16 / 0 | 0 / 16 |
+| Same with Hold focus | 16 / 0 | 0 / 16 |
+| Rush from spawn, attack from offset | 16 / 0 | 3 / 13 |
+| Enter sword range late from 1.48 m | 16 / 0 | 3 / 13 |
+| Focus, retreat and return while pressing | 1 / 0 | 0 / 1 |
+
+Four of 81 wins were clean before. All six surviving 02.2 wins ended with one heart. They used intervals 4, 7 or 12 with rush offset 13 or late-entry offset 0. An age-11 first contact shortened the time to the next hit and a second early interruption delayed retaliation. At 1.25 m with four-tick presses the previous sword hits on 5, 29 and 53 beat one retaliation on 48. The new strikes on 36 and 88 defeated the King after sword hits on 5, 29, 53 and 77.
+
+**Counterplay.** From spawn with W and Q held, Space on 42, 85, 109, 152 and 176 plus Shift on 72 and 139 gave interruptions on 47 and 114, dodges on 78 and 145, recovery hits on 90 and 157 and victory on 181. Moving both roll inputs by −3 through +3 ticks preserved a clean win. Early walking withdrawals and returns without rolling delivered five recovery hits on 90, 139, 191, 243 and 295. All seven roll timings and three withdrawal timings won cleanly twice each. Returning four ticks sooner with the original walking script eventually took lethal damage. At 1.25 m, continuous retreat starting W16 escaped and W17 was hit. Pure lateral starts from rest on W8–27 failed at 1.05 and 1.25 m, though some succeeded at 0.91 and 1.60 m.
+
+**Interpretation.** Two ignored attacks now decide most sampled trades. Early withdrawal and timed evasion both leave opportunities to punish. These inputs probe specific boundaries. Human difficulty, whether the lock is readable, the usefulness of sidestepping and the reward for deliberate play remain open.
+
+### Checkpoint B • Acceptance and integration review (2026-12-22)
+
+**Player report and decision.** Quon completed the Pass 02.2 playtest, reported that combat feels good and accepted the combined experience as the working single-opponent baseline. The earlier rejection of 02.1 stands. No attempt count, final device breakdown or independent Jason report accompanied this acceptance. See the [Decision Log](GOLDKING_DECISION_LOG.md) and [accepted configuration](features/checkpoint_b_pass02_enemy_interaction_integrated_duel.md).
+
+**Reproduction.** Windows, Godot 4.7.2 stable, 60 Hz. The accepted duel passed 278/278 with local art. An isolated export of `11b0331` (originally `a88dc09`) plus the Pass 02 scene, scripts and tests passed 264 checks with 14 roll checks skipped without the King art, then 278/278 with it. Both the working tree and the isolated fallback reproduced all 86 recorded inputs with identical events, outcomes and health text. This establishes mechanical parity only. Some runs reported audio objects at shutdown.
+
+**Regression attribution.** The local Pass 01.1 Hold/1.00×/zero-stop comparison passed 149/159. Supplying Toggle alone to tests that did not request a gesture restored 159/159 with all assertions intact. In an isolated copy using the two-tick stop from `11b0331` (originally `a88dc09`), Hold passed 146/159 and Toggle passed 155/159. At 1.00× with stop off, Hold passed 149/159 and Toggle passed 159/159. Nine failures depend on the gesture, three on recovery timing and one combined aim/phase check fails with either mismatch. The original Toggle/0.80×/zero-stop setup also passed 159/159. Pass 02.2 applies its own settings.
+
+**Historical regression.** The P006 Space check also failed on an unmodified export of `8b1b7fd`. A separate real-time trace saw the assertion at physics frame 5634 before the input reached the sword. At 5636 the Space edge produced one swing and opened the chest. With fixed 60 FPS the diagnostic passed 161/161. This identifies a timing dependency in the observed failure. The unmodified real-time regression remains unresolved.
+
+**Final engineering closeout (2026-12-24).** Four unpublished local commits were rewritten locally for Git author/committer identity with identical file trees (`4a50121`→`691d4f1`, `a88dc09`→`11b0331`, `5f3015e`→`2549d4f`, `e025b79`→`c616dc6`; original history preserved in local recovery branch `backup/checkpoint-b-pre-identity-rewrite`). In `c2f5d36`, [Pass 01 checks](../tests/checkpoint_b/pass01_check.gd) were isolated so `fresh()` explicitly establishes the historical Toggle/0.80×/zero-stop comparison baseline while `saved_defaults()` loads the committed `pass01.tscn` without overrides to verify Hold focus, 1.00× roll, two-tick hit-stop and retry behavior with zero gameplay or scene changes. Pass 02.2 remains the accepted working single-opponent baseline. Deferred engineering observations remain open for separately authorized work: P006/P007 real-time `Input.parse_input_event` timing sensitivity, audio/ObjectDB exit warnings, the inherited Pass 01 HUD label defect and single-`_pad_id` multi-controller input interference in `pass01.gd` (inherited by `pass02.gd`).
+
 The sequences and planning notes above are kept as history.
 
 This sequence is not permanent.

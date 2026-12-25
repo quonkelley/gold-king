@@ -2,7 +2,7 @@
 
 **Status:** Working design document  
 **Version:** 0.1  
-**Last Updated:** 2026-12-21 (§9: Checkpoint B development passes); 2026-12-06 (§9: B1 accepted as working baseline; B2 next for planning); 2026-12-05 (§9: B1 implementation authorization status update); 2026-12-04 (§9: added the *Checkpoint B — Core Combat Refinement* milestone and *B1 — Movement & Directional Control* planning direction); 2026-12-04 (§9: added the *Minimum Evaluable Presentation Acceptance & Working Baseline* Approved Direction; E1 closed, E1-A3 omitted, Checkpoint B next for planning); 2026-12-03 (§9: added the *Presentation-First Combat Evaluation* Approved Direction and E1-A1 authorization status); 2026-12-03 (§9: added the seven high-level combat interaction directions recorded 2026-12-03, reconciled the Current Investigation and Open Questions to separate approved principles from unresolved algorithms and tuning, and summarized the recommended combat-first evaluation approach; P007 evidence and MEP status unchanged); 2026-12-02 (§9: added the five high-level combat interaction directions approved 2026-12-02, the Combat Interaction Working Reference and asset production research cross-references, and qualified the Current Investigation and Open Questions status); 2026-12-01 (added §11 subsections for the 2026-12-01 treasure-discovery and mythology directions, replaced the completed *Anatomy of a Treasure Discovery* note, updated the §5 gold-powers status, and added cross-references in §2, §4, §8–§10); 2026-12-01 (documentation-only: added §1 Visual Development Working Reference cross-reference; approved presentation direction unchanged); 2026-11-29 (added §11 for the 2026-11-28 gold acquisition and treasure design directions; cross-references in §2, §4–§8, §10)\
+**Last Updated:** 2026-12-22 (§9 Pass 02 investigation and Pass 02.2 acceptance), 2026-12-21 (§9: Checkpoint B development passes and Pass 01 authorization); 2026-12-06 (§9: B1 accepted as working baseline; B2 next for planning); 2026-12-05 (§9: B1 implementation authorization status update); 2026-12-04 (§9: added the *Checkpoint B — Core Combat Refinement* milestone and *B1 — Movement & Directional Control* planning direction); 2026-12-04 (§9: added the *Minimum Evaluable Presentation Acceptance & Working Baseline* Approved Direction; E1 closed, E1-A3 omitted, Checkpoint B next for planning); 2026-12-03 (§9: added the *Presentation-First Combat Evaluation* Approved Direction and E1-A1 authorization status); 2026-12-03 (§9: added the seven high-level combat interaction directions recorded 2026-12-03, reconciled the Current Investigation and Open Questions to separate approved principles from unresolved algorithms and tuning, and summarized the recommended combat-first evaluation approach; P007 evidence and MEP status unchanged); 2026-12-02 (§9: added the five high-level combat interaction directions approved 2026-12-02, the Combat Interaction Working Reference and asset production research cross-references, and qualified the Current Investigation and Open Questions status); 2026-12-01 (added §11 subsections for the 2026-12-01 treasure-discovery and mythology directions, replaced the completed *Anatomy of a Treasure Discovery* note, updated the §5 gold-powers status, and added cross-references in §2, §4, §8–§10); 2026-12-01 (documentation-only: added §1 Visual Development Working Reference cross-reference; approved presentation direction unchanged); 2026-11-29 (added §11 for the 2026-11-28 gold acquisition and treasure design directions; cross-references in §2, §4–§8, §10)\
 **Purpose:** Capture approved gameplay/presentation direction while keeping unresolved systems clearly marked as open.  
 **Note:** These decisions guide prototyping and may still change when playtesting reveals better answers.
 
@@ -254,6 +254,8 @@ Generic material inventories such as large quantities of wood, stone, leather, i
 
 This philosophy does **not** approve a targeting algorithm, lock-on system, weapon roster, final input bindings, dodge timings, supernatural gold powers, or relic framework. No synergy framework, combat architecture, or implementation sequence is approved.
 
+*Historical status note* — Earlier unresolved tables and investigation candidates below are dated snapshots. See the Pass 01 and Pass 02 directions at the end of §9 for current scope and authorization.
+
 ### Approved Direction: High-Level Combat Interaction Directions (2026-12-02)
 *Status: Approved Direction — high-level only (approved by Quon; Decision Log, five entries dated 2026-12-02). These extend the philosophy above; they do not approve mechanics, values, or implementation.*
 
@@ -279,7 +281,7 @@ Correction and commitment windows, cancellation, buffering, movement scaling, hi
 | **Predictable Action Priority:** overlapping inputs resolve by player intention, defensive responsiveness, and meaningful commitment; cancellation and buffering support deliberate actions without unwanted queued sequences. | Exact priorities, phase boundaries, cancellation windows, buffer length and expiry, held inputs, attack follow-up, interaction conflicts. |
 
 ### Combat Interaction Working Reference
-See `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md` for the reasoning behind these directions, P007 evidence and limitations, leading candidate mechanics, experimental interactions, minimum evaluable presentation needs, and the recommended combat-first evaluation approach. It is a working reference: its leading candidates, Strong Recommendations, and Experimental Ideas are not approved.
+See `working/GOLDKING_COMBAT_INTERACTION_WORKING_v0.1.md` for the reasoning behind these directions, P007 evidence and limitations, leading candidate mechanics, experimental interactions, minimum evaluable presentation needs, and the recommended combat-first evaluation approach. It is a working reference: decisions subsequently approved for Pass 01 are summarized below.
 
 ### Earlier Design Preferences (2026-11-15)
 *Status: Quon's earlier preferences. Their broad intent is now carried by the approved philosophy above; the specific weapon/relic items below remain Experimental Ideas.*
@@ -365,16 +367,32 @@ Before introducing substantial new combat mechanics, pursue a bounded Minimum Ev
 - **Pass 01 — Player Combat Control & Expression:** B2 — Aiming & Opponent Focus, B3 — Attack Lifecycle & Weight, and B4 — Tactical Evasion.
 - **Pass 02 — Enemy Interaction & Integrated Duel:** B5 — Enemy Interaction & Combat Rhythm and B6 — Integrated Duel Evaluation.
 
-B2–B6 retain their original identifiers, design questions, learning objectives and validation requirements. Both passes are part of the single-opponent Checkpoint B milestone. Scope, candidate mechanics, tuning, architecture and gameplay implementation for B2–B6 require separate approval. The approved grouping governs execution and playable review under the [Development Workflow](GOLDKING_DEVELOPMENT_WORKFLOW.md). B1 remains the accepted working baseline with Existing movement tuning as the default. Pass 01 creative planning is next.
+B2–B6 retain their original identifiers, design questions, learning objectives and validation requirements. Both passes are part of the single-opponent Checkpoint B milestone. See the current approval below.
 
-- **Not approved:**
-  - implementation of B2–B6;
-  - any candidate mechanic, control, tuning value or architecture;
-  - checkpoints C–D, multiple enemies or a prototype identifier (including P008);
-  - First Integrated Playable implementation.
+### Pass 01 — Approved creative direction (2026-12-21)
+
+Quon approved one player-control pass with B2–B4 as internal validation checkpoints. Retain Existing B1 movement, accumulated walk phase, provisional display hysteresis and E1 presentation. Earlier candidate lists describe the investigation at their dates.
+
+**B2** uses natural movement or retained facing unless a valid selected focus or explicit aim takes priority. Explicit aim temporarily overrides toggled focus, which resumes if still valid. Never acquire automatically on loss. Use continuous attack geometry independently of eight-way display, with no enemy-based contextual steering or focus bonuses.
+
+**B3** combines limited startup correction, active commitment, brief movement weight and smooth recovery. Evade can cancel startup and eligible recovery. A committed strike cannot turn or cancel. Evade wins simultaneous ready requests. Keep combat and interaction separate, movement player-driven and hit feedback faithful to geometry.
+
+**B4** starts with a directional dodge and brief damage protection. Use movement intent, or backward travel from maintained facing at neutral. Respect collision and recovery. Both combat actions start once per press and use short expiring buffers.
+
+The [Pass 01 brief](features/checkpoint_b_pass01_player_combat_control_expression.md) records provisional controls and the approved evaluations of backward movement, strike mobility, hit-stop, buffer timing and contextual evasion. Keep switching and lateral quicksteps deferred. The [Development Workflow](GOLDKING_DEVELOPMENT_WORKFLOW.md) governs bounded authorization and consolidated playtesting. Quon authorized bounded local B2–B4 implementation with the five review amendments. The subsequent authorization below covers B5–B6.
+
+### Pass 02 — Enemy Interaction & Integrated Duel (2026-12-22)
+
+Quon approved investigating readable contact, enemy commitment, offensive and defensive choices and visual roll weight in one reward-free duel. Preserve Pass 01.1 controls, optional precision and responsiveness. The [Pass 02 brief](features/checkpoint_b_pass02_enemy_interaction_integrated_duel.md) defines the bounded local experiment and human evaluation. The earlier Toggle gesture is retained for comparison.
+
+### Accepted working single-opponent baseline • Pass 02.2 (2026-12-22)
+
+Quon accepted the combined duel after playtesting. Run `game/prototypes/checkpoint_b/pass02.tscn` with F6. It carries forward Existing movement and player-directed attack commitment, with Hold focus and optional manual override. Early contact can interrupt the beetle once before a protected response. A locked step makes spacing matter. Timed evasion and walking out early both leave openings for deliberate counters.
+
+Use the [Pass 02 brief](features/checkpoint_b_pass02_enemy_interaction_integrated_duel.md) to reproduce the settings and the [Prototype Log](GOLDKING_PROTOTYPE_LOG.md) for evidence and limitations. The configuration is a reference for future comparisons. No individual experiment, binding, temporary cue, tuning value or production architecture is finalized. Integration, additional enemies, checkpoints C–D, P008 and First Integrated Playable implementation remain unauthorized.
 
 ### Open Questions
-Exact controls, bindings, and aiming (optional precision and input-method parity approved at high level 2026-12-03); targeting implementation and aim-assistance algorithm (free combat with optional focus and player-intention priority approved at high level 2026-12-03); target acquisition, switching, and release; hit processing for multiple-target attacks (spatially honest multi-target capability approved at high level 2026-12-03); enemy coordination in multiple-enemy encounters (readable group pressure approved at high level 2026-12-03); dodge rules, protection timing, and values (evasion philosophy approved 2026-12-02; hybrid evasion approved at high level 2026-12-03); attack commitment windows, cancellation, input buffering, and action arbitration (high-level commitment direction approved 2026-12-02; predictable action priority approved at high level 2026-12-03); stagger and interruption rules; weapon types, roster, and equipment slots; relic behavior and synergy rules; temporary vs. permanent combat abilities; weapon discovery and unlock rules; combat progression; enemy designs and balancing; combat presentation; gold-power implementation, supernatural gold powers, and Midas-inspired abilities (see §5; not canon). An active, potentially combat, gold power is a preferred avenue for future investigation (2026-12-01), not an approved ability or combat mechanic.
+Physical-device ergonomics, focus and aim thresholds, correction and recovery boundaries, exact buffer conflict policy, protection timing, displacement, collision readability, experiment results and production targeting remain open. Multi-opponent hit processing and enemy coordination remain outside Pass 01. Other open questions include stagger and interruption rules; weapon types, roster, and equipment slots; relic behavior and synergy rules; temporary vs. permanent combat abilities; weapon discovery and unlock rules; combat progression; enemy designs and balancing; combat presentation; gold-power implementation, supernatural gold powers, and Midas-inspired abilities (see §5; not canon). An active, potentially combat, gold power is a preferred avenue for future investigation (2026-12-01), not an approved ability or combat mechanic.
 
 ---
 
